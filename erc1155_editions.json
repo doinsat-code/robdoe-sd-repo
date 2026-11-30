@@ -1,0 +1,20 @@
+{
+  "standard": "ERC-1155",
+  "identity_anchor": {
+    "domain": "aiagency101.xyo",
+    "erc721_token_id": "23265368770215002797535824755483335265611191279016202908190967489528951110311",
+    "lantern_host": "robdoe.com"
+  },
+  "editions": [
+    {
+      "token_id": "1",
+      "seq": 1,
+      "tag": "v1.2-trinity-subrepos-locked",
+      "scope": "all_5_subrepos_263_artifacts",
+      "supply": 1,
+      "merkle_root_keccak256": "0x73ed2ab125eb4a9a2b6223fee67cc3f4e2b5f7691b763622bb78d377770ef0fe",
+      "receipt_cid": "QmZHHzMhY9iqjHLTkRbAVbUHAC4cjsbzZC2Y5g9oL7hP1v",
+      "prev_cid": "GENESIS"
+    }
+  ]
+}
