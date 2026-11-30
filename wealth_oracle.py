@@ -54,6 +54,8 @@ def main() -> int:
         help="Fungible ERC-20 equity balance (defaults to invested_assets)",
     )
 
+    parser.add_argument("--liquidity-matter-pct", type=float, default=96.0, help="Liquidity matter share (%)")
+    parser.add_argument("--personal-me-pct", type=float, default=4.0, help="Personal (me) carve-out share (%)")
     parser.add_argument("--out", help="Output JSON path (defaults to lantern_dist/wealth_oracle_seq<N>.json)")
     args = parser.parse_args()
 
@@ -113,6 +115,12 @@ def main() -> int:
             "merkle_root_keccak256": rec.get("merkle_root_keccak256"),
             "receipt_cid": rec.get("receipt_cid"),
             "arc_label": rec.get("arc_label"),
+        },
+        "liquidity_split": {
+            "liquidity_matter_pct": args.liquidity_matter_pct,
+            "personal_me_pct": args.personal_me_pct,
+            "liquidity_matter_value": round(net_worth * (args.liquidity_matter_pct / 100.0), 8),
+            "personal_me_value": round(net_worth * (args.personal_me_pct / 100.0), 8),
         },
         "valuation": {
             "currency": args.currency.upper(),
