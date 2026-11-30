@@ -1,0 +1,1338 @@
+{
+  "protocol": "TRINITY_WITNESS_V1",
+  "seq": 1,
+  "timestamp_unix": 1796071745,
+  "prev_cid": "GENESIS",
+  "domain": {
+    "name": "aiagency101.xyo",
+    "registry": "unstoppable_domains",
+    "standard": "ERC-721",
+    "edition": "1-of-1",
+    "keccak256": "0x336fbb6967a9306fb67bd9d7cbc97a2c0fde61343e3351e2c07c8182e6c27aa7",
+    "token_id_uint256": "23265368770215002797535824755483335265611191279016202908190967489528951110311",
+    "lantern_host": "robdoe.com"
+  },
+  "physical_pulse": {
+    "source": "termux-sensor:raw",
+    "reading": "Termux:API is not yet available on Google Play - see https://github.com/termux-play-store/termux-apps/issues/29 for updates"
+  },
+  "artifact_count": 263,
+  "merkle_root_keccak256": "0x73ed2ab125eb4a9a2b6223fee67cc3f4e2b5f7691b763622bb78d377770ef0fe",
+  "artifacts": {
+    "RobdoeDeepSeekN-V3/inference/configs/config_16B.json": {
+      "bytes": 417,
+      "sha256": "610c665cf8e1fb0cdf9f2ab68833c1490cef7b1ef8cc8476a035b8ae38522179",
+      "leaf_keccak256": "0x938bf40ba78b894083e55fd47b0bbd26cec71d24c184bb929ba2a5b90907b585"
+    },
+    "RobdoeDeepSeekN-V3/inference/configs/config_236B.json": {
+      "bytes": 455,
+      "sha256": "49db711e7c0b96dadd837a8830ae3cc0b9ad456087f0de313f955ec49539dc69",
+      "leaf_keccak256": "0x6b4132e71a9cc8304fc825a13ca58ca869f241d6e3e4392a26fbfc2bae4f7f2c"
+    },
+    "RobdoeDeepSeekN-V3/inference/configs/config_671B.json": {
+      "bytes": 503,
+      "sha256": "d21d797509598ffaa7c22686abdf3a94e38f31a6193dc158fffe0a6fb6ef5010",
+      "leaf_keccak256": "0xdca91d10348d78efb42a00a71e0f009fe863b7107e5a94a912a119bd24ce6286"
+    },
+    "RobdoeDeepSeekN-V3/inference/configs/config_v3.1.json": {
+      "bytes": 529,
+      "sha256": "4baf1b049a10bc97f21b1388746c920478cc39590e18e5a66c26a6c19bfc1b4e",
+      "leaf_keccak256": "0xdb5f8c3825cf6d4cae2651192a4525428b570ea364d996d775ed1f339f7f3c05"
+    },
+    "Witnessing_state_layer/AI_CORE/truth.manifest.json": {
+      "bytes": 398,
+      "sha256": "53876b76ff201205f048bf9d15f955c5edb35d9b33d837b3da46e888c798c2b7",
+      "leaf_keccak256": "0xc0d47e476dfc6d445f6001923091b3e3bda13d5530015058d068be6dc7451bc5"
+    },
+    "Witnessing_state_layer/XYO_UNIVERSAL_GRID/WINDOWS_LATTICE/W_40_TRON_TRUTH_PACKETS/body.json": {
+      "bytes": 1074,
+      "sha256": "cb818ce167b374f24a5d554fd4df7da1e66cb581df95fe3b88450ef5328d2d08",
+      "leaf_keccak256": "0xc1e562aedd1f36c1199b5bfa2f6b13500abd7a7c563575810a128dfc1f37b66c"
+    },
+    "Witnessing_state_layer/XYO_UNIVERSAL_GRID/WINDOWS_LATTICE/W_40_TRON_TRUTH_PACKETS/mind.json": {
+      "bytes": 954,
+      "sha256": "080ca88ec5d84ec5095a53503ce2904fa75e6b702923d86ac91eccde1387b810",
+      "leaf_keccak256": "0x177b2bb573b6eb38a7958c141dd6a256b3d600a44d12419d6c6f77c6bcd8d544"
+    },
+    "Witnessing_state_layer/XYO_UNIVERSAL_GRID/WINDOWS_LATTICE/W_40_TRON_TRUTH_PACKETS/mouth.json": {
+      "bytes": 1243,
+      "sha256": "ebf3ac9748f3071cc27a7f211634849dc5cd160521328d157105114a7fb874cb",
+      "leaf_keccak256": "0xe59644d0840a43597662956b159617e7467aeccaf6284427e278eb0a7cfbf446"
+    },
+    "Witnessing_state_layer/XYO_UNIVERSAL_GRID/WINDOWS_LATTICE/W_40_TRON_TRUTH_PACKETS/satellite_witness.json": {
+      "bytes": 6477,
+      "sha256": "89ac4cddcc80aced1cd0a668bf2627b59f86f20156c8acd2c8d7e1879290fd80",
+      "leaf_keccak256": "0xc30b6e3a3824cfd4ae8176d27af1c6cfccae8c86f812f11958543d2efbbde1d0"
+    },
+    "Witnessing_state_layer/XYO_UNIVERSAL_GRID/WINDOWS_LATTICE/W_40_TRON_TRUTH_PACKETS/truth_anchor_alignment.json": {
+      "bytes": 603,
+      "sha256": "b16da7f862f0ed19f124a1a1b2de3d9c8a69103f87741f2349f9e287950a6325",
+      "leaf_keccak256": "0x8261472c5974d5860fc533c166406b38b147f07460c90de0c5e09ec1f23ea6fc"
+    },
+    "Witnessing_state_layer/emoji-core/\ud83d\udce6-data/\ud83d\udcc4.json": {
+      "bytes": 10,
+      "sha256": "d381222dd118d2d0c2af76c3f1a79259d707a57b35c60f0ebe72b6b3dda5e533",
+      "leaf_keccak256": "0xf33f10242d1f0705c1b1a610534e97da3141d9561bce5dcccead5b85b70e8a4f"
+    },
+    "Witnessing_state_layer/map-neo/map-neo-20260522-064340.json": {
+      "bytes": 355,
+      "sha256": "0267aaa6827f26ba1fbec6a118c6b384e7a82aea228c155849bd0367efbeb978",
+      "leaf_keccak256": "0xc2bb41681d50e59b12592d33ef587376ca9b77128bec6ee9ffb26cacfb5d3ef7"
+    },
+    "Witnessing_state_layer/map-neo/map-neo-taskmgr-20260522-064820.json": {
+      "bytes": 8745,
+      "sha256": "a43b986418a8b49b72b261cca237e7d92b7f734a5bcf33e294b320b12b892c21",
+      "leaf_keccak256": "0x07de8362d867d232911898bcb11b6f75db65908d5c14f41ce710f3568b9f5926"
+    },
+    "Witnessing_state_layer/map-neo/map-neo-taskmgr-20260522-065002.json": {
+      "bytes": 8841,
+      "sha256": "b852846b9a8e173a13584c8a34d4abafa9390a0113ed5c128d07464e52c84311",
+      "leaf_keccak256": "0xdd9d77bb06038002a47e7898f0914c427f4ce0f10c69922c0bf3afbe4cd1a719"
+    },
+    "Witnessing_state_layer/neo-core/neo-core-20260522-064339.json": {
+      "bytes": 242,
+      "sha256": "4be84b5537e797dd437f8fd327893984787495366c8500a4b972e87721407704",
+      "leaf_keccak256": "0x9a03daac4a207c454ca1ca69e511c90d07392513056cde02b9031f1a0e7a038b"
+    },
+    "Witnessing_state_layer/services/mind/sympy_input.json": {
+      "bytes": 196,
+      "sha256": "8bd47f2dedc1e6729976adeaf1ba2e5d63f0e81daedd2c1b0afc31ba7fac40be",
+      "leaf_keccak256": "0xb186da74845ec841fabd79be1f5b8195a2ebc97c56e2b86d758af137b816c8b2"
+    },
+    "Witnessing_state_layer/services/mind/witness_packet.json": {
+      "bytes": 196,
+      "sha256": "8bd47f2dedc1e6729976adeaf1ba2e5d63f0e81daedd2c1b0afc31ba7fac40be",
+      "leaf_keccak256": "0x61b85a9547a6bedfc8a9ea0db0ea8611375a2e5bf8a5fe03ebb1fcd5ffc4e7d0"
+    },
+    "Witnessing_state_layer/witness/lattice-20260522-044911.json": {
+      "bytes": 213,
+      "sha256": "268fdd74e01d6697c17aeeaebc0bdfc35066652beaf3982a7629a7a2e66b04b5",
+      "leaf_keccak256": "0xfa76ac47da1fa9f33804e20af967cf151fe5476a286cbf446a63741986ebd37b"
+    },
+    "Witnessing_state_layer/xyo2/ENTANGLED/witness_packet.json": {
+      "bytes": 177,
+      "sha256": "f1973381f2655b1014d65d086745c279349774e972dd18e9c1b6b55623aa9e9c",
+      "leaf_keccak256": "0x750f99aec7c97c0c90596f0eaa48465475f0866384105ae672934a75f49495e1"
+    },
+    "aiagency101.xyo.json": {
+      "bytes": 783,
+      "sha256": "b5a034a1170ae9491b38ab120ae872e2661480f890d2a5e29f04fe03bb20e8af",
+      "leaf_keccak256": "0xfd6f4e69baf08e085adae8da3e63137d32844383e1b9b7408bf997087d2d831b"
+    },
+    "atmospheric-truth-layer/ANCHOR.json": {
+      "bytes": 1492,
+      "sha256": "c44b895e2bf42089b4a21b63e7bbc4034d8294f955ab8f010d359765fee38d8b",
+      "leaf_keccak256": "0xfb9bdd3bffd40d55ce7137c6f31b1f009645864aeb5f85607467809a519948bc"
+    },
+    "atmospheric-truth-layer/engine-365-days-anchor.json": {
+      "bytes": 1219,
+      "sha256": "e4a0c0e655ac3f0c216a86ef187b6429a2eaf6bec7863ee2e90279a176553a86",
+      "leaf_keccak256": "0x136a26d07aaf00222b74fa5f6e1bb6772616ad04a919a8a2939bd3e7a6eaa365"
+    },
+    "atmospheric-truth-layer/package.json": {
+      "bytes": 852,
+      "sha256": "85370a647d9c7b5b0092a894bb66b716f84b596c60597dec4cfd583d8af5ee79",
+      "leaf_keccak256": "0xbecaf38b344ee379e8d135b48d461955d9a05e982b7cc411db18627c207724cf"
+    },
+    "atmospheric-truth-layer/tenetaiagency-101-anchor.json": {
+      "bytes": 913,
+      "sha256": "700f80fdc6e8afa7d2eeff60204ce47d5423238a83deb606b94b55e3297719e3",
+      "leaf_keccak256": "0x5be9ece6f0ffc56b68e25741f58e14cf1bf0c30aae56fd7ae9ffb873ca098577"
+    },
+    "atmospheric-truth-layer/ultimate-engine-anchor.json": {
+      "bytes": 951,
+      "sha256": "8f06d3f17f358e0aabcfbcee0ce7c043a0bade52caa43a5d0ad48eb452054fac",
+      "leaf_keccak256": "0x2498221be0a2c112621ca7b2aa81b5b7a603bb8b0e94996a75ea3ccf17e6c066"
+    },
+    "low_freq.wav": {
+      "bytes": 441044,
+      "sha256": "f1070da96f03b1708bc6e68aa1673380a4df31785189ea3adc4236c5dd9be7bb",
+      "leaf_keccak256": "0x37aae6005194dce91e562996c98cba7f2ff35445176bc674b6e03be9a8a5fce4"
+    },
+    "spaceRobDswarm/1QUNIT_PHOTOPHIMISIS_PROOF.json": {
+      "bytes": 374,
+      "sha256": "7663254c0b821f36a710cd4c60c3b293aedfb4af63ad2bf5fe71cf4cbb1313db",
+      "leaf_keccak256": "0x5705ae372bbfbde984900c7a784a45b961c9c0314c4fcb40226b4dc80bb11ad2"
+    },
+    "spaceRobDswarm/AgencyManifest_Seal.json": {
+      "bytes": 1806,
+      "sha256": "56831c13feaf64d30ef17539e6ef6e2ffec6b33cf39623bd88ae3c6d0dfb1c58",
+      "leaf_keccak256": "0x2609aa9d74ce44d3063b03bc9b4aa69fa600f25b2c6e3bbeea8c34889692ecac"
+    },
+    "spaceRobDswarm/ArcCycleProof.json": {
+      "bytes": 138,
+      "sha256": "ebcd8037d6fc3f50f81cf3ac3ca51a136d44f4d8edab5fa111b9046164653dfa",
+      "leaf_keccak256": "0x5e1a41cd85a976a049310501add3e4c70c6a0e54f4bad52051f89e99b3798fe7"
+    },
+    "spaceRobDswarm/GENESIS_BTREE_INDEX.json": {
+      "bytes": 26999,
+      "sha256": "0be4a7fd93348d152170f0db8d45b648164cb61f469dc513a4e247266def3f0f",
+      "leaf_keccak256": "0x53d3fb29eb4e82bb555337e2b5b6a3ece8063cb288ac20361a482dac7c06048d"
+    },
+    "spaceRobDswarm/GENESIS_MINT_RECORD.json": {
+      "bytes": 415,
+      "sha256": "4c5b86e5ec693bb3e19c2e02e59a5adf98a2e4a8e6c6136ecdc70bd9a8e5e66c",
+      "leaf_keccak256": "0x1dd38324b67483de46485af03189a702b6560d993ee705bf43826d9b880f5db8"
+    },
+    "spaceRobDswarm/MerkleManifest_Seal.json": {
+      "bytes": 1404,
+      "sha256": "48fb7d24a667888b954a4262c4c8a5f5919bb5e5604ab180cd427dd6ab8ad82e",
+      "leaf_keccak256": "0xb138d73073162226526786560f6d975da75f074f80ceac8e8f2d70f00d5edec7"
+    },
+    "spaceRobDswarm/NASA/engine_v12_manifest.json": {
+      "bytes": 2125,
+      "sha256": "4a612d12116184b9865b37f09472105bbe97c314985f94744c9feef30c0c7548",
+      "leaf_keccak256": "0xd9e78c0c0f2c31d619ad6f2a932704b1318640035d95f379875e4682c9beb32d"
+    },
+    "spaceRobDswarm/NASA/state_manifest.json": {
+      "bytes": 5477,
+      "sha256": "f9318ac4aba4eaf948897a08ddf661b34573a19b6d2bcd4e739a0c6a3b38f766",
+      "leaf_keccak256": "0x14290399f295d3c909ec85349093e744313954bfb0f630eac48d56d7e3a9b2a4"
+    },
+    "spaceRobDswarm/RepoStateManifest.json": {
+      "bytes": 218265,
+      "sha256": "caa19681413170486c4dca1801a9febca1cad86164cb40b7faa18c12bee64830",
+      "leaf_keccak256": "0xd44b26f82ac97fd26735a95d4ae3eb95e51f9738f41bb937b09485822566eb21"
+    },
+    "spaceRobDswarm/SovereignSystemState.json": {
+      "bytes": 299190,
+      "sha256": "cfa01dcf536925ff7f4fed6ac5ad0ac06ed9ab8b2b8492d143c32fd415ea7166",
+      "leaf_keccak256": "0x274e542440f3cb7eb88892dd0ef83ae4c53b94237cd751bc36d82a71ff65a0e3"
+    },
+    "spaceRobDswarm/atl_genesis_minted.json": {
+      "bytes": 1519,
+      "sha256": "8bd21b03c0e330f6fbdedd9fb8b5f39fe2dd247aee489ba410b5be8e57995757",
+      "leaf_keccak256": "0x222b9ee2a53e9c6253c75c453160baca4f73758d5080b93f0bd99de856d6be6b"
+    },
+    "spaceRobDswarm/atl_iterated_ledger.jsonl": {
+      "bytes": 2598,
+      "sha256": "61532db87d1aba5b6c034276d5e758f57ceba10b03fa6b776044e74cadad1792",
+      "leaf_keccak256": "0x4d9f7774f797f5891b4c7ea3bba1bb2c42d55f8a0bcc83249edcc991bca18790"
+    },
+    "spaceRobDswarm/atl_payload_sealed.json": {
+      "bytes": 4565,
+      "sha256": "6e0a50083a014bee04a6f7c54551b03ed889362f925afebd3dcf04b7c628b1d2",
+      "leaf_keccak256": "0x78eafc9022ac902847adb18e8e028ef5dd2f16bbd714a9e57eb62e85450745d7"
+    },
+    "spaceRobDswarm/c_drive_clock_log.jsonl": {
+      "bytes": 218,
+      "sha256": "bd10c31a8c6e71c58314da20345498d9c8108ce8f83fec335f6ad8c6a483d7c1",
+      "leaf_keccak256": "0x19ab857405270ae595bb4a14ad65ca38fc88a18779d61a7ddf37169700273ac2"
+    },
+    "spaceRobDswarm/chain_ledger.jsonl": {
+      "bytes": 22537,
+      "sha256": "cdbd0ad94cf73e7c76911a3daef193e50c99017dc8cded3b02fa424523fbce2c",
+      "leaf_keccak256": "0x5b7466a465527a814d93391a807e7f9a675c1ceed1254066a1dc155559d0015e"
+    },
+    "spaceRobDswarm/chakra14_script_archive/script_snapshots.jsonl": {
+      "bytes": 396,
+      "sha256": "651af7b99ef051ed837eb9971b599e70da9a36077a4e997b1b480fb64809b629",
+      "leaf_keccak256": "0x1b323eb814083c2abeb869af3db8a34a05867a65697fb642990f3f3cb8d13484"
+    },
+    "spaceRobDswarm/clarity_net_sealed_20261123_210745.json": {
+      "bytes": 972121,
+      "sha256": "4a33bfe1569d5be48c882b0a03e4d25ffbb2b3671253c66f5b737c7a0d7a4ca4",
+      "leaf_keccak256": "0xbd51f277299b0125a92ab022df17987806e8a3796ae52a1211d29cf804cd6cfd"
+    },
+    "spaceRobDswarm/foundation_lock_matrix.json": {
+      "bytes": 3456,
+      "sha256": "612123bfa0d47ba6759478eb79b03b0b21ad74f3a313a69e69f8a1d17691d5d5",
+      "leaf_keccak256": "0x65acd5ea7b41a455dff138ad9762121460531da03c7c13739a431b30751aedd9"
+    },
+    "spaceRobDswarm/genesis_mint_14chakra.json": {
+      "bytes": 393,
+      "sha256": "0e06829ce7e71026357cc7ee74d34df99568bb551752e4529e53c5cbdb85a935",
+      "leaf_keccak256": "0x08a05fc77ef09edf87edee1118763b1aa18bc3cfbeed6a41a644b7ee1f5683af"
+    },
+    "spaceRobDswarm/genesis_mint_26chakra.json": {
+      "bytes": 1173,
+      "sha256": "12fa9d485c6b5eaa9cfea503c370b14ec593d6b8db461544a04aa9fbec48302e",
+      "leaf_keccak256": "0x2598f9262e07b63dfbabe7f69d5ad5c09051837667fcea32a7b15f712bbe9d6f"
+    },
+    "spaceRobDswarm/kinetic_friction_matrix.json": {
+      "bytes": 532,
+      "sha256": "625a8b5dcdbabda058eb849461c45396ad457ea16702411e88774880e185827e",
+      "leaf_keccak256": "0xf059296c9bc746fe8b617785972f498340f43a1bda9da1594792f9d05f3a3731"
+    },
+    "spaceRobDswarm/kinetic_grid_matrix.json": {
+      "bytes": 229,
+      "sha256": "74364d58066674a74530a91c5ca628f27c3ee4a58efee57e4d5b3c856f3cda0f",
+      "leaf_keccak256": "0x815edb76165f5a15540e98cb68dc604c2cae061b919b4450fa586e3f2ec8bda2"
+    },
+    "spaceRobDswarm/kuramoto_sync.json": {
+      "bytes": 974,
+      "sha256": "bce9255b066a0ea52f213c5b5f1280d3065396aa2dcd23b3e82ded2a2395665b",
+      "leaf_keccak256": "0x3115806275190be4f6248016dcf1694899e0811d45b53c8ba04225db6ffba0d0"
+    },
+    "spaceRobDswarm/live_liquidity_state.json": {
+      "bytes": 198,
+      "sha256": "f25525df05f24cf93ade107932bb72b71b7d302be98b509c004ab33d8cedd3b8",
+      "leaf_keccak256": "0x2b8af34d3576c344293108da72763638a9114426071161cf60b82a3ba0f29c6b"
+    },
+    "spaceRobDswarm/mana_liquidity_ledger.json": {
+      "bytes": 293,
+      "sha256": "fb7df388e297f222ae818897e52694c901f66aabe4af2914495a649d9682cf11",
+      "leaf_keccak256": "0x1acb866307f1a7dc8f1379ce1eeff53b72f0a275f89197a07d66016a2c75f6c0"
+    },
+    "spaceRobDswarm/mana_steady_ledger/mana_index.jsonl": {
+      "bytes": 50736,
+      "sha256": "7d9e92eaf344a69711d3ad933d4d05ea44b0bdc17ac76da3ac922ab085b30af4",
+      "leaf_keccak256": "0xf0c1f4dd7fdfeb42cad11a9699effb2126e80c83120af433099134ed9686218d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c100_20261123_213431_377.json": {
+      "bytes": 151468,
+      "sha256": "195c9fcfab06762ad1ce1d6121ce2aadb4ff7d34bea990a30980fcfa91395cfa",
+      "leaf_keccak256": "0x5220d4b456c2edea13e928cd8115982e5e09954f6177ecaf239fad11929e04ee"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c105_20261123_213548_798.json": {
+      "bytes": 154175,
+      "sha256": "408eb39d5d02bf0764067eac8aeb8032453a8ad0bc7411cd90a9d15aa16edb90",
+      "leaf_keccak256": "0x8d1696a28bfd9f46eb125500bba0a615fa5a5e9f2cd184531c405239d69263d1"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c10_20261123_211030_771.json": {
+      "bytes": 284518,
+      "sha256": "c4df940fab56d0cbf0619f3a9d2cea96e4ea6da990567de809aafe94b6caee17",
+      "leaf_keccak256": "0xe97929cc60d862e7d22279234c8b864f084bc2d939c53ee62cf8ab49b8bcf4d4"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c110_20261123_213705_810.json": {
+      "bytes": 165655,
+      "sha256": "6e7267a6ff8a08197bc7a488c0f54a7c9863648adc24b817022bc62e31b41cad",
+      "leaf_keccak256": "0xf73592a05120df03635f4e8866ec3692430b581dd37b51a881fc6abef73d3053"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c115_20261123_213831_799.json": {
+      "bytes": 223024,
+      "sha256": "cee30a9d78843e64ccb1b41c9301d83e8ae3e5e3c29a0f906acb44b7efe000e5",
+      "leaf_keccak256": "0x2692cc1b213f1526874f03517286b93c858a0c4f96a6c63e59a17198b6b4de20"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c120_20261123_213953_570.json": {
+      "bytes": 292183,
+      "sha256": "5e8eb5479b68e8ab132539b99d19847a8ea000f9b8c47fd673774d530274a5b0",
+      "leaf_keccak256": "0x617613f7340b2e37083c8be7036f7e974b9d7dc646cf2f191f3672b828d1674d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c125_20261123_214118_802.json": {
+      "bytes": 254823,
+      "sha256": "0807d50d98178b827a525fb7d4abc4ddcad015dd2151393e6623e199e488028d",
+      "leaf_keccak256": "0x87bcb4bdd89aced815564477cf77e2f8ea07f7848d92c9058ea0a22a1740a836"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c130_20261123_214238_172.json": {
+      "bytes": 478648,
+      "sha256": "826e59336c98a11f1e0beed61d5c1ec5969015a333f3f1966ea5304cff1c6bb0",
+      "leaf_keccak256": "0xf9298dedb1dd6e74e8e6fdf84d73a788643810bdd73f8c8bd569f5292b6b30cc"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c135_20261123_214355_847.json": {
+      "bytes": 478562,
+      "sha256": "241790e1dbb188d84d70c894de23fcb28f23a7748976fa08aa6cba901f49deaf",
+      "leaf_keccak256": "0xc29d32b8f53c04f98ce15a07163d75673bfe09de24766329dc5c790b47b00634"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c140_20261123_214512_997.json": {
+      "bytes": 477069,
+      "sha256": "aea69aa873028d0870902bbebf45d78256f7768f08ccdcfeacf366c327095916",
+      "leaf_keccak256": "0x595b261242929298fb0bf1025540c21d4fb38064798b5079bf08cf196c2b7433"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c145_20261123_214631_807.json": {
+      "bytes": 482066,
+      "sha256": "8cd8b5c034c51982a6584a3eea3a467ed2bfa0ae23cab8300142619c996b4c4b",
+      "leaf_keccak256": "0x8129e33e29913a26dd458e766193cff0ea3b38d9d844514689ffa97c5935cf6e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c150_20261123_214749_549.json": {
+      "bytes": 479728,
+      "sha256": "e65af1582f74f6b0dbbf65ea116fadef694c5896004a690514511785e34f48aa",
+      "leaf_keccak256": "0x4591f60303859b9363de8023299e6ed10d57b8e82ad13a2aab8fd024d10f91c9"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c155_20261123_214906_525.json": {
+      "bytes": 485377,
+      "sha256": "d3deecf0eeadd06fc1f3d60b671da08dfcb18633f81a848f6dff793ca4ce78e9",
+      "leaf_keccak256": "0x785ea154dc27ddafe856c7583f6181df0758f7c6723456e923944a0c7322203e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c15_20261123_211214_408.json": {
+      "bytes": 355137,
+      "sha256": "a76112acbbcf1872e4585587bcef805011a44c3537b3feb1cba3ad2a4f137e1b",
+      "leaf_keccak256": "0x60cfcb34f9b427313b4bdcf5023dfc55ebf9933c4369cbe452b50af5a37b3717"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c160_20261123_215024_337.json": {
+      "bytes": 480641,
+      "sha256": "fd397125bf92bf2c7aed91673f5085b91568e7ea10440b426bf5519c31db4375",
+      "leaf_keccak256": "0xb33f7904056ab8a4e53a31768749fb60f8b3ed81ce131e1548246b55bb420d36"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c165_20261123_215140_729.json": {
+      "bytes": 481672,
+      "sha256": "13299a500e193ee2c29b52a27ce7c1e3b645b1f6cd5857fb3563fcd1fc814885",
+      "leaf_keccak256": "0x94353af5ff33f885fa41c7ba2bc19d4e92e43f01b3ffd3dedfa004a4515669e8"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c170_20261123_215258_403.json": {
+      "bytes": 477207,
+      "sha256": "d8af21d717295895eddc2a0b0b63be18c4682f37207f8f591862051f6fab2a9c",
+      "leaf_keccak256": "0xb9638da916cdb5064d37549258da09e9891b81d6846043b82e18db80b4504013"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c175_20261123_215428_119.json": {
+      "bytes": 280499,
+      "sha256": "edecf5860c18a209e5ae596588f6b4d44f8a0e8cd1cef0dff5d229a560176859",
+      "leaf_keccak256": "0xf19a3c3de610e8d74a4575260a7f42b6d63faae3156ee642063ea7a98ae1c55b"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c180_20261123_215549_440.json": {
+      "bytes": 333970,
+      "sha256": "8d921b3faec047bd2f006ec110994c9ea1f29d306316a6e143f87124915bdd83",
+      "leaf_keccak256": "0x0d95b2331485a4e8c630881313cdcb7b9a52bd99bdd500ca213fa04a829930f3"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c185_20261123_215712_932.json": {
+      "bytes": 480136,
+      "sha256": "0bb311cfcda9f85cf103ff97e656b60a4d10ab3c735dea6127006206b440c7bf",
+      "leaf_keccak256": "0x258183f2455365c8dd190a8d7ed06575b2924b8332cef745f322f5f4fe8805bd"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c190_20261123_215832_542.json": {
+      "bytes": 476596,
+      "sha256": "3edbf1ac3ec7e81daa4b43478f52efc16d205f69aef0b401a58c02ae41ee8322",
+      "leaf_keccak256": "0x0848d0361afa3f866e568bd2bb71fa57f1b46dadcd5471e1ead3fe612c4a6729"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c195_20261123_215955_160.json": {
+      "bytes": 481581,
+      "sha256": "87cf83c3649ed17906ff152a56127a273dd5b6c999585fd34b1d183446d64422",
+      "leaf_keccak256": "0xe64aed3a21df322dae2f99dcedf9f5efb6c8b67296da9b14507baf81f2bd821a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c200_20261123_220113_770.json": {
+      "bytes": 481375,
+      "sha256": "12c08a4af3a7c8ee18d5eef567eb5a45d16bd6db92d3be3b40b25ace0b71d96d",
+      "leaf_keccak256": "0xe9de9f7cd3aa3659d73927fdefcb7de0a080cfc2d7ad95e7e35c301d873c92cd"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c205_20261123_220232_254.json": {
+      "bytes": 503931,
+      "sha256": "268ec5d5df4e1eac01ec100415302fd61c9f9700564dd55e8559328ef6bf12a3",
+      "leaf_keccak256": "0xc8eb2a72c72dfc9fcc4b6f6e3459b0f41cb3951ea81a3b473b5d507d4cff6131"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c20_20261123_211330_290.json": {
+      "bytes": 150511,
+      "sha256": "f8a7cffb79814a9cca32d8bb2476893fc71cdbd2e6d62935e4bd4241a035ed37",
+      "leaf_keccak256": "0xc010d9417b5c99ae05b3a484c4d50c7fe277f6035166715c0bc1580c0092cdb8"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c210_20261123_220351_398.json": {
+      "bytes": 506388,
+      "sha256": "113cc535503546b9f2bbdce3d9917973d63f72e427a734d927c9660d191c2a99",
+      "leaf_keccak256": "0xfaf8db4a03bfd0772cbba08e2b72849d233b3938113f3da7cc4903a50898e786"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c215_20261123_220507_809.json": {
+      "bytes": 420104,
+      "sha256": "8420a5a4d86cd72b7c7b10684d08716b2ba9bfc162088db3eed0327ba2f25a05",
+      "leaf_keccak256": "0xdf71a37c01a5595d8563d5cd64b3b856b1e82ac84075059e764e09c00e3a2bee"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c220_20261123_220626_207.json": {
+      "bytes": 157271,
+      "sha256": "7b2401762ed8f3ad887cac0f89636d590f64c2bd4b4012af6d28357d67cf147b",
+      "leaf_keccak256": "0xf086e3640756a2a5eee1d3c9c07c53f57f4c303fb5e597d51977a5a40b457ca6"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c225_20261123_220744_143.json": {
+      "bytes": 156784,
+      "sha256": "edd124d91091e77683efe3643f177353660ec56067842ec9eae381272ef6b661",
+      "leaf_keccak256": "0x38ba6d98bfe7e053c700365dcbf5e453cc7d80f23c11aab0cda85feb24c2f62b"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c230_20261123_220911_796.json": {
+      "bytes": 298035,
+      "sha256": "27cc8ebdfacf64cab1b408b53fd7661435cd8f21fed3d09372f7a04715e9e392",
+      "leaf_keccak256": "0xcfdc5af4b94c0c404edc56a011d93ad58cb0a6eb5bb39e776679e90e8d8f3551"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c235_20261123_221032_690.json": {
+      "bytes": 229411,
+      "sha256": "5fed8794ceb927ccdb595947d3bcbe96b1c609642dcf366d2da71381d655c020",
+      "leaf_keccak256": "0x7e814b99922a8220c5e3753ced9c4e590f366ad7814b40936b894ada2c463ab3"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c240_20261123_221152_769.json": {
+      "bytes": 416449,
+      "sha256": "2057f5ab870b2f8737381377436b30b1b1ab9f99a5144f8b16f03d97a3e7f274",
+      "leaf_keccak256": "0xd88fef3cdce200da5d96e235683bc5cf365444fa623f3b5e112da1ab0fa22eb6"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c245_20261123_221309_739.json": {
+      "bytes": 486179,
+      "sha256": "3bc4ad66f7ab0ea902080062dfbd03e6234e005bbaa092618dbdf0ebf67a1dd1",
+      "leaf_keccak256": "0xbf68a77966c1c9485e90eb0140292fbcb5777e88aa74e961a49077b53c1287af"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c250_20261123_221427_542.json": {
+      "bytes": 484125,
+      "sha256": "6b8e1486b9bcbbb3427087c6111e245389be46c88b5b9efca22803af657484f7",
+      "leaf_keccak256": "0x5d71ec6738d8febffd4e6fbdf0fd1bcb490d9452d42fa87521aa3d5d00e62ef8"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c255_20261123_221544_426.json": {
+      "bytes": 477924,
+      "sha256": "706e95c4d7d38bfb528218627bc0605f4478de0c8dd28d0ff9a0ba456bf92539",
+      "leaf_keccak256": "0xdde85c2f520890c93e35eada16d093bb9e893eb650a274e18f48713a08c6dd85"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c25_20261123_211446_463.json": {
+      "bytes": 152826,
+      "sha256": "a798f3161821b29415aa737b03ad36557665e8fa97c7fee0bfa22cc5d71ac430",
+      "leaf_keccak256": "0x95a252d42ab6bb59574113766e3854fd8d6123e15119d0aa31819a66457335bb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c260_20261123_221700_873.json": {
+      "bytes": 479733,
+      "sha256": "8d826a3ad773f43fc7f11d91478962bab1ef2ab9a70e63d3671269626abb3868",
+      "leaf_keccak256": "0xe732edd4f7d9134607fea370d967587f637bc7b447cee40b7f1d796f3ebb68b5"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c265_20261123_221818_337.json": {
+      "bytes": 487323,
+      "sha256": "c0fd9d9850f10302e3a81583ad15073acd34321505858fb88221be36059c84de",
+      "leaf_keccak256": "0x663c96b563c0b74ded1ed1931a569a72a1ad4432c76be3e75341915d6c6e174a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c270_20261123_221936_355.json": {
+      "bytes": 492119,
+      "sha256": "3f03fc0336f112776dedc5bae45bee491552f551d7f26321525a9cef0fedd38e",
+      "leaf_keccak256": "0xb7fddec31ee77d8bd9ac20492a2f7a2467a17150962cd1b52875ec74e213e6c5"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c275_20261123_222052_946.json": {
+      "bytes": 491675,
+      "sha256": "3ecbc0f897d40a9e581027a619add91e4b580b8440c897e7b7e53986e82066c8",
+      "leaf_keccak256": "0x3ebccd3ab2355028bd7c4acbc0767bf949c44f8c2f7deedd964101aee1773625"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c280_20261123_222210_173.json": {
+      "bytes": 484511,
+      "sha256": "24f748667acfbf8a6506c1af5476dc7b3aef676b56469980e57290c0704db6b8",
+      "leaf_keccak256": "0x912d77ce28c7050498c8a6d448145cc1ed5baa364f0f9e9444e4be1d7520c5bf"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c285_20261123_222333_238.json": {
+      "bytes": 421830,
+      "sha256": "08c8d7649bd291110ebe99bbbc3137213b2f706f13da08ab4b0de482b68cbd9d",
+      "leaf_keccak256": "0xab2cc7f5c72c987609fd46419c3ba311ba5ac53ac04c0a615949cca22a5d07c9"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c290_20261123_222458_378.json": {
+      "bytes": 417273,
+      "sha256": "b2d419f6df192b9cd0edc92d4aa3a5fa3edceb1304d9f7dd51ad00da30301421",
+      "leaf_keccak256": "0x8af183fed3597bdf19d6e5c0860a2b2140a86f8753d77bb42938fcc41a78d546"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c295_20261123_222616_069.json": {
+      "bytes": 221615,
+      "sha256": "7443fa7f8111484787a4ef95c52db527d47ce4d36f2f933a40291e87557304d8",
+      "leaf_keccak256": "0xff9afff18c6605ed7ff96cda04172625c6d9f80eab37ffa0f894f9fbddcbc797"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c300_20261123_222736_505.json": {
+      "bytes": 478724,
+      "sha256": "890d8885a439114dbac746768f3f428315ba65b308fab5bd2ce086989710c8fa",
+      "leaf_keccak256": "0x8f09e5e2499ad87c4185f9c7387685a704cf09120307b2947f34b99bae0e4f95"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c305_20261123_222854_121.json": {
+      "bytes": 480881,
+      "sha256": "19a7702ef2c702352d4f3e552434a939774442994022aefde9a670f280f97c2a",
+      "leaf_keccak256": "0x5b1bf3c274383c075b188676250528eb901e131e9fc41ecc3182c3771e791107"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c30_20261123_211603_180.json": {
+      "bytes": 149398,
+      "sha256": "e23b98d9fa72f88e2dd8ca2a6eabfdce37105246f20323457293ab7cc6d4af8e",
+      "leaf_keccak256": "0xda96c1e595f83f772e60aff46731940a38307d5efb7d8fc9746978433b88de41"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c310_20261123_223012_109.json": {
+      "bytes": 486175,
+      "sha256": "802d4627827dea8e8417330417f94f9edb28c0064f8b7d7360ab3e1f5f6607ef",
+      "leaf_keccak256": "0x0faea36f2cc7705c88c3147654e42f03e05412fbddf007c04e648d5c3a0840f9"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c315_20261123_223130_537.json": {
+      "bytes": 487586,
+      "sha256": "cd6fc1563d4346497570ebea3ade66e4e4e7180a53a4fa3b8276900c6cebb27b",
+      "leaf_keccak256": "0xb638b9da064504561c73190096b73b310cb1b1d3e87485e6a4dc450237aad02c"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c320_20261123_223248_694.json": {
+      "bytes": 491888,
+      "sha256": "d1e4065eac05a31d0244f1770fd4f27b740b4093095f209d5801b158b2e0450e",
+      "leaf_keccak256": "0xb06a98d269e1b25881cc4c19871db5efbe389e79b32a90e9d8ff27f20e890627"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c325_20261123_223411_827.json": {
+      "bytes": 490726,
+      "sha256": "74c20df5cf4721f3297df285e0a814722a40c81258a585467e3f09c328ff36a2",
+      "leaf_keccak256": "0xe6c623d84e538f9b00195d70638b97ee6a96dab98517ff482b37621ade17c483"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c330_20261123_223528_032.json": {
+      "bytes": 483542,
+      "sha256": "726ae422b73ba7bd063074d704b776a77f34f17f9714f1d95f4eaa99d6564080",
+      "leaf_keccak256": "0x76f98df05fd305c1320a2cc779b7ad86bd4d48c2d50290c85221106d2bd71182"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c335_20261123_223644_913.json": {
+      "bytes": 488333,
+      "sha256": "b263a0167cd6ee7c2ffc974d6995b8d8ab360af1f3fc6b0d2e1b9a4320978e5a",
+      "leaf_keccak256": "0xd43911cff670362c5de3140e81d89cd11173ef6cde6e0f555ff715f1debcfc08"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c340_20261123_223801_595.json": {
+      "bytes": 488539,
+      "sha256": "96505a6dd1ff5fb1517674ab6f5351c2921e6a949ad2e88e7f432df6ed58dd6e",
+      "leaf_keccak256": "0x9a4c79514096a20cd6505aebc04269a76c7e54623fa4efff268a5ecb7397f0ea"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c345_20261123_223930_863.json": {
+      "bytes": 300583,
+      "sha256": "8575f5f91301a7011fa576558d68a24184eba1d1e8eafe9fd688f7c2269992ff",
+      "leaf_keccak256": "0x535aaab7b746d15b7dbd4fc16b60485287e77bcbd4fcd75ec3208ba2f54a8e35"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c350_20261123_224052_750.json": {
+      "bytes": 434275,
+      "sha256": "83101e57248ec2799a4803c9ee2f6f25ddde87e7783f50a8da04a11bfa4f2df5",
+      "leaf_keccak256": "0x96567381c0dbf261aaa46be136106a3798c1557855a00f869b36db216e0ddee5"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c355_20261123_224216_542.json": {
+      "bytes": 174661,
+      "sha256": "33b73743d1069b82482446cc286e58ce379e6bf430f42cf7ef07013299a9aa7f",
+      "leaf_keccak256": "0x014b53257bf40407fe7fd4a7e18ece41e25fd4a9893e186ddcb564c94eeadd55"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c35_20261123_211721_261.json": {
+      "bytes": 151897,
+      "sha256": "a9763abea3bf41887f55a99a31d99573ad609c1428590dbc70a78a32fee63246",
+      "leaf_keccak256": "0x335c9d83469b642a2756eaf13a3d314f8232e5dbba516feba4c85f237a1a727b"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c360_20261123_224336_233.json": {
+      "bytes": 419423,
+      "sha256": "3703913b79f2d729dd9c112e3b1dd9816f1553d6a1f81f8f8961437496b82a31",
+      "leaf_keccak256": "0xbfc5adfd23966f277f921a6b3501a2d0f5415c171497e6fcead31d7e4bde7fdc"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c365_20261123_224456_091.json": {
+      "bytes": 482735,
+      "sha256": "89f9f55ffe5f6ebd475b03e64673c8ada41c63e40a3ef43fd1834594b01a7812",
+      "leaf_keccak256": "0x26cafda4c6a53241a0b69a7272626031564fc69bd2048392609f930fcadb6c36"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c370_20261123_224615_185.json": {
+      "bytes": 481287,
+      "sha256": "28407e79f233a19df1b66a50ae258e22ea53090aeeca65288bf19bdd6112aa57",
+      "leaf_keccak256": "0xbc9fe2c474441e9c097ba3c96c88d8069f10340a6d2f2fe6b836de9f000914a0"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c375_20261123_224734_858.json": {
+      "bytes": 478622,
+      "sha256": "fc8d8ddb9b2fc155a81504af19a8ce12bbaa24dfd43373e549e6928340355862",
+      "leaf_keccak256": "0x2611dd0c76a361b3d1d302d327e9855ee72ae1bdedc56f83b9ebcdf0b4dbe0cb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c380_20261123_224855_489.json": {
+      "bytes": 481965,
+      "sha256": "fa4578f05b1f916b9da65b4564691332adb8a16741a19c0498e8316b75cfa8f1",
+      "leaf_keccak256": "0x98db754dec3e8c4261f632f30d794a75518c9c582e7d9b3ade68c37d861cbe16"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c385_20261123_225019_540.json": {
+      "bytes": 489337,
+      "sha256": "474b36733529ab4b21fb6c684f6189102d0f20d7aaa0b3135a5255db0009a8a8",
+      "leaf_keccak256": "0x8d8e3a800a68a2ac81e35766d1d860c6c04fe24c569a888192bbf05179946bd4"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c390_20261123_225136_744.json": {
+      "bytes": 481092,
+      "sha256": "e37abf45facf5ff0f70f28614296bbb63125e49e2574cd915d83c80c1931a359",
+      "leaf_keccak256": "0xf8992c51f91bc8dc83d693edf601c8dff8b2ad4d9ebcb570cc666cf179befaad"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c395_20261123_225253_644.json": {
+      "bytes": 473335,
+      "sha256": "51b67151b0b01ae394cbc573a425c3ad283adf322d14d4e5510c795e83f832db",
+      "leaf_keccak256": "0x894dcdb3e05cd4a85f848a1398d01484822ea71ef63d0eb0e9b87c23965da3fc"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c400_20261123_225418_998.json": {
+      "bytes": 367761,
+      "sha256": "d1d2e9359cb49ccb1f68fa672c1f4c6bf557e69e86b2c836eb77aecb0bb16b4b",
+      "leaf_keccak256": "0x1355257b3fa743e82292ce1ba2d93b5cfca570cd4c2b5eee4cceda7bde7105ea"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c405_20261123_225536_434.json": {
+      "bytes": 353135,
+      "sha256": "83094cc3a73020637b708a2af2f870b52cd02f617c702024dd52c79b7cd6e728",
+      "leaf_keccak256": "0x43b112b607282bb4ce5a358cda456be03ab0fc54ae64f83f91af9bdacd625faa"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c40_20261123_211838_266.json": {
+      "bytes": 153986,
+      "sha256": "45c1161fdd4d9fb5d8bb9cab17f0e2b592ae8837d0f4254f3f0ef55f7d9cd0c7",
+      "leaf_keccak256": "0xb6d0cd3b271bf35c10262621286442f0ca50266cdb2c552cc284058665f79618"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c410_20261123_225651_931.json": {
+      "bytes": 187820,
+      "sha256": "55ddabb5f6c32f46d429164d297eaba3526d586b284df51eaf2d795e51f9fd57",
+      "leaf_keccak256": "0x8c7f33df1b77f7a14b89dd5fa56891e44d6c334a4925baaa934ded8d23b264fa"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c415_20261123_225808_254.json": {
+      "bytes": 286139,
+      "sha256": "d5b1243b75c638a9950e59a85791862e2b99d31190bfe8fd5dbeeab65221c059",
+      "leaf_keccak256": "0x34ce9f96a4b9244c8cb788e8e2380e7890a0a43e3c48430401d34394e5292585"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c420_20261123_225925_134.json": {
+      "bytes": 486612,
+      "sha256": "a34d3bca09ccf49843610bcd3d595a354dcadc04b40f16060b83e2aa65e01614",
+      "leaf_keccak256": "0xce2af281eacbcfb3c5220b4de087891f77dd6fd25a874c7a482b133e8ac7c457"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c425_20261123_230041_704.json": {
+      "bytes": 486757,
+      "sha256": "56d194714e17e2616c61f850ffed9585fc645ef891aea0a09dc3d3be3ebaf4f9",
+      "leaf_keccak256": "0xc86f50dc6cd34de60852879e8016127d7833474abe1f8fed918369f238e3f1d1"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c430_20261123_230156_702.json": {
+      "bytes": 485911,
+      "sha256": "12757b292a1bdfa5fc14ebc23845683fd8ea77461789e3c97f93b1099f1a9723",
+      "leaf_keccak256": "0xd94a2947e3f061eb9e41035a72d9d4e33c8f772284782f4417a84b87a959e7f4"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c435_20261123_230311_614.json": {
+      "bytes": 478884,
+      "sha256": "ecfd04aa0d8a938d61aca63cece8769edaf66e2514fe2c218bc0565a0d3b04d3",
+      "leaf_keccak256": "0xef0fd650dd3c81303f912cf087336844dccf692db52c0f8416a946f02e3213c4"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c440_20261123_230428_140.json": {
+      "bytes": 482985,
+      "sha256": "a987e12850cfc192c51a4c073eaf35f2c4082dda4e6a4391309e05f9e3860ee1",
+      "leaf_keccak256": "0x74946fcc11deb3fb514e464af0d84173bc65968b81943b0ce6abcb361bb0f351"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c445_20261123_230544_537.json": {
+      "bytes": 482778,
+      "sha256": "c5775de188950b16ce749e78e690e798e34c391592cb57e03485785348ea9d84",
+      "leaf_keccak256": "0xf51f741b0982eb7680ecd8db3140594c02c5d9c6cf3eadbb31cfb62e6a4bb32d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c450_20261123_230659_371.json": {
+      "bytes": 477064,
+      "sha256": "f4a5f464258f1d79610bfa93dd09be92dd37a7243cd991cea0a0fba3f5c29bcb",
+      "leaf_keccak256": "0x46258460e41150951c5949b31e4c442d3f5f757f3a83f4767963c3c16d5b44ae"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c455_20261123_230816_548.json": {
+      "bytes": 473178,
+      "sha256": "0c5ed9874afef84dfe35f9d0168e27a30cc89cb9403407d67a37cecfa2986d76",
+      "leaf_keccak256": "0x660ad5ecb00534a0ef41ab606cbf826e78d0d83ec0ff1b032de3d291193a02e2"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c45_20261123_211954_748.json": {
+      "bytes": 149552,
+      "sha256": "d905984fe5fd112ed9b3641b2160db66344db58b3c07310602921a9235bc48ee",
+      "leaf_keccak256": "0xc3676ff73188523341d1f0657a17ca96005b5f929451ad03d163a9a3dd6eaac5"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c460_20261123_230944_141.json": {
+      "bytes": 304310,
+      "sha256": "36769fa7794fc076b9e72184a77bebac00ea7f28bb54cc3f72b6755ee903d565",
+      "leaf_keccak256": "0x3ed400c87324ca2d7d71e62a3e45ffb00216d59faef3cd450af2865f2bd26ba7"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c465_20261123_231101_417.json": {
+      "bytes": 298952,
+      "sha256": "e37b17f688b5bbcbde937e7891f716b63059c7cb13bd6aee96f45797e47b26f3",
+      "leaf_keccak256": "0xaed439e95dc0c2b7552eaefcf0abfe4a35ed8d46fe041bc35ae8e94d22b6c6d0"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c470_20261123_231221_512.json": {
+      "bytes": 473259,
+      "sha256": "cb0ea77d6b73c671e84bde023dd8ad0bb8306c423d747b18ddfbc2be69a5d6b6",
+      "leaf_keccak256": "0x25d28decab9bbd8ae2cdd7517087db13182daea0b3f9fd16af43d925419b86bd"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c475_20261123_231337_447.json": {
+      "bytes": 405187,
+      "sha256": "a9b3fcf05af2d666ffcfde6716d0fc01649b658307310aa8c887fb2e13e71c86",
+      "leaf_keccak256": "0xa3382bfff58d1144a3d732c2d6584494bf9e94a12b3e6262bc0fb1cedfff6261"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c480_20261123_231452_010.json": {
+      "bytes": 324469,
+      "sha256": "93d201578d497a6b11217e6a1eaf8de2647f1aaab606d01cbf9746da136a1c82",
+      "leaf_keccak256": "0x6ae52b9cceb3dd0288984bd125f409b27d64b93045488d6ac74942caec0a3060"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c485_20261123_231606_826.json": {
+      "bytes": 470500,
+      "sha256": "83e45972a3aeece89651eac204a80666c87d8788e445d2b249b5b8061ff4fd6e",
+      "leaf_keccak256": "0x2e59b1e9f4dea8f00d592191b8dd16bc801a3d3140884e68aa868a9d9b19dbdd"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c490_20261123_231721_815.json": {
+      "bytes": 478776,
+      "sha256": "44be4aa29a848d3cf53b24bcf6444f06e21b8251ce674bd626cb6e28c01fe36f",
+      "leaf_keccak256": "0x93afa29eced46d6b533499b9cfd75a4fd97f384948eec3e7982f416f43ff07fb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c495_20261123_231837_636.json": {
+      "bytes": 480237,
+      "sha256": "ac3abde7374bcc3a73b113fb833687f0f8af6d6a71e6a087dfcc4447b9413f7c",
+      "leaf_keccak256": "0xc9dadf40c3ad2b6f54d83bbef4b29910d7d0f4d0d2d15fddee8db0cb119fe5e7"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c500_20261123_231953_541.json": {
+      "bytes": 501208,
+      "sha256": "4ad71c52763dc82cf75385ff808d086729c4091f94f41e396c678a909731f1c9",
+      "leaf_keccak256": "0xd0bf444933517485a4d3fc985faa4b3030c7389917baa2abeacc62210cbab62a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c505_20261123_232109_540.json": {
+      "bytes": 495154,
+      "sha256": "bd042924e27e01740427534bffa1c936ba810a10e4115f8f308156df5fc252cf",
+      "leaf_keccak256": "0x0aae89f9856ea1afd9afcdbc38de6464172426733a7e0438ba058a348ad5650f"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c50_20261123_212115_173.json": {
+      "bytes": 148353,
+      "sha256": "4eb991bc81a8c15e527c619589779255361dec6b15e6d167f59b3a8e445a9068",
+      "leaf_keccak256": "0xbd98e4e45b0329afbdc08d0cf92f1bc4a267ffceca65f44c1443e4d1e872083e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c510_20261123_232224_419.json": {
+      "bytes": 488363,
+      "sha256": "6d7d0651e2738cd0b09aa1814bc47f997caa80371ba4653e693a58e823dd79f9",
+      "leaf_keccak256": "0x923e19473454874d1c7b25515fd9a1a6fc01504478baaba93fb997c6820e0a01"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c515_20261123_232339_732.json": {
+      "bytes": 490887,
+      "sha256": "f5e4deb8bcd07bdee5ddbb3a10532afa0a2244d80186884eacb5efff2a331e06",
+      "leaf_keccak256": "0x67d9899f29426ed2de2069b48e76a955b40ee636477e8d74f2397c607959c5ab"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c520_20261123_232502_246.json": {
+      "bytes": 329754,
+      "sha256": "8bfd1055912396f7179ca384672e422ff166e3a42f19efcbec9d3bd21bdb4e89",
+      "leaf_keccak256": "0x0383b342ad36ac8a7b25c235372b92ebeaadc99aa12e79e10c815f41b2e1308a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c525_20261123_232617_375.json": {
+      "bytes": 204450,
+      "sha256": "125dc508b92cd6b6b7427e39ece80db35e1507469a4c06c4a9f5d9908585f24d",
+      "leaf_keccak256": "0xa6634d4bb8e6faa3f3f9740e40ef215fe6ea9467c5a3733dd01e973e24feb5ec"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c530_20261123_232731_985.json": {
+      "bytes": 203939,
+      "sha256": "32ce9f5f293b8ec94e54d9b1cae7d5f15b57ac52d25b096e725a5bc6a73a5cc5",
+      "leaf_keccak256": "0x64dd3b040ec0785bb86a908183c7026c455d1d0764445362d8fbcf4d4ae3d46d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c535_20261123_232847_601.json": {
+      "bytes": 269477,
+      "sha256": "b406a902ade14f3f71c72263cca8ed41079faf21ab72006af41d347d0a9ee4f6",
+      "leaf_keccak256": "0xade4b7fcf38686251655b8c3acf84aaa01d5c92ec43e5ca8f4a92f0dab0f3d01"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c540_20261124_020453_810.json": {
+      "bytes": 219855,
+      "sha256": "4cfb4a5531d77e3b918a5eb379cf6814d12448fb6621493c2b1717f9ae58d7c6",
+      "leaf_keccak256": "0xa740dbd6aafbdd4f371feec1e0dfa1d58cf997ade32b7d2afd52d2de7117ea58"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c545_20261124_020609_746.json": {
+      "bytes": 177124,
+      "sha256": "23fbf32714aa46f43ea0b35782c088756315d78141931dd3b2bfaac71b7463f2",
+      "leaf_keccak256": "0x25f5409df2db5f3a8b44acbc49e66b033bec3b27f3cb09e0d798a0d13b763254"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c550_20261124_020724_338.json": {
+      "bytes": 156209,
+      "sha256": "6d546c33e5ff0b9de1a48de3af3bf8c3bd86d7b8197c1c46adce1ff4c80d627a",
+      "leaf_keccak256": "0xabfd86668122b41e5c3e2ac0ef5d50a0768807af752fd1e87035b8a2e470e13d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c555_20261124_020839_254.json": {
+      "bytes": 150192,
+      "sha256": "b993393b90288b1b965ec856bb939c682bfecc524591c6ba653e04eb1fd7467d",
+      "leaf_keccak256": "0x3b92db509cf08372ca4413e77010ad93582de086f63ccf160cf5ef08900e1e8c"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c55_20261123_212234_814.json": {
+      "bytes": 151330,
+      "sha256": "d617aa319395530eafaa0b64fd0cc7c59b80a31c62b8c5fb73f731fb17282f48",
+      "leaf_keccak256": "0xcd85224696ccae3391a20a1f82a98cb101802ab330dd00408d7ca4d79dc53a49"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c560_20261124_020953_079.json": {
+      "bytes": 148368,
+      "sha256": "d39389e45462e6e68a98c5aaf5b80a9dfbc242bb24ae42b72583f87603edf8e7",
+      "leaf_keccak256": "0x6112ed3eb60f97af9272950ced053dd147347709e4917768b6ac900e87791ac6"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c565_20261124_021106_484.json": {
+      "bytes": 145833,
+      "sha256": "bbead2de6d24e243760263506e0accccba39415f98f37df5e81bcc496a0fde96",
+      "leaf_keccak256": "0x6d2eb7d0dd59c4b120368c4d153236ed59b8d8974212066ea7a865ff9b04a85c"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c570_20261124_021220_351.json": {
+      "bytes": 146995,
+      "sha256": "c70196bf2d42654b662b5b1dd4b5f2e8ca61663b4edebf88303bbd57d6cf8c81",
+      "leaf_keccak256": "0xada667e6b9616cdeea7fb308cfb207467a225651018ef372b248b9591c24a010"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c575_20261124_021339_511.json": {
+      "bytes": 141437,
+      "sha256": "afbcf93d5191800434220d7f3a9cb151d5bd6f3c0107c495f655f302ef7ac0a2",
+      "leaf_keccak256": "0x6e18cd74a82d568c4d556458d98c62a68f12a851af2d25c8aa727a7bf4497cef"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c580_20261124_021501_286.json": {
+      "bytes": 150263,
+      "sha256": "89913e121f2b0adbbbb84f0fb9fa49400a786b7480ca192ae82774401e94268c",
+      "leaf_keccak256": "0x17fc0d75ac9c6798db45f02455388210f06c7fed58cf2a6e35db736b2397ad60"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c585_20261124_021616_876.json": {
+      "bytes": 150236,
+      "sha256": "196fe1ea7b41d708432442108e03856ad015cbfd6553328792650e068acfe546",
+      "leaf_keccak256": "0x3ca54b47fa8bb6e644bbccef554d57a4047585b6ae18f46ec140366094ee860f"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c590_20261124_021733_689.json": {
+      "bytes": 151355,
+      "sha256": "41afe30548fb63e6adbd4dbf3eb4d8a0c38ef93dd3a9e548184a5a2afb89f0a5",
+      "leaf_keccak256": "0xe50496b2ac5bcc25c8b754e3947ed058f9541374e4d108ccf9c36c9c2bb02ecb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c595_20261124_021848_492.json": {
+      "bytes": 154041,
+      "sha256": "17d4bff29a6dc51a053e3e30ba35fac4c2713b366db37c9d7f8ab978aaf2d8c0",
+      "leaf_keccak256": "0x58dbe07ef18e4489a546be5fec792a290c5f9ac6ef876738ba937c93694a85d0"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c5_20261123_210909_280.json": {
+      "bytes": 218943,
+      "sha256": "76d3e8b74d571f40fb95bea9abb14ce80c32171af04311ce4d20911e0b71141b",
+      "leaf_keccak256": "0xb7ee439cfab2cf1760b191b870535779a7a0767c7b087a2d9fc45b18a20ded5f"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c600_20261124_022004_074.json": {
+      "bytes": 156821,
+      "sha256": "547b575ed1c3aa161fa4852fb38f9c49ff4fab4de810816e6e6ada4564046591",
+      "leaf_keccak256": "0x0b7c82ed05a0a15f9bca6ff7b971a36daa08f666d643484bbedaed9c5ec77a4d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c605_20261124_022117_885.json": {
+      "bytes": 150878,
+      "sha256": "937894db32d5e8c553c909cff17694ced74e49f68a6f6f04511d1b6f183db06f",
+      "leaf_keccak256": "0xcfc4f777fe9aa2fb12f324928db39a0d7243a8e4ddcd2b4e113614fb5b4541b6"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c60_20261123_212404_961.json": {
+      "bytes": 309957,
+      "sha256": "7a7c96c906e4187f5f70c44d61ab48fb39f01932ecb0051be04ab17f2fc21af8",
+      "leaf_keccak256": "0x610d72d28f6ca294b151ec59f7ff3483965f81066026ca1ec28992352908bef5"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c610_20261124_022230_885.json": {
+      "bytes": 142248,
+      "sha256": "97f7f914d6998cbbb51d406b0c31aaf62fe620b53b4a63d4720e15ca38fd54c9",
+      "leaf_keccak256": "0xb0dfbe77d51cec4caab4e06cb76774e59ebc0ff1192f719676537d017ba2997c"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c615_20261124_022345_158.json": {
+      "bytes": 151095,
+      "sha256": "bba4fbba72703287712eaa72a3ebe6c86f426e2a08f1f1bd49a9e74f7412895e",
+      "leaf_keccak256": "0x89edf2502c153f80af8f63f2a5ff9a967e6d2d545d2fc981c3de3ce86c3ab9cf"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c620_20261124_022500_880.json": {
+      "bytes": 159988,
+      "sha256": "669e6739ebc9f580c34e3910777540165a55c094533ea3d5fa81e5e3880fd67c",
+      "leaf_keccak256": "0x4dcfe5196124637c098cd788b7ff007b3865c088e68bb4cb682bf30159767414"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c625_20261124_022616_620.json": {
+      "bytes": 160555,
+      "sha256": "51b134147378fbd7f7c515ec5df12cb1fa501e680de77d6f23e421ca1bb2f595",
+      "leaf_keccak256": "0xe731403e8b16eab8a511199d83b0cc1f7204ef411a72bb7382c0e0cb7e756521"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c630_20261124_022730_760.json": {
+      "bytes": 153660,
+      "sha256": "f41de218a79cbe456a360dae91d048facb9ad9f2982d015317a3c62ea1e7d831",
+      "leaf_keccak256": "0x10d5597aaa62d0f6397d351393e954d7a227414eab3f68c5ed48e608f374d747"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c635_20261124_022848_193.json": {
+      "bytes": 144073,
+      "sha256": "666504d529df62152703f2b93144264a18884384ab5df1e20388c0d0f1e895be",
+      "leaf_keccak256": "0x09fc19a7df34421f0636acd2a09fb388bfd93c5ef2fc90dfbd3eea0861ede9b3"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c640_20261124_023008_120.json": {
+      "bytes": 143115,
+      "sha256": "91c7a7e54055af8fb0c683fe59e07bb5b6f75b6937a250324578d385fc3a2dba",
+      "leaf_keccak256": "0x122ccb054625f2988ed0a5e6d424f442d8abec1acdf8d8b6ff55caf6366d06a2"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c645_20261124_023125_249.json": {
+      "bytes": 141434,
+      "sha256": "8c3c01581e66d1398a83361be61344f5a21515adc0e886da48c83b98255ef7a3",
+      "leaf_keccak256": "0xeab69fc1bff3aebd4cb57fcd04faaf1bedcdda3d331f04a89c36ce88f3f3da5f"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c650_20261124_023240_371.json": {
+      "bytes": 140019,
+      "sha256": "bc5ccdb4f964a191a5222504e13c90636a87347113054660d5ab663064109cff",
+      "leaf_keccak256": "0x93b3f46b2f683e17b98db87904b7d382f29e67e1117d21233ff1a6ed7a03857f"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c655_20261124_023355_322.json": {
+      "bytes": 141275,
+      "sha256": "2d82db593deabd72d07e0d2e5b7a90f9442ccfa5b023f7b87e427ce645ae7b15",
+      "leaf_keccak256": "0x9cc3c18d44dc9260b6751eb7a58304b3ed2e2beb7295dbabe805895f6c4d8cc8"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c65_20261123_212524_557.json": {
+      "bytes": 350822,
+      "sha256": "a1323be475217a3dbada487802b264835c597eed42148ae4ca324126399c2d42",
+      "leaf_keccak256": "0x9b65ca5b77bc1cb865666cdd643eaa6ae6bf78ca465a947c45a0e38cd54574e9"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c660_20261124_023513_869.json": {
+      "bytes": 169516,
+      "sha256": "bb88846170ae50134a956ed524ac046bc4281446e96e41560d44092654103507",
+      "leaf_keccak256": "0xb87c6e5ff1b8da6c20cb684fb29845549035ffb4e77dd90f7e91e47a86bbde60"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c665_20261124_023629_327.json": {
+      "bytes": 163992,
+      "sha256": "27e55f7e1a18ee8ed92155fd22ca8f53b54ee7d43b6af6484726f147e1a5a402",
+      "leaf_keccak256": "0xc0f88771d4753c6e5470ed4d091a9a818764d17a3f137823b2d13f40f3f0b447"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c670_20261124_023744_354.json": {
+      "bytes": 159885,
+      "sha256": "1d89c9333a35a15627370a35b32ecffd70e5e31000b79f165fcdf955943bb4b0",
+      "leaf_keccak256": "0xecc5f38775ce3aeab4a81ea9f7d8a5007c38c113ad9fe92b737734da4f9e17e3"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c675_20261124_023900_055.json": {
+      "bytes": 161123,
+      "sha256": "5e56b99ba5b117fecf20977fab65d80dedd518533b58225db6144d1e7d5a22ca",
+      "leaf_keccak256": "0x5c64c61e51181ed45916aeed07a1797c7d16608d5da863b254bbc289ca82097a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c680_20261124_024017_164.json": {
+      "bytes": 163184,
+      "sha256": "3665b0fd0bb2a92a53af3a70f04451839af40e10b4b66c942e503b4a1979e948",
+      "leaf_keccak256": "0xcf782b4f65d46235685737a58ef4184c07f9e40050b81e59f233351a96d598ab"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c685_20261124_024136_108.json": {
+      "bytes": 170005,
+      "sha256": "896b0f17325d33f1b3902ea1879bf982407326ee83744dbcf8620df9ed29346f",
+      "leaf_keccak256": "0x77bf062bc77f1206c7547e51b809215d900b2bcc7c8140803405848bfa29e066"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c690_20261124_024252_616.json": {
+      "bytes": 160711,
+      "sha256": "eb9c405d804c09b64abf45f454bf5df042fd5b2760fee23912d16c82f66047b1",
+      "leaf_keccak256": "0xd4b5cf0ab3ecf012098e7ac931bc037dff77a7fb348bff89c5d3e2380dfe1384"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c695_20261124_024414_312.json": {
+      "bytes": 156789,
+      "sha256": "5d2b618a903ca0eae14168b5e8d26f3f4a3dcf9a733bea6d07642e5e309422e7",
+      "leaf_keccak256": "0x6cb0f10153ffc59220b70419bc19576be223cf1464ab3ae1c9b976b56f4b021a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c700_20261124_024534_130.json": {
+      "bytes": 149942,
+      "sha256": "334ae247cad4dcf82048271b564d9763a9638d6ec7470a8d1bcf02551eaccfc4",
+      "leaf_keccak256": "0xc1d723542ad855a7e7807e6f00919b445dc1a323ce5a02a5661394637120db6e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c705_20261124_024653_637.json": {
+      "bytes": 150194,
+      "sha256": "1d91823ee821f24130d5196e9a5664085c11bc479db725a2473e26b6bee5471f",
+      "leaf_keccak256": "0xb0f3a5f865dac7c4a89b068986dd5b9a304f9ac694f41f0303bb5df1b1bba645"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c70_20261123_212642_214.json": {
+      "bytes": 370977,
+      "sha256": "a84f640ced2cc54de872cc311d015250a0bf01507e0f22d8556123480d7d5be7",
+      "leaf_keccak256": "0xcc62f96800891fbda5c2cbae4e275bcc4422bee4254f767c98ac4d6620b120cb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c710_20261124_024809_302.json": {
+      "bytes": 151087,
+      "sha256": "c25c98c51b1cdea3439310efc9151704f71e79075e8b257b38d4e7077835c78b",
+      "leaf_keccak256": "0x165966ff2ccb180dc46bd038565a7b530fe51463e30958a0211ac3f27204fd61"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c715_20261124_024924_386.json": {
+      "bytes": 155972,
+      "sha256": "fc89a448f1509450177c6befc97700af215cefe99a12f99d480f5381e4741e54",
+      "leaf_keccak256": "0x5782ca69e99948f72a9ec8ab12e939e608a390646af037be6e05bd068348acf0"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c720_20261124_025038_433.json": {
+      "bytes": 151591,
+      "sha256": "6a9fcc1305125d11499369c6a7a7e005eb922b09d4757d90ff6b2f5cf1f0062d",
+      "leaf_keccak256": "0xea3ab63930d7525c10c673c688d80a91063a6a503868e66169d36bcd8b6f8e5b"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c725_20261124_025151_875.json": {
+      "bytes": 144108,
+      "sha256": "4466aedebb9243489fb50f2d7f785165b6352125e56e3ae907967fa042bd867b",
+      "leaf_keccak256": "0x7c5940bddea1f768ea6be606c08f17a42cb90bc1d875da4b8f03806f7539afae"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c730_20261124_025305_863.json": {
+      "bytes": 145652,
+      "sha256": "c9e987914138450ddc03b3e8c07ec7799fe7dea35800e0a7356b2b50d10632ad",
+      "leaf_keccak256": "0x2d9de73ac6907f61a21d4b2d6a8b769cb1471c47e62c0bef1de81fa86999ab58"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c735_20261124_025419_613.json": {
+      "bytes": 147064,
+      "sha256": "c765aa9cb723c86f67de69cb2b1be0ba758a50bd04fa0284fdcc79c945ef24b5",
+      "leaf_keccak256": "0x78df1ea10bc0822c949f6253fa7a224b8685b39706351a66f918b4b958ef40db"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c740_20261124_025534_187.json": {
+      "bytes": 147848,
+      "sha256": "241d7afc000dafb5ba94a9b8a1c0f41d3cef079303d0f005f0621188b9fdb72a",
+      "leaf_keccak256": "0xa178d6bd8a7bf63d928e2987751be6264e47f7ae5839c6e85a0f59d3b94cf481"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c745_20261124_025648_530.json": {
+      "bytes": 151605,
+      "sha256": "5dd9df33190836bcf853ff9ae203f65b2a6d3d0eb8877086aac94855c3870f9f",
+      "leaf_keccak256": "0x43024d029247a940c4880fed31edca6bb7c38a355d9395d177ea5356333443a2"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c750_20261124_025801_693.json": {
+      "bytes": 144031,
+      "sha256": "08af9ee977227bcea25e392e81e54f770145efaa6a75a3a52ae97bb1cd1da418",
+      "leaf_keccak256": "0x69c6718a405e8de268e60e55d6a98a17f7b42c514608fb7f888d6f2c49aa8931"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c755_20261124_025925_331.json": {
+      "bytes": 144366,
+      "sha256": "0eec4442b41b5f91e3792cfe0c7d2a53a242e0dcdfdffb53e15b86ea90b3d099",
+      "leaf_keccak256": "0x72cabd0de254c3d4b37357ad05b0c14173b4b2cd5d12572b8f798e0eda607a48"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c75_20261123_212759_677.json": {
+      "bytes": 147801,
+      "sha256": "aa3e9b1987b5c2f4a3d1189bf49f61e6167a841ca936baad23b4f10da37aa314",
+      "leaf_keccak256": "0x12a212485d3fc8a74e4f92b30e0fb0d9a87914ed484f394e00a3b1751a3bd7f1"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c760_20261124_030041_924.json": {
+      "bytes": 157202,
+      "sha256": "ab3333cb4c5b5ab8b17d080e819a35289841a0f9e18ffa170dcf1003f31c3f7b",
+      "leaf_keccak256": "0x53df95601f45bbba3b58680351c962b005db56a4ff0d6cbf7d0661f3c4711c7a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c765_20261124_030157_175.json": {
+      "bytes": 161407,
+      "sha256": "08f5a0030a86ca09fa5ef34a51d0108716c4b336323cb5acfcbb9f0eb16cc049",
+      "leaf_keccak256": "0xa032eb40f54777c12a1c9f3f0960af4a7372fe634a5e335528d3fcb1643889d8"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c770_20261124_030312_196.json": {
+      "bytes": 153804,
+      "sha256": "2a2d93e2b94255e53772bffc8a0ea4c2f714cc0f99848e79727ae50616712ffd",
+      "leaf_keccak256": "0xd6b552fc140ad281aecb75f04d92a0d1f2c5d44821eb0f3c9d9f8687154b860e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c775_20261124_030426_602.json": {
+      "bytes": 153708,
+      "sha256": "d6f284b15af362c3f19162aacf9a575021f46d6574c97bf2d2b2bd24b0c57729",
+      "leaf_keccak256": "0x94ea4ad78b0a7497858e0196aaf1f2a5289653603d92da0fed78ad1fcff0e506"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c780_20261124_030540_621.json": {
+      "bytes": 158229,
+      "sha256": "49a008e7cd514de1d989ced3511f32df2f01bbd183c73999a7f17b47f74325ad",
+      "leaf_keccak256": "0x32c7f8993a06832370062a71d84c1078c38c14bb81a406003608e4998875d36a"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c785_20261124_030654_417.json": {
+      "bytes": 151529,
+      "sha256": "ddc3c4eb14089890abbfc4c7c9a4a17dc1f9c3f2b188eb0fd8801658ccd80b1b",
+      "leaf_keccak256": "0x1745add7038d42b357d1844997d4df154932d8741f620b5d25c19cf43bd05fac"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c790_20261124_030808_707.json": {
+      "bytes": 148513,
+      "sha256": "41ce8c4b305ea6d1b2ec6391e12d78a4a0a6eb0a1334c66a2d994ca9faa3adf8",
+      "leaf_keccak256": "0x57024f2a34803b52b5dab347a9f3b0224d4132442ae7bd9ecb6c0eae4a1155a5"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c795_20261124_030922_547.json": {
+      "bytes": 151772,
+      "sha256": "5e9ce95bab0e356229be231a29a35deeb346edd61c5f1cd0b1e66892cbe16a83",
+      "leaf_keccak256": "0x0ece2a689e63ea9ace1ed176cfa6f2bbf5e4bc31dc4004752fc4623f4f2137d6"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c800_20261124_031036_602.json": {
+      "bytes": 163970,
+      "sha256": "f2a3ab74ef6e5a7e1e4ed6b4e7c09be04e54d18f9f0b93a4357980532951c9b1",
+      "leaf_keccak256": "0xc2d01552cc40c1d38126754c74d467a1722935a652fe229eaa88d7cd373465f7"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c805_20261124_031151_182.json": {
+      "bytes": 152839,
+      "sha256": "56ec4de4f1798ac48c177fc3f4028dfc9dd0d842b02c6d45fc8d914b44edf541",
+      "leaf_keccak256": "0x3b217de2d1ceae4f3715bd72fef1569d32736e1442ab5f77292f1b4d3327cb46"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c80_20261123_212917_466.json": {
+      "bytes": 148849,
+      "sha256": "3d5f859759395917713de3f5fe21d9302627b01b12d26b5221a41f05225061a4",
+      "leaf_keccak256": "0x62c87fddde2413e9c7f8948047c5133542817f9aed0eb02d0856378ae96c0a1d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c810_20261124_031306_355.json": {
+      "bytes": 159136,
+      "sha256": "024d5325828a35f494672d0b5e9fb1f7274db07d3220edf0a1d3e88d1c098e46",
+      "leaf_keccak256": "0x869dc1141d5b76a760d07877790bf741f63dcec8b658b2b3149de872a481973f"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c815_20261124_031426_724.json": {
+      "bytes": 151501,
+      "sha256": "57bde8995e25b08aa89e7b1ed82ab1a328dde4a7d61e40a10d3d220655b2e5ab",
+      "leaf_keccak256": "0x9626ed9f64aad0f4f01ad5155692bc856fe4326d7a267bee3eac44ac22c7d350"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c820_20261124_031546_851.json": {
+      "bytes": 157187,
+      "sha256": "e085afff662eab8d653b2f7048a3ae6cbd1036a7350a4d6e2144a450a3166969",
+      "leaf_keccak256": "0x764e210b1cef16d4349f4b7f22535c9df2671ea5f5f3a6949c1e1ca438df08fd"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c825_20261124_031705_584.json": {
+      "bytes": 154114,
+      "sha256": "5700a7424c77ddc7f4b78f6fd8ebfefe5a02147b7173db06e50743aa8aea36c8",
+      "leaf_keccak256": "0x3188693cf496a39cf254322e09071412cd69ef187440dd0ffa9d3cf6bcc3ca5e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c830_20261124_031821_340.json": {
+      "bytes": 151646,
+      "sha256": "1bfb4c6aea339ae416ce8a70a33dbce839942f816fbbe0ba5bb3f4950aa81e95",
+      "leaf_keccak256": "0x8911c4a1684cb5bce0195de5a9817b2eb4bddb1900bc29b672114c7cf0bad4e7"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c835_20261124_031936_712.json": {
+      "bytes": 149016,
+      "sha256": "cc332e04e951ae659fa9cdb605a942a623bdb45d57ae1966200c1caccaf9e6af",
+      "leaf_keccak256": "0x747925a5ced3c7b3c891b1129c0c4aa49bfe5ed57bb171a491c6dab47042ae28"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c840_20261124_032051_507.json": {
+      "bytes": 151788,
+      "sha256": "d6770fbf05170ab51db644a4521091e78bdaa7b610b69b8263c1fecda62ffec6",
+      "leaf_keccak256": "0xf50273dcfe6ab6f80c2a2796b5c42b8dc65404ebc265caeff1048b505ae7cde2"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c845_20261124_032205_809.json": {
+      "bytes": 150340,
+      "sha256": "ca3b5da0550f2e57131307ccd2bdeec3afe733e31dfd3d5632f6a1bc35bc9cf7",
+      "leaf_keccak256": "0x8df8e50c1097a3051e331d0e6808bf52a08ab31dc3f96fc4653f10f4677fa1a7"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c850_20261124_032320_092.json": {
+      "bytes": 149516,
+      "sha256": "53032df4c3eb214bb4abd3f816bc9debd3b64519eb9a8707b2a05e3df9d45ea1",
+      "leaf_keccak256": "0x7728edd5fcc7085edc43ab708b2614cf9ebfbfa00a5cef3d70ee0f21b354138e"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c855_20261124_032435_307.json": {
+      "bytes": 153333,
+      "sha256": "4406e053c1e606938154fec54ab079513edeb380885f67e6257d0198961cbc6e",
+      "leaf_keccak256": "0x4cf9132735fada923ca34c72c06f62520ce1fd3966dc5fadb2b51841394683d4"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c85_20261123_213036_868.json": {
+      "bytes": 151719,
+      "sha256": "642b1775e571c13936cd33ef6432f4a08fdcaf6b3df9e3f4d885f5b95139fd04",
+      "leaf_keccak256": "0x915de0f8b876036431ecd6e8d26d68a90efe7b0dfd62feea84a5e818f062e6b7"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c860_20261124_032549_956.json": {
+      "bytes": 154478,
+      "sha256": "0113ffce0c7947966e7a46edc0db2aed3e474d7c34959b23b961451bbf8b7529",
+      "leaf_keccak256": "0x6bf6ae9f99c51f591b00ef9e223f7f45ace64e655b80debd51c5777fe2c6a322"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c865_20261124_032703_554.json": {
+      "bytes": 147597,
+      "sha256": "b71e4e3669363ac0bc2a7b24e39734fc1fc20ed0f3c2b4b99238cd246cb75fbb",
+      "leaf_keccak256": "0x4fb2154f35a95843c895748a73381e1a119796d630200e657546b105ff97cf59"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c870_20261124_032818_008.json": {
+      "bytes": 146951,
+      "sha256": "db9cb941bae4d6795fe1c81f0b5ce252ab841ad2da649095bcd64581912f44cc",
+      "leaf_keccak256": "0xafcd36448229ce15055825a6c90c784185e0b312090aa4cf91fabd7426d7e1f9"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c875_20261124_032938_993.json": {
+      "bytes": 152350,
+      "sha256": "c310730ae84a00d06cf708c0a4fe768090d5a944faa7539969c9b247685aa218",
+      "leaf_keccak256": "0xf93066f79e88e1adcc3f09d1db846a271cd5044427bdc9c408169cb7a43aa326"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c880_20261124_033056_015.json": {
+      "bytes": 153853,
+      "sha256": "211d6d3fb5babc80d914a3e723563923e4e0d5f7882cbccea5a0225f08df2597",
+      "leaf_keccak256": "0x907db0b48ef426d74a4f87978952a23c8f4ee53747d52a868016163e3214644b"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c885_20261124_033210_053.json": {
+      "bytes": 155880,
+      "sha256": "291516d5135801fd56293f89b363e764f64e7e871e633169e20a4dad386a5f3c",
+      "leaf_keccak256": "0x476d5c3e90fb95d93af3f889e92af2f28c248349ca37bebc0b4f395540389420"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c890_20261124_033323_680.json": {
+      "bytes": 148090,
+      "sha256": "ca1ab8ee3994866caaffa063e4a235b03b6e9656d09cb37d915472129bf015fa",
+      "leaf_keccak256": "0x5db9d2c98aca72756e836284589b3ad924a0c7be1e146e3ff5f076c3309a4569"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c895_20261124_033441_485.json": {
+      "bytes": 157633,
+      "sha256": "ee96cd19b9d4c2bd2c0c0c8b7f7b82ba048ab82e48ffaa9425a2ea63ebb7d3d0",
+      "leaf_keccak256": "0xc5d3c387dabf0342b24d6e0b3dabbd250c51d3f718c908f5b0445e74c7238412"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c900_20261124_033558_713.json": {
+      "bytes": 177103,
+      "sha256": "0c6e1c61711f6bb55f7ed42a1eb6ed4d64cf6d6afaec29ccaafed37e7c0de97b",
+      "leaf_keccak256": "0x6559f4299f0630965cfa1666461f97b1e7e1baceb9f55067fb369a60a1c27f31"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c905_20261124_033714_984.json": {
+      "bytes": 154622,
+      "sha256": "4a050593d3af1459bf83898a16ccda68dd8327d0fb3a7e49f078dca8c1a348d2",
+      "leaf_keccak256": "0xaa7bed5ca2a6f7ffb7d52d24e5cb525043c4a945876f689303417760d1ab57cb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c90_20261123_213155_549.json": {
+      "bytes": 150323,
+      "sha256": "364093644eea2e43951c57155b0521b1ee6ea45282aed8bb14b76570f899cd5a",
+      "leaf_keccak256": "0xc9af643241026fa8a2464ef9e7ca388294c015539da7c43ae9278e7f44687c24"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c910_20261124_033831_422.json": {
+      "bytes": 150748,
+      "sha256": "c9a0ccd14aae418f9f0b57fc423fa7ab0aaad5da9d62e75daa1813e844f54590",
+      "leaf_keccak256": "0x1ab4ae3b21ee89103a282f17becfef12ae77e845ef62c71832f46c71d8b9dedb"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c915_20261124_033948_659.json": {
+      "bytes": 159833,
+      "sha256": "57e44bd18d6d0e420dd5eb3dc3659c97e2d50ca2304bcfa05792ea50c8c18e28",
+      "leaf_keccak256": "0xc7a404a9f6eff9a7668615b7a9162d18a6c41ed5d078b485242c656ae4871ab2"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_checkpoint_c95_20261123_213315_231.json": {
+      "bytes": 152107,
+      "sha256": "be497c104fceac54dcde8b2dd4be19e014cb7a2d6d8f28aab47bd664e4626a0a",
+      "leaf_keccak256": "0x8dd0749557b44a110875a63992cc939e939d378197378680ded99aa3accb326d"
+    },
+    "spaceRobDswarm/mana_steady_ledger/session_20261123_210750/mana_final_c916_20261124_034008_630.json": {
+      "bytes": 32883,
+      "sha256": "73bc633f7f66047079986cd092a6901341452e38159eae7c6cb65ba80a0910ec",
+      "leaf_keccak256": "0x7dd5c8c5273b7d6e8c2c06ee83af98d5055236858a6fbdfd0a1e88dbd1cfe9c2"
+    },
+    "spaceRobDswarm/manifests/Master_Global_Infrastructure_Ledger.json": {
+      "bytes": 753,
+      "sha256": "18ee4eb19de1a4c1e8720575f0e98696196ba5692d8ac1be21556a81e21d6bf5",
+      "leaf_keccak256": "0xfceb08066d3926863698d9c2335488dbe94ec785675aad4274def580650d3ae4"
+    },
+    "spaceRobDswarm/manifests/Sovereign_Equity_Anchor_Ledger.json": {
+      "bytes": 590,
+      "sha256": "cede38f2e110de9bf9d9ff9c4e7e5302bdf032411551a3fffee1e9ec9cb2ae09",
+      "leaf_keccak256": "0xc0ad03e8fbbf5c81714f1f41405b2893c8f67059bc61cc218af8b27855eb100c"
+    },
+    "spaceRobDswarm/manifests/SpaceRobDswarm_Merkle_Ledger.json": {
+      "bytes": 395,
+      "sha256": "aaca52d61bd015c9c58e33ca292c652002dd793fed5b1661c38910a1e7b77233",
+      "leaf_keccak256": "0xf2e2b073403c6b2844dc7b2947d61a05e6a35079770b5e42930ce8a128e161c2"
+    },
+    "spaceRobDswarm/manifests/merkle_dag_upstream.json": {
+      "bytes": 218,
+      "sha256": "6c41d5a2e3b36d9a83481fa398ad7b8992dd9e496eea478035fc27a5a960835f",
+      "leaf_keccak256": "0x3ba74c93218fa64ca2fa8f55cae5a9869d820c95601badb8d4b5e25cb071b14b"
+    },
+    "spaceRobDswarm/master_anchor_matrix.json": {
+      "bytes": 22921,
+      "sha256": "3033040df5e513b63d686dcbba12960a4bf52cf46bbafa7c63acdd02920fbab7",
+      "leaf_keccak256": "0xe7f76e12a2083eaf00fda43bcac7d28559d8305cdc7244657cd3971dca7ccfa2"
+    },
+    "spaceRobDswarm/master_chakra_matrix.json": {
+      "bytes": 25204,
+      "sha256": "e7cd93ae0206ad94caff7c2e5b2d35aded1cd0abb86d2ebe5ee0913aab9da406",
+      "leaf_keccak256": "0x7e75cab83504a19f80afc370b704cb2584dd715949bbabb1d69e21e808cb558b"
+    },
+    "spaceRobDswarm/master_grid_gravitron_matrix.json": {
+      "bytes": 4871,
+      "sha256": "deb8d81276a1180914cf012a41d7ef03afd104750a13d72a59e308608f95a041",
+      "leaf_keccak256": "0x12cb8486b7c2d699209ae0a5360ddc7d3b77eb394413c88f08d9f8f93b888171"
+    },
+    "spaceRobDswarm/master_lattice_manifest.json": {
+      "bytes": 148,
+      "sha256": "86cbe34c9cd46f465c90719d1dc46d37cff10b3224b0afcfd24b0c3b5d8a0731",
+      "leaf_keccak256": "0xceb46331d71f91f76282085991ae738f774c59c458968a2cc55cbbe54b671cc2"
+    },
+    "spaceRobDswarm/merkle_chain_ledger.jsonl": {
+      "bytes": 144,
+      "sha256": "a0fe3d742a1378a54c8008582461fa11c3bde406131e37eea766f9e4636f77e7",
+      "leaf_keccak256": "0x2501462607735832a9aca5398b7089facca7f73e80441c829daa832c5840c4a3"
+    },
+    "spaceRobDswarm/monolith_structure.json": {
+      "bytes": 201,
+      "sha256": "fc98ff62f176d628bff05ae2ff90d97d1fb8bafe9d7218fd4abb66bedfb33295",
+      "leaf_keccak256": "0xdb40a8dcf30173c4fc2b275ff6021441ae6c3b4cbf17b0c4361fa10a9ba55755"
+    },
+    "spaceRobDswarm/neigong_internal_state.json": {
+      "bytes": 356,
+      "sha256": "e648bbca9453c03c191dfaf8ad1c7e2b7e868c865f40ae6bcdf057b997a2ba7e",
+      "leaf_keccak256": "0xdadb29ab933ce9bb1e4619d581543890653c19294d51dfe0b50da1638716fefc"
+    },
+    "spaceRobDswarm/ollama_recycle_orchestrator/cycle_state.json": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "leaf_keccak256": "0x9e57bd40f3290a3ff264a97a15677a423527ac779307042a923e5fdcec98f01c"
+    },
+    "spaceRobDswarm/ollama_recycle_orchestrator/manifest.json": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "leaf_keccak256": "0x3f8fe1a96cbe29d30d9ba26b440f0986b88bfa3015002da063ff658d694f1438"
+    },
+    "spaceRobDswarm/qld_live_atmosphere.json": {
+      "bytes": 10633,
+      "sha256": "42d88c10a86e79bf02ad6316ee0dea91f1f0fefe393839f5f2d123ca9de440a4",
+      "leaf_keccak256": "0x711ee258117223cad70a841c363d4824541af2b19a672f9b269c5d074b79f251"
+    },
+    "spaceRobDswarm/qld_monolith_alignment.json": {
+      "bytes": 3511,
+      "sha256": "95c7fac816182446aec8c0de22ecbebff48b16bc4efe05735617ee65b69b0f0e",
+      "leaf_keccak256": "0x33338cd1ee6ec2e381d065738683302064df20b43b1080be035df31c2260dda8"
+    },
+    "spaceRobDswarm/qld_weather_telemetry.json": {
+      "bytes": 3889,
+      "sha256": "6188d977d768fb0bb89fab14e2304b872d375bc5a22b1b8766f43d5bad53238b",
+      "leaf_keccak256": "0x639c763760fee6e1b2c7ae0ef483cb54d085a120b841aaf7f332079e6c6d40ce"
+    },
+    "spaceRobDswarm/robdoe_witness_ledger.jsonl": {
+      "bytes": 550,
+      "sha256": "16eb34b0d7d40609092e5644ba5a7ca6ef12e774e2ffc1cb0c7737c32f3eb80b",
+      "leaf_keccak256": "0x1c0496fe96b0ca66b832ee237fc8a777e79259333b235afa940081c3d04c9161"
+    },
+    "spaceRobDswarm/sovereign_ghost_state.json": {
+      "bytes": 671,
+      "sha256": "f3c217dab651ed30c8a0d1598f09e78c1b905157f1bd699aae589805e29e09b2",
+      "leaf_keccak256": "0xb3761bd1251b8a9f8779f4aa39a8aac9492689ea69ab28317ae16b4e99efed55"
+    },
+    "spaceRobDswarm/suc_inc_acoustic_mach_ledger.jsonl": {
+      "bytes": 1295,
+      "sha256": "059970afb44724295b12744ad127306a244830a6e233c80503da441d7ec41642",
+      "leaf_keccak256": "0xd5e5a2a1b5b15b4f2ac0b1917e7358babb72ec26035a5effb7f0ca7af4a479ac"
+    },
+    "spaceRobDswarm/suc_inc_acoustic_mach_sealed.json": {
+      "bytes": 2325,
+      "sha256": "63479fa645da21b235f873532195f021d8c51035f187c87dc23ef50e966d013e",
+      "leaf_keccak256": "0xc93d21dcfecc04901d06037ac636f23edb36db3796e3ad3e13c080565c0876e2"
+    },
+    "spaceRobDswarm/suc_inc_unity_ledger.jsonl": {
+      "bytes": 884,
+      "sha256": "92439791b283fb5b783a4e4284eb2364530a22a4c0f44e5fde3140d49a32d9dd",
+      "leaf_keccak256": "0x95d17b9a7772eefdb131bf73133256fe113702fbae20fc86dde979097c024b9e"
+    },
+    "spaceRobDswarm/suc_inc_unity_sealed.json": {
+      "bytes": 1392,
+      "sha256": "98023476bd334d2b40ef456d39d18388dd1562f780af91352d1aa6540e033cab",
+      "leaf_keccak256": "0x047a4bae8bc80a5d51638d5c5f200c3b186cd7140b60bc0bbee73109e5f687c4"
+    },
+    "spaceRobDswarm/telemetry_matrix_map.json": {
+      "bytes": 1443,
+      "sha256": "030debe0e0fe47908827b3f966677b852eb91eb768224a41a9a7f64a7ec28087",
+      "leaf_keccak256": "0x824f292bac99552692b9149940da28b5e9679d710b07d88a9645f9b00aed0911"
+    },
+    "spaceRobDswarm/workspace_merkle_state.json": {
+      "bytes": 117491,
+      "sha256": "d296eaaa8be30c8c2428e82a903dcd56a8f52c2c61bfa68e5cf136709bbfada1",
+      "leaf_keccak256": "0xdab4074b2a6e2cd4f97e8551a7268466a34bc924e380a09ca72e065c669a6b48"
+    },
+    "spaceRobDswarm/wushu_reiki_ctrlc_lattice.jsonl": {
+      "bytes": 45390,
+      "sha256": "144c2ce054f0c613c56b471946248499cf35d7479bdb1e632eb978db3116a58a",
+      "leaf_keccak256": "0x81d19beb5b239e6d511430830f1ca3f5496d7167e6602342570487abb121b534"
+    },
+    "spaceRobDswarm/xyo_event_ledger.json": {
+      "bytes": 3407,
+      "sha256": "e4c15a1dbd3b126cfdf544fc07948661ea881bb747a2e33da0d8c9974d5d57d1",
+      "leaf_keccak256": "0x5ed748e0c7ea9f14677103ca391d3e62bc43efd59153ade8d5f79c26772418ca"
+    },
+    "tone_2000hz.wav": {
+      "bytes": 1920080,
+      "sha256": "8dbb3e4b293fac3abe1eea1f9cc606a417d3f6b3ea8a6504709a38d703cff93e",
+      "leaf_keccak256": "0x29fdcfa64646c4f4143ca8ca360888a11d622e342e248ff51a774c8a9dfaa3b8"
+    }
+  }
+}
