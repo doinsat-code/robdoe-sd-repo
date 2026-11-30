@@ -71,7 +71,6 @@ def encode_verify_inclusion(p: dict) -> str:
     siblings = p["siblings"]
     flags = p["isRightSibling"]
 
-    # 4 static slots: tokenId, leaf, offset(siblings), offset(isRightSibling)
     sib_offset = 4 * 32
     sib_encoded = pad_uint(len(siblings)) + b"".join(pad_bytes32(s) for s in siblings)
     flags_offset = sib_offset + len(sib_encoded)

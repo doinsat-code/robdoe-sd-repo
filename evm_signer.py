@@ -38,7 +38,6 @@ def get_evm_address(key_path: Path = DEFAULT_EVM_KEY) -> str:
     der = subprocess.check_output(
         ["openssl", "ec", "-in", str(key_path), "-pubout", "-conv_form", "uncompressed", "-outform", "DER"],
     )
-    # Uncompressed secp256k1 public key in DER ends with 0x04 + 32-byte X + 32-byte Y (65 bytes)
     idx = der.rfind(b"\x04")
     if idx == -1 or len(der) - idx < 65:
         raise RuntimeError("Failed to extract uncompressed secp256k1 public key")
@@ -48,7 +47,6 @@ def get_evm_address(key_path: Path = DEFAULT_EVM_KEY) -> str:
 
 
 def parse_der_ecdsa_rs(der_sig: bytes) -> tuple[str, str]:
-    # DER SEQUENCE { INTEGER r, INTEGER s }
     if len(der_sig) < 8 or der_sig[0] != 0x30:
         raise RuntimeError("Invalid DER signature")
     pos = 2
