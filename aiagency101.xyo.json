@@ -1,0 +1,19 @@
+{
+  "domain": "aiagency101.xyo",
+  "standard": "ERC-721",
+  "edition": "1-of-1",
+  "namespace": "xyo",
+  "linked_artifacts": {
+    "tone_2000hz_wav": "QmdsPss8QXJr6iuNT5GvbJXQSCVrsxW8wBreRUP1HtWNqU",
+    "wushu_reiki_ctrlc_lattice": "QmWth3CDzqVV17GT7XNfEUdpVVNFATp6PpkxbSqeY2RDpX",
+    "workspace_merkle_state": "QmUmZ5CTATtkeqLDJKJ1UiWmNQUWyFNe6AzR9DwVcdQZGc",
+    "xyo_event_ledger": "QmVipnLkdBK3pd2QLmrJDrUY2KN6r8Eknzw2igXfRyFWgd"
+  },
+  "namehash_or_labelhash_keccak256": "0x336fbb6967a9306fb67bd9d7cbc97a2c0fde61343e3351e2c07c8182e6c27aa7",
+  "token_id_uint256": "23265368770215002797535824755483335265611191279016202908190967489528951110311",
+  "witness_lantern": {
+    "role": "trinity_witness_lantern",
+    "host": "robdoe.com",
+    "url": "https://robdoe.com"
+  }
+}
