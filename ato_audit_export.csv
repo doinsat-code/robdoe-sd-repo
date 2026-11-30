@@ -1,0 +1,2 @@
+ts_utc,sold_units,est_royalty_aud,kdp_cap_aud,reinvest_50pct_above_cap_aud,spend_used_aud,remaining_spendable_bucket_aud,cash_buffer_aud,bundle_sha256,crew_seal_sha256,firewall_enforced
+2026-11-30T23:29:12Z,73,505.16,500.0,2.58,500.0,6500.0,13000.0,9ec7d5babebbad783bca498772da88db220492bcbd87112e0399a3257627353f,a37a53ef147782237ca8b48d15aea800682a5cc431e64a9f853c4e8a74f6c044,True
