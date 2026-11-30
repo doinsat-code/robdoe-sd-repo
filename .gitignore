@@ -5,3 +5,10 @@ node_modules/
 __pycache__/
 *.pyc
 cache/
+
+# Nested witness payload repositories (verified by verify_trinity.py)
+EnerGi/
+RobdoeDeepSeekN-V3/
+Witnessing_state_layer/
+atmospheric-truth-layer/
+spaceRobDswarm/
