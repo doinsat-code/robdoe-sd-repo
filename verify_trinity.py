@@ -1,11 +1,13 @@
 import hashlib
 import json
+import subprocess
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
 RECEIPT_PATH = REPO / "trinity_receipt.json"
 CHAIN_PATH = REPO / "trinity_chain.jsonl"
+SUBREPOS_PATH = REPO / "subrepo_heads.json"
 
 EXPECTED_ROOT = "0x73ed2ab125eb4a9a2b6223fee67cc3f4e2b5f7691b763622bb78d377770ef0fe"
 EXPECTED_CID = "QmZHHzMhY9iqjHLTkRbAVbUHAC4cjsbzZC2Y5g9oL7hP1v"
@@ -88,9 +90,36 @@ def main() -> int:
         print(f"FAIL: Chain[0] merkle_root_keccak256 mismatch -> got {first_root}")
         return 1
 
+    subrepo_count = 0
+    if SUBREPOS_PATH.exists():
+        pinned = json.loads(SUBREPOS_PATH.read_text(encoding="utf-8"))
+        for name, expected in pinned.items():
+            sub_dir = REPO / name
+            if not (sub_dir / ".git").exists():
+                print(f"FAIL: Nested repo missing .git -> {name}")
+                return 1
+            cur_head = subprocess.check_output(
+                ["git", "-C", str(sub_dir), "rev-parse", "HEAD"], text=True
+            ).strip()
+            cur_dirty = bool(
+                subprocess.check_output(
+                    ["git", "-C", str(sub_dir), "status", "--porcelain"], text=True
+                ).strip()
+            )
+            exp_head = str(expected.get("head", "")).strip()
+            exp_dirty = bool(expected.get("dirty", False))
+            if cur_head != exp_head:
+                print(f"FAIL: Subrepo {name} HEAD drifted -> got {cur_head}, expected {exp_head}")
+                return 1
+            if cur_dirty != exp_dirty:
+                print(f"FAIL: Subrepo {name} dirty state changed -> got {cur_dirty}, expected {exp_dirty}")
+                return 1
+            subrepo_count += 1
+
     print(
         f"PASS: Root={EXPECTED_ROOT[:14]}... | CID={EXPECTED_CID} | "
-        f"Artifacts={verified}/{len(artifacts)} verified | Chain records={len(chain_records)}"
+        f"Artifacts={verified}/{len(artifacts)} verified | Chain records={len(chain_records)} | "
+        f"Subrepos={subrepo_count} pinned"
     )
     return 0
 
