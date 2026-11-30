@@ -1,0 +1,12 @@
+{
+  "domain": "aiagency101.xyo",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAs76oOkxlSee6CqDgdlmL/yL7t7V3R5p2/aQTKiegjs8=\n-----END PUBLIC KEY-----",
+  "signatures": {
+    "3": {
+      "seq": 3,
+      "receipt_cid": "A519a9648b",
+      "arc_label": "SHA129600arc-E13858",
+      "signature_base64": "razGU68hY/XtKCazhDb/cR4A/b+tot+NsjNxEBGoLf+akegazogf+3fMo+legO7FpSEjuSXVj9phOxdlX9lxAg=="
+    }
+  }
+}

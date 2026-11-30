@@ -30,6 +30,21 @@
       "arc_keccak256": "0xe5fc3913738ce0b8ac87b9213eb68c48c82059906e2e435b28a2eca77502eb8c",
       "control_plane_sha256": "0x69073579d5e6a9c476b458dc6e29fbebbed7ac8891ebfda20ba6e7ed86dc5978",
       "timestamp_unix": 1796073559
+    },
+    {
+      "token_id": "3",
+      "seq": 3,
+      "scope": "Witnessing_state_layer-seq3",
+      "supply": 1,
+      "merkle_root_keccak256": "0x73ed2ab125eb4a9a2b6223fee67cc3f4e2b5f7691b763622bb78d377770ef0fe",
+      "receipt_cid": "A519a9648b",
+      "prev_cid": "A519a9648b",
+      "arc_window_sec": 129600,
+      "arc_epoch": 13858,
+      "arc_label": "SHA129600arc-E13858",
+      "arc_keccak256": "0xe6791923b0878febbda1938ba80e0ea2238012148949419ef26cc1a07bd821af",
+      "control_plane_sha256": "0x1a7d9d1bf298e5ef957e36cdc9657eca764dc129d1afee122574413cc97c0d20",
+      "timestamp_unix": 1796073898
     }
   ]
 }
