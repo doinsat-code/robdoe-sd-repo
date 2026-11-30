@@ -35,6 +35,28 @@ def main() -> int:
     parser.add_argument("--invested-assets", type=float, default=0.0, help="Invested / equity / tokenised assets")
     parser.add_argument("--liabilities", type=float, default=0.0, help="Total debt / liabilities")
 
+    # Separate real-world spendable cash tracking
+    parser.add_argument(
+        "--actual-spendable-cash",
+        type=float,
+        default=0.0,
+        help="Cleared, legally spendable cash separate from attested equity and model tiers",
+    )
+    parser.add_argument(
+        "--spendable-cash-currency",
+        default="",
+        help="Currency code for actual spendable cash (defaults to --currency)",
+    )
+    parser.add_argument(
+        "--spendable-cash-note",
+        default="",
+        help="Optional note on account/rail/settlement status (no secrets)",
+    )
+
+    # 96% / 4% model split
+    parser.add_argument("--liquidity-matter-pct", type=float, default=96.0, help="Liquidity matter share (%)")
+    parser.add_argument("--personal-me-pct", type=float, default=4.0, help="Personal (me) carve-out share (%)")
+
     # ERC-721 identity anchor
     parser.add_argument("--erc721-contract", default=ZERO_ADDR, help="ERC-721 domain/identity contract address")
     parser.add_argument("--erc721-token-id", default="", help="ERC-721 tokenId uint256 string")
@@ -54,8 +76,6 @@ def main() -> int:
         help="Fungible ERC-20 equity balance (defaults to invested_assets)",
     )
 
-    parser.add_argument("--liquidity-matter-pct", type=float, default=96.0, help="Liquidity matter share (%)")
-    parser.add_argument("--personal-me-pct", type=float, default=4.0, help="Personal (me) carve-out share (%)")
     parser.add_argument("--out", help="Output JSON path (defaults to lantern_dist/wealth_oracle_seq<N>.json)")
     args = parser.parse_args()
 
@@ -71,6 +91,8 @@ def main() -> int:
 
     receipt = json.loads(RECEIPT_PATH.read_text(encoding="utf-8")) if RECEIPT_PATH.exists() else {}
     net_worth = round((args.liquid_reserves + args.invested_assets) - args.liabilities, 8)
+    spendable_cash = round(args.actual_spendable_cash, 8)
+    spendable_currency = (args.spendable_cash_currency or args.currency).upper()
 
     erc721_token_id = (
         args.erc721_token_id.strip()
@@ -84,6 +106,12 @@ def main() -> int:
     oracle_body = {
         "protocol": "TRINITY_WEALTH_ORACLE_V2",
         "attested_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "actual_spendable_cash": {
+            "amount": spendable_cash,
+            "currency": spendable_currency,
+            "separate_from_attested_equity": True,
+            "note": args.spendable_cash_note,
+        },
         "standards": {
             "erc721_identity": {
                 "standard": "ERC-721",
@@ -148,6 +176,7 @@ def main() -> int:
     out_path.write_text(json.dumps(full_doc, indent=2) + "\n", encoding="utf-8")
     print(
         f"WEALTH_ORACLE_SIGNED seq={args.seq} net_worth={net_worth} {args.currency.upper()} "
+        f"spendable_cash={spendable_cash} {spendable_currency} "
         f"erc20={args.erc20_symbol}:{erc20_equity_units} erc1155_id={erc1155_token_id} -> {out_path}"
     )
     return 0
