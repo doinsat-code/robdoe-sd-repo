@@ -14,6 +14,11 @@ CHAIN_PATH = REPO / "trinity_chain.jsonl"
 RECEIPT_PATH = REPO / "trinity_receipt.json"
 DIST_DIR = REPO / "lantern_dist"
 
+DEFAULT_ERC721_TOKEN_ID = (
+    "23265368770215002797535824755483335265611191279016202908190967489528951110311"
+)
+ZERO_ADDR = "0x0000000000000000000000000000000000000000"
+
 
 def canonical_sha256(obj: dict) -> str:
     raw = json.dumps(obj, sort_keys=True, separators=(",", ":")).encode("utf-8")
@@ -21,12 +26,34 @@ def canonical_sha256(obj: dict) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate a signed Wealth Oracle attestation tied to a witness sequence.")
-    parser.add_argument("--seq", type=int, default=3, help="Witness sequence number to anchor against")
+    parser = argparse.ArgumentParser(
+        description="Generate a signed Wealth Oracle attestation with ERC-20, ERC-721, and ERC-1155 references."
+    )
+    parser.add_argument("--seq", type=int, default=3, help="Witness sequence number / ERC-1155 tokenId")
     parser.add_argument("--currency", default="USD", help="Valuation currency code (e.g. USD, AUD, EUR)")
     parser.add_argument("--liquid-reserves", type=float, default=0.0, help="Liquid cash / treasury reserves")
-    parser.add_argument("--invested-assets", type=float, default=0.0, help="Invested / digital / tokenised assets")
+    parser.add_argument("--invested-assets", type=float, default=0.0, help="Invested / equity / tokenised assets")
     parser.add_argument("--liabilities", type=float, default=0.0, help="Total debt / liabilities")
+
+    # ERC-721 identity anchor
+    parser.add_argument("--erc721-contract", default=ZERO_ADDR, help="ERC-721 domain/identity contract address")
+    parser.add_argument("--erc721-token-id", default="", help="ERC-721 tokenId uint256 string")
+
+    # ERC-1155 witness edition reference
+    parser.add_argument("--erc1155-contract", default=ZERO_ADDR, help="TrinityWitnessEditions ERC-1155 address")
+    parser.add_argument("--erc1155-token-id", type=int, default=0, help="ERC-1155 tokenId (defaults to --seq)")
+
+    # ERC-20 equity & reserve reference
+    parser.add_argument("--erc20-contract", default=ZERO_ADDR, help="ERC-20 equity/reserve token contract address")
+    parser.add_argument("--erc20-symbol", default="RBD-EQ", help="ERC-20 equity token symbol")
+    parser.add_argument("--erc20-decimals", type=int, default=18, help="ERC-20 token decimals")
+    parser.add_argument(
+        "--erc20-equity-units",
+        type=float,
+        default=None,
+        help="Fungible ERC-20 equity balance (defaults to invested_assets)",
+    )
+
     parser.add_argument("--out", help="Output JSON path (defaults to lantern_dist/wealth_oracle_seq<N>.json)")
     args = parser.parse_args()
 
@@ -43,12 +70,43 @@ def main() -> int:
     receipt = json.loads(RECEIPT_PATH.read_text(encoding="utf-8")) if RECEIPT_PATH.exists() else {}
     net_worth = round((args.liquid_reserves + args.invested_assets) - args.liabilities, 8)
 
+    erc721_token_id = (
+        args.erc721_token_id.strip()
+        or str(receipt.get("domain", {}).get("token_id_uint256") or DEFAULT_ERC721_TOKEN_ID)
+    )
+    erc1155_token_id = args.erc1155_token_id if args.erc1155_token_id > 0 else int(rec["seq"])
+    erc20_equity_units = (
+        args.erc20_equity_units if args.erc20_equity_units is not None else args.invested_assets
+    )
+
     oracle_body = {
-        "protocol": "TRINITY_WEALTH_ORACLE_V1",
+        "protocol": "TRINITY_WEALTH_ORACLE_V2",
         "attested_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "identity": {
-            "domain": "aiagency101.xyo",
-            "erc721_token_id": receipt.get("domain", {}).get("token_id_uint256"),
+        "standards": {
+            "erc721_identity": {
+                "standard": "ERC-721",
+                "domain": "aiagency101.xyo",
+                "contract": args.erc721_contract,
+                "token_id": erc721_token_id,
+            },
+            "erc1155_witness_edition": {
+                "standard": "ERC-1155",
+                "contract": args.erc1155_contract,
+                "token_id": erc1155_token_id,
+                "supply": int(rec.get("erc1155_supply", 1)),
+                "merkle_root_keccak256": rec.get("merkle_root_keccak256"),
+                "receipt_cid": rec.get("receipt_cid"),
+                "arc_label": rec.get("arc_label"),
+            },
+            "erc20_equity": {
+                "standard": "ERC-20",
+                "contract": args.erc20_contract,
+                "symbol": args.erc20_symbol,
+                "decimals": args.erc20_decimals,
+                "equity_balance": erc20_equity_units,
+                "liquid_reserve_balance": args.liquid_reserves,
+                "currency": args.currency.upper(),
+            },
         },
         "witness_anchor": {
             "seq": int(rec["seq"]),
@@ -80,7 +138,10 @@ def main() -> int:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     out_path = Path(args.out) if args.out else (DIST_DIR / f"wealth_oracle_seq{args.seq}.json")
     out_path.write_text(json.dumps(full_doc, indent=2) + "\n", encoding="utf-8")
-    print(f"WEALTH_ORACLE_SIGNED seq={args.seq} net_worth={net_worth} {args.currency.upper()} -> {out_path}")
+    print(
+        f"WEALTH_ORACLE_SIGNED seq={args.seq} net_worth={net_worth} {args.currency.upper()} "
+        f"erc20={args.erc20_symbol}:{erc20_equity_units} erc1155_id={erc1155_token_id} -> {out_path}"
+    )
     return 0
 
 
