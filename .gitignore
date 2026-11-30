@@ -1,0 +1,7 @@
+.trash-storage/
+LOST.DIR/
+Android/
+node_modules/
+__pycache__/
+*.pyc
+cache/
