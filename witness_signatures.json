@@ -7,6 +7,12 @@
       "receipt_cid": "A519a9648b",
       "arc_label": "SHA129600arc-E13858",
       "signature_base64": "razGU68hY/XtKCazhDb/cR4A/b+tot+NsjNxEBGoLf+akegazogf+3fMo+legO7FpSEjuSXVj9phOxdlX9lxAg=="
+    },
+    "2": {
+      "seq": 2,
+      "receipt_cid": "A519a9648b",
+      "arc_label": "SHA129600arc-E13858",
+      "signature_base64": "cOeEv+2TOq30qswCHp/5zFq5F2l4Qi8EQ3M+cZqGI5BDWJuaJKi2oosXjhNe2554MdMh6JQfnSXs2EzQTdt+Cw=="
     }
   }
 }
