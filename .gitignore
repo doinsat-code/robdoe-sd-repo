@@ -16,3 +16,4 @@ lantern_dist/
 .crawl_cache/
 roothash_timepiece.json
 0w_oracle_audit.sh
+0w_full_bundle.sh
