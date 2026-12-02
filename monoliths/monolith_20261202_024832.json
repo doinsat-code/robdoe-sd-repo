@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-12-02T02:48:32Z",
+  "currency": "AUD",
+  "fiscal_rule": {
+    "tax_reserve_rate": 0.32,
+    "net_split": {
+      "owner_draw": 0.5,
+      "reinvestment": 0.5
+    }
+  },
+  "ledger_baseline_10_entries": {
+    "realized_gross": "22243.07",
+    "tax_reserve_32pct": "7117.78",
+    "realized_net_68pct": "15125.29",
+    "owner_draw_50pct": "7562.64",
+    "reinvestment_pool_50pct": "7562.64",
+    "reinvestment_buckets": {
+      "hydro_drilling_ops": "2600.00",
+      "domains_and_course": "1800.00",
+      "liquidity_pools_uni_v3_01": "1600.00",
+      "touchable_side_pot": "1562.64"
+    },
+    "pipeline_items": {
+      "robdoe_domain_01_gross": "4000.00",
+      "robdoe_domain_01_net_est": "2720.00",
+      "55sol_move_gross": "0.00",
+      "theaiagency101_xyo_gross": "0.00",
+      "payid_test_gross": "0.00"
+    }
+  },
+  "liquidity_and_internal_state": {
+    "cleared_bank_cash_aud": "0.00",
+    "payid_spendable_now": false,
+    "internal_liquidation_gross": "1000000000000000000",
+    "counts_as_new_external_bank_cash": false
+  },
+  "digests": {
+    "sha256": "d3c55d14ff469228641fa75c367e6022ca7b1c2021daeecee28673bae922eaf4",
+    "sha3_512": "1ea36d8e2759e98fa8d482b53b858de34faf6233c27d3fa873946a9e47bfade5fe0c8bcf278a07e796f30e6b5b42c4b72ae87beb2a7493528d91ea2142af4feb"
+  }
+}
