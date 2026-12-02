@@ -1,1489 +1,2047 @@
 {
-  "tag": "dag-20261202-025204",
-  "previous_dag_root_sha256": null,
+  "tag": "dag-20261202-025258",
+  "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
+  "previous_dag_root_sha256": "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053",
+  "merkle_tree_root_sha256": "c7c531171d620ab6ec3ac8494c52e613926ac5ce880200c24d962f12fa5e23c5",
+  "tree_depth": 9,
   "node_count": 185,
-  "dag_root_sha256": "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053",
-  "dag_root_sha3_512": "2b5416c0b0107f4e3c31b21645b2580edab946fb9384449bdbe743bb8412d49379c3d48cb031f2c40d78932eadd69db8a58367d9f7ebe98ee3fba1575abe7798",
+  "dag_root_sha256": "2dd375b115ac43faba334a5ae242f0827c8ed1d57bca0e5daadf0579b6885579",
+  "dag_root_sha3_512": "7f79035bebe003d2a96c7b042378025a7ea9d5895e0efc61dbc755db1ee7965e24fc80d19da03d660acd3283eb914a21a9b6d59d711651ac756e6727b2891887",
   "nodes": [
     {
       "path": "monoliths/latest_monolith.json",
       "size_bytes": 1311,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "794540f58f2840f2b8916537040e950b0bd6804cce4850b15da3ad2938bd5258",
       "sha3_512": "0b2d855d1aa4654845798a41e8cf831c464ec79990cac06f0f7212878f35557a4279593d66fefcc6a5e1675d69cf790acb12536ca56bfa531a2381464466a35d",
-      "dag_node_id": "281370a777ab3c9bf19d44603ac931d47a077e65f51b2f54ae280c5bae6d3fa0"
+      "dag_node_id": "68141ec7bc9d20306af1c185dfc13a6db6b440046636652238a561e8939be66f"
     },
     {
       "path": "monoliths/monolith_20261202_024750.json",
       "size_bytes": 0,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sha3_512": "a69f73cca23a9ac5c8b567dc185a756e97c982164fe25859e0d1dcc1475c80a615b2123af1f5f94c11e3e9402c3ac558f500199d95b6d3e301758586281dcd26",
-      "dag_node_id": "ad47ee378048292c333cb938d60d45fb0ea935b7a143ff144702a0f8eba5c6a6"
+      "dag_node_id": "0f65d5f1fc8a5d76fb3eb1c29919401e6fc32f4e72e5ab976b6f8ff2d70aca73"
     },
     {
       "path": "monoliths/monolith_20261202_024832.json",
       "size_bytes": 1311,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "794540f58f2840f2b8916537040e950b0bd6804cce4850b15da3ad2938bd5258",
       "sha3_512": "0b2d855d1aa4654845798a41e8cf831c464ec79990cac06f0f7212878f35557a4279593d66fefcc6a5e1675d69cf790acb12536ca56bfa531a2381464466a35d",
-      "dag_node_id": "4517ade980f05f3c46b1e770764f09edf36233642dc0d079d00703e08c9cd324"
+      "dag_node_id": "72a635e8537f573c6e70553383850d17db9ea7aebba73800fe08ac54b6a176bd"
     },
     {
       "path": "monoliths/monolith_manifest.sha256",
       "size_bytes": 460,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "6e704d422151a97d4440e90ec030de69e150245572ee7db5e9ddd48091fc3663",
       "sha3_512": "5e4beb6b252e785940022f436c07a2aef7f714e247a4da96746f660341a450fe2ffe55a50f486f26861c68be1d899f9bd1501226b2048fb654eef87bfdb3288e",
-      "dag_node_id": "76b54499a43ca45013ff48594fca9cc93a83dc6a7c33c831038fe498ae059d96"
+      "dag_node_id": "fe1c02273821e8268978efef451c886d43c3a35ab9550f1c21690481a32612eb"
     },
     {
       "path": "/data/data/com.termux/files/home/robdoerootauthority/telemetry/cash_sprint.jsonl",
       "size_bytes": 4069,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d848310f18f5d6f3d1bf3654c8515f29a17abff2623399111deae5e92b35f460",
       "sha3_512": "8d8d6b9774d58abf0e3ba62ff5fefaea77056108fa1da6eae553b3043b784b7a9142c40f456e903aa4ac158195b2c83d8211bfefd60025b31bcfed48a427841d",
-      "dag_node_id": "13747a4c2246ec08f04acde639ec9e3687e0505a06d5672170315387757c350d"
+      "dag_node_id": "7324c02548766ff4dffe6178e653d52c71cd63f29bbc020291676559232c1b66"
     },
     {
       "path": "/data/data/com.termux/files/home/robdoerootauthority/telemetry/cash_sprint.jsonl.bak.20261202T013729Z",
       "size_bytes": 2474,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ca799cd87e7786285b86d6835fa8547a7263d7dfad4b27cc01ffab1bf4263338",
       "sha3_512": "ff5be8260691fbbda164ef1eaded106666eeb360667e327c52a70823df80ad23bc6910c5e7a216e3c7d3f77a2f2bc39c13158bcc993393aff8c420cd272f23d6",
-      "dag_node_id": "4cb579b577fef62052d5bea475131104eb5d33865b2ba049a1065fa52857aab5"
+      "dag_node_id": "4c12a86e9b245b64341b6a061053f7002437e5bbf8eb9fed59583e3803b4dcd5"
     },
     {
       "path": "/data/data/com.termux/files/home/robdoerootauthority/telemetry/eth_ticks.jsonl",
       "size_bytes": 456,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "223c06e9b44240b599a447e27936efb9588db8970d8c090d3bb0efc98ea3ee87",
       "sha3_512": "de58242efeb4462ae7b5b902d14845595b57470256ee6384dab76be8c6ba478b6957ec0f2fc543c5df14fb9412c972926be7d1b402720288aee8f37f3c94e5a9",
-      "dag_node_id": "832cb22c96f7ffcb6a81426943414aec9f6a19b64559851356c7848a4dd2927f"
+      "dag_node_id": "68df7d2c34aa883482a1fce87d8e954a80687294b2d33b8e57dfb84b0ed48531"
     },
     {
       "path": "/data/data/com.termux/files/home/robdoerootauthority/telemetry/latest_onchain_attestation.json",
       "size_bytes": 1311,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "794540f58f2840f2b8916537040e950b0bd6804cce4850b15da3ad2938bd5258",
       "sha3_512": "0b2d855d1aa4654845798a41e8cf831c464ec79990cac06f0f7212878f35557a4279593d66fefcc6a5e1675d69cf790acb12536ca56bfa531a2381464466a35d",
-      "dag_node_id": "a316c781ebdf39a19c0f48fdef07831ab5764c6a6c77467d0ab856e0c6c148d8"
+      "dag_node_id": "19093883010dd603d3a8368c284733a8f2fcbaeac1cd809a4164d0c8645f4cc9"
     },
     {
       "path": "/data/data/com.termux/files/home/robdoerootauthority/telemetry/portfolio_snapshots.jsonl",
       "size_bytes": 1176,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d33dae6d2bc2a3555bb545c17c1673fa9e5f1f073ec6f57d8fdcc56b0ec1bb4b",
       "sha3_512": "2d5106aa333d8b0b9d86804265b8f618f554d73638629f1428b26f4d56109377c115d8a521722f364c349fa90913ea840c452751dc7a348d66ca3a9cf4ca39e4",
-      "dag_node_id": "8dbabd44045883cf6f54daea747c76e657ddfaba47c0b02a3a64174b13071a96"
+      "dag_node_id": "e65a87974da9f3309f7d58c6fa52ec49271e596d0bef5b8b71d08816c8453ecd"
     },
     {
       "path": "0w_activate_run_1754.sh",
       "size_bytes": 4569,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "4ff7b9b9d961be64d37c1593c825f45d425253225eb8b673160b2a99f6be6d0f",
       "sha3_512": "8a0011d342640f47d9b1562e743ff65b24ec704eb999e64b4ab22cf1acf8c7b5eacb2d9f44e472702a3ca2e863108c67318cf181e0b96d0ebd2a4aef80178607",
-      "dag_node_id": "2a3fb9afaecbe87692ffb3d1b9b948d317e7ecc9949409cfa01b2f455273b549"
+      "dag_node_id": "b5e3ffce91686683ad040ae83eb59baef63cabca46c8fee16f2017acb765b493"
     },
     {
       "path": "0w_activate_run_1754_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "2e8ac8f47142deb51fe785317a8ab993ffb25724567f23043178195ef63796fa"
+      "dag_node_id": "c5a35448614bb46c8f36c9d8ac3e06f2e23cda1a7fd98b57bd3e65778017aec2"
     },
     {
       "path": "0w_active_state.json",
       "size_bytes": 772,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f3fe173aaab55d91999d502da21a3b02dbcb4c8f30a8962118375813d4cb9e5f",
       "sha3_512": "e8d1d240904f254c8e5f68c3e105cec4ce6056d650da1d329c3a5719f35e4ac5046bcc9b2988a5a9c6739be70124df6a8a559cdc46118aca3cb9a117f860f37b",
-      "dag_node_id": "04ad0ee11409617031ac44292977a50101c07c12daf0cd303e634451823e64b0"
+      "dag_node_id": "d4b019cb4dfea61ac298505387a479b95ef24fe0b009a03e7674ddfa43265695"
     },
     {
       "path": "0w_bash_now.sh",
       "size_bytes": 4545,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ef43a89ee437cb106cfad026be2dfbfcbaefe4565afdd68f1645cd58f9e53f40",
       "sha3_512": "abb4358d42d8f47d23ce886db825abbd18b0592b05f480f6aaa10dd6754f5379dd678c833cfb74230540955a2014d35ea4e2b92d7f8e434bf8a3ab9d39d5654f",
-      "dag_node_id": "65cbbbbef5176820c1c0ed2cc91a69c3b0ec8c74abe9c69d1ae48c8802dba36c"
+      "dag_node_id": "1b76a339c99fa9371f5004d5b4252a81d1243b21a47395f5742c90dd2791e898"
     },
     {
       "path": "0w_bash_now_1752.sh",
       "size_bytes": 4555,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "6227c409646a1f7d9655ad40dc96f0f882c82cd021de73cfbb7e1dde2f0e106f",
       "sha3_512": "beb0f3c2e1abc8fed4a15560586afebd67a32c0fb02793da694e24b5e2833befb215b514f4dbf5a9302d27ac3b36ecc1f0a38f9c0948a41e49a0d59558ec3887",
-      "dag_node_id": "ff49181bf459d2acba641ceac556497eadf673144660da2975ce792e23975210"
+      "dag_node_id": "f7a86f6e56930f5163d0c14e8da4c7df6978374e7430ad6e44dceeaa5dff5118"
     },
     {
       "path": "0w_bash_now_1752_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "a42273433b5805319a1aa1f3a69b70f6ec9c4360423c36c6a743fd78c4657c47"
+      "dag_node_id": "c213adba3b2dc63768458791f05f2909281bde047d159145e01b02abaa13cf92"
     },
     {
       "path": "0w_bash_now_1758.sh",
       "size_bytes": 4555,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "45ab0ec925de59cd41f41c82929ebe2dc70436d5e35cbf025f8480e7404707ec",
       "sha3_512": "37afcc6cc6c7dc2da13d13a114df06b726e4c39ebcce37e25b4b61979a4dbf431f52e94bb0f0e9e45e681863f3632049e38ae22971d3308ea29b4c25c7e45e3d",
-      "dag_node_id": "d8060150f22591daf9feaccd513e0f0044b3305fc453b49e408c53daa25cc8a1"
+      "dag_node_id": "9a9a1c966b4bd7649032364154f5a49ceb8e30204fb3c0a5926398e47efc8ddf"
     },
     {
       "path": "0w_bash_now_1758_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "9bc667c0488da31d77f35fcfed3f96dcad11e351704fe5ef83a915b85a4ae940"
+      "dag_node_id": "aba92a2df829e72fb6bf4114b9fdaf86241930299a178204f36694e51847983d"
     },
     {
       "path": "0w_bash_now_1800.sh",
       "size_bytes": 4555,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2e5d083bf62b1d9325da23e55aad3d011b94dcde48563fbf1178feb548ce29ff",
       "sha3_512": "ff0c3188eb3ad1a2c80b4a119c6430e28105670324aaf1dc0270910a580dd657f680964688a3a24d1504de437276c04a16b527f8993cdab8e981651a9dacabec",
-      "dag_node_id": "5cd519606ce3fb2f8c2a03d278b813d657974c7a68fa0fecff2f6ce9ec06b1b4"
+      "dag_node_id": "f78c46b6fffadf3d89e46918bcb08c015506f5b70fb6fbe865c6f96e333ed1ca"
     },
     {
       "path": "0w_bash_now_1800_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "a709e805864efb2682272cea9f71eaa5f2195e0e76fd5b2c618df54d0347d041"
+      "dag_node_id": "7eb5c6d116eeca34ca3d3ed5129c29bab7ed7b71bb882c38a53cbc9631cbe7ff"
     },
     {
       "path": "0w_bash_now_1806.sh",
       "size_bytes": 4555,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "51eaf52d64eed819f70178230dc7ff06c22c14bbcea1f84187cf6ed75239d4b4",
       "sha3_512": "e12ae21f7fbbafaa88239e979e470c76d8fa3ad770467ca9df36b4fbaa877a420029e27bc3701be598f866f078824391882ace75bfe8c47752fbd6f53b99d363",
-      "dag_node_id": "32cf2f3d418780aa0366da7691e01c31728229f67e097fc312bac3ab426d7f7e"
+      "dag_node_id": "9531a7e124b95594be03025f79113a21cb47a578c9b2d941b22146c71f3c6aab"
     },
     {
       "path": "0w_bash_now_1806_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "2d00226a13929d7bcb94e1065241f4da32e4bce7023993349229199b190e3c3a"
+      "dag_node_id": "e240d4c97bba5d6d7ecfd70b04235258c851e4e219af3c68f62f6bc456360adb"
     },
     {
       "path": "0w_bash_now_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "d3cc42482badf576193e32c8fe7ef97820cbfd34821302e631fde73c17dcd4e6"
+      "dag_node_id": "7ed87260e84646ac11416f97d57fc007936a60bf4890cb7d04061a9aea181d62"
     },
     {
       "path": "0w_bash_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "24993327b756efbb17c3388a0622ce5c5b765d7882173f5bd8a100b5393629b7"
+      "dag_node_id": "ba695e63e1a30e45f24f60f6046ad08eab3ec22966614463f5203ca50e31cb1a"
     },
     {
       "path": "0w_bft_ai_state.json",
       "size_bytes": 1186,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ccb899748a04d6976faafd91ed2b24a47f865ef8c78fdc07b8b5dd273f8d7f8f",
       "sha3_512": "fd469eb3b7d224898653a7adccd53eccabe211e9ba3febf14e608df7c3288d0c54b0060a8538fee8150fcfdd0b574f17a07f252f39f9aa0aab3b66f96f839564",
-      "dag_node_id": "c989026810802b91cb11d5ffebc287f6723ee66c312fee9e6dd2fc576746a62e"
+      "dag_node_id": "404947c1d3a2a351db6b4930dd06c33fb571fdad2a8ff613537ce23675ac8620"
     },
     {
       "path": "0w_bft_self_sufficient.sh",
       "size_bytes": 4719,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "cf715ef363ea8a2e4a66250b02f0a69246e7850d63bebbaa2df630a308ee16c1",
       "sha3_512": "cd844a1123cdd60aba07845110bf9f57d3a14a8ad817102ca24e2b977bfb75011c61feae02a924c44ab7c42542bb33267027d57568b4fdcec5a0f4f400a90301",
-      "dag_node_id": "45fb1335043f96573b12c132c9a62009f6252c211812d03d29eeeb183a8a6c5a"
+      "dag_node_id": "8fe6d6c817f3aa42cb73c89fc3c93fd3364b600147e35cf431f3e584c4b71b65"
     },
     {
       "path": "0w_btree_1819.sh",
       "size_bytes": 6452,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b73a1209186c63f35fea44e61aa72e033fbbeabc7a221d987f8972f75d0395a4",
       "sha3_512": "cb3da8477279f22c3d310996a8cdd68028390ffa5592c41c1ee84f46fd5bfd6593201f9454cd5badbb75d0f20693b9cf02d62deedfbbb900f31cf59bcc6d0ddb",
-      "dag_node_id": "d8434ef74f5c6b545d391a4058385ee0330500df198b3404838867d880ae1feb"
+      "dag_node_id": "1352267c296e6bc81688f2fea531207faae6f17a9e66768e300363b5b166e54a"
     },
     {
       "path": "0w_btree_1819_state.json",
       "size_bytes": 1172,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8a5ecbe52380eb43206f785f1a06eba9d1d177787c90533e36bb73dfc89eba96",
       "sha3_512": "a660547398f6aa9e991e6de74677ae7ffc3ef4586daf382931f8eefe5e95b7dde2ef076635dbc0d0c516231d9609219b6ada71fbfaf5cf502ecf568b89514aae",
-      "dag_node_id": "86bbb261f320f18cb0e07ed9b4b16d4153ab25683f26354225d60bbc55e90ede"
+      "dag_node_id": "da11572cc93c41cc5529652eff442a1cc5063321aff10184fc2bce565db6f2ec"
     },
     {
       "path": "0w_channel_bridge.sh",
       "size_bytes": 4563,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "98396724fcd26e491f372e25191b80dcbd601c225f801f8ce5549ceb43077c86",
       "sha3_512": "15f26652d58bcd80ba78fbc7e0764fdbc6b4d01e7f29a8c933e76472005e5fc959388d8448ab622b850a79d1c7d49300379bc67e734fd3d04a96e78c730c5bd3",
-      "dag_node_id": "262c7532a0e2b101945fd9374e9448b97aba9e1ec63cc449bf8235ee86935393"
+      "dag_node_id": "baea83ec544c47b3eb352bd39047a8d75a2da302d328dcc274f9258e4c9f4e7d"
     },
     {
       "path": "0w_channel_bridge_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "aa70a79ab2a4199ec75ad2f5b1c97a2e339a8656a1484a776b9c93d2e3c8eb5d"
+      "dag_node_id": "c0b5efca44a83424955754455b26f11f1b19f44e13c2c49e416ccbbdb63d0c59"
     },
     {
       "path": "0w_come_on.sh",
       "size_bytes": 4542,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "a5c54c134d471b8208045578cabe983c72eb703a6bf56ae1701c80a80ac037c9",
       "sha3_512": "a3dace74396a834f6ad6be461fbd340e8b3a544e91ad3c98d494499f8b84140a7e8f24a5d9fb034ac11b168c418c31cdf599485fa6f2948cc20447f21d211154",
-      "dag_node_id": "e5496ea90d1a2f7593b0ee2ed5e350e89eece36443322edd47269e9a577e3e79"
+      "dag_node_id": "1920d92256949b43f9832959d2b1aee428b7b695e90d4da305d287c01b569450"
     },
     {
       "path": "0w_come_on_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "0e0f285e02150a6a246b8bbe057904090e6b9faf25019cddd0d82358630e6687"
+      "dag_node_id": "051b907c5368153a9acbe1b783a823da731c1a2e01d2382a25dc0eb7c6e61c92"
     },
     {
       "path": "0w_d_terms.sh",
       "size_bytes": 4182,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "38afbcc2b2671f4d82b3d11fdf1ebdba8cedde8397bafb65e36106a0cd98bf5d",
       "sha3_512": "0180314b697fa50acdd0cbd64f3367db73b041d37117da0582d619dc334718d19ec8c62ce4c978fc2419c657ae1e966450c825ba7b87607ff952812c8f8ccdf3",
-      "dag_node_id": "3f5ac4bfbbba5735cc6f4da73cd591204019ee3fd04d724d16459060420e040b"
+      "dag_node_id": "88fe98777ec3a7a7124322f8213a3619831f9f5e9431467299fc66aba424a8de"
     },
     {
       "path": "0w_d_terms_state.json",
       "size_bytes": 871,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "5610df63787d9d1fd42f01072f6bbfe4d40c6554f1770a218c829b448e807c7c",
       "sha3_512": "15d6cdc43ce48ba7e7e362e0e9c6e197a1a8e7e66718ec60c0bc34f829388088b9bd30e56d82ab173001cd323267411611eed77a1418df6c9720e88ca1baa918",
-      "dag_node_id": "433628f56cd9e2d812afe46bd59561c430f84101df5a74b9ea162ddcb7eca760"
+      "dag_node_id": "3b1f075d750b8394ea404a49eb55da5a054523aa4ba3c6087b60ecb951df06ca"
     },
     {
       "path": "0w_ecosystem.sh",
       "size_bytes": 4556,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "7dbc61032d442aa379955776b78c93809a71c4e839f987a6ea1a74d9ede8f60e",
       "sha3_512": "473354980bacec604232630be42a4ea610e2780ff3416df568b33b7e6ee8fe9764321a048b34c56c736c5d0b41f257f67aa0fcbc7023a4b8e64d43e8dfdf5137",
-      "dag_node_id": "1811afb0b9eba3cd6faa19d9eb05cb42b63dd82b0a047ffbed7d860919299194"
+      "dag_node_id": "0a63f8d272e4eeb7cae98189fcb264b0fb8466b419ef4861ecde2a42dc82bd97"
     },
     {
       "path": "0w_ecosystem_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "821119836458db6457f833201c6fa9c684bab3f45d18f1f248cc553b3ebee6a7"
+      "dag_node_id": "e0546e07ed9d92e83078a9632deac0ecd54554e24d8792c2baec86c3db9792e0"
     },
     {
       "path": "0w_everything_1802.sh",
       "size_bytes": 5771,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "31512bd46962ccbcf6faff8df17d078f2bc12390bffae03331ebbedd5dccdbe3",
       "sha3_512": "e99c409cc8994afa34fe530941ade4d7229ef396a600b7971fdf3aefa91ac895175e49cc6e1196192ca9c39782f708da15f48901c2d00a3a3eed550039a0a3da",
-      "dag_node_id": "30bb963ae8b21dde13d2b925bbe68d23065286d413af0c7d24710c5a0ae134c3"
+      "dag_node_id": "839028569bdbf8b1834aefbd2d24a22cdb3c9307887321ede407365c46c56122"
     },
     {
       "path": "0w_everything_1802_state.json",
       "size_bytes": 1296,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "9c3ad88f994109143c017b1341dfe21d88a99443cf6c078155467c60e40e665c",
       "sha3_512": "903cf2dcff58499a0a18ce7ddd4a774627ba94cc6ddf8ae8d1b1b778b566396bea714a50b769caecfb56dadeae984cbead5b5e9893595f3b54c0d9714c96862d",
-      "dag_node_id": "d6cb2cc6123122b18a2fce02db9829c859364ea515f87a22717fa0e325969fee"
+      "dag_node_id": "f4326c50ead163539debd7a18917c54a4baf60c41763a212a076495a3807a0d5"
     },
     {
       "path": "0w_everything_else.sh",
       "size_bytes": 4522,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c0326d0d1a25957f2c53719870a0f8d0c9dcb7662c9bdff18cc14ed07abecd31",
       "sha3_512": "e197e9f53d21b35ea944cdefe079b88b701e40bc1c267fbb4593be6917814903be75739fd3c8bed1a0eae6ae083bd81b03b079cefc9a051ebf143ec5172b282e",
-      "dag_node_id": "88d6fcbbe581758f807cbea6eb31edcc72752647cb05044aacdd6dbe971be57d"
+      "dag_node_id": "829c20cd742410547abe9147010a5c9cda964ddb67fa59ef8ea0992504459f0c"
     },
     {
       "path": "0w_everything_else_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "ea8ac0a15026ed800d189378caff0d00712f0cac2fc5b544444c4a488ed5d3a0"
+      "dag_node_id": "2bc23f1762fb88d2d8daf9f926b8e8fbeb9c8b1aa0c1ee1e5797c58eef3f3d5e"
     },
     {
       "path": "0w_everything_needed.sh",
       "size_bytes": 5624,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "632d1a6c92594af38db442434b6217691ac6342d3c5045b2fb0766aa8c66e623",
       "sha3_512": "1a6bcb218585e74a0c3bbc1ff67c00d8d9cf5d60e7fbcc5e835b3858f61aa995b67afd7c140cb7a22095a24efa41e97b2aa7f089e81de73eef8c3a4979b64e35",
-      "dag_node_id": "959dc9fe966070bce32225c2f07ced35bccafb83247d88d37c11ca691f99d4b5"
+      "dag_node_id": "33b062ac02538fc84e583a50d902b6ff6379f2d1bda980c06d3cfd4a45c047fe"
     },
     {
       "path": "0w_everything_needed_state.json",
       "size_bytes": 1349,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "0fdb8c092664352755ff397f11deff101bb911cfcbad86a96515e2469da4a25d",
       "sha3_512": "fe28ab18e5854b594d45393e8bbfae5d91ef8c8867f9b600798798043605619109540fc595e99443e941c130e9fdb3ae1ca32884c8e4b592d23514bf48dbf394",
-      "dag_node_id": "98bc0d89bc262448dcdc7620681a879ccc48d0e22e9178df39d5dd55d76871f9"
+      "dag_node_id": "2df5f3b6576fb064115bfc77f19af358e2f7182ed5d079fa91d3ea631aa6ef0e"
     },
     {
       "path": "0w_everything_now.sh",
       "size_bytes": 4519,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "23e767000347b532b044f393a577c85d9a4571020da16a06a2ea6d0f7839937f",
       "sha3_512": "67af437c9974d112ca48a1f8a686ca0e00edebf939611f62b61bc98a9853a63edb3714f42c8dc4ef66b21400dc0c2a68277de7558c4de5340a693d0d2316d911",
-      "dag_node_id": "a69fdbbe0fd6120840c3f049833e4af77bb4fdc380d169518d83f5c45fb314e3"
+      "dag_node_id": "7b5e5a6e3f6b4cf9fd3723ffbcca1cb40d1d36da86282f8bd19e86af99f5d451"
     },
     {
       "path": "0w_everything_now_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "0e4e83069d403e1779b7e118185018efb52be79678316b607b7c0922cd6faf70"
+      "dag_node_id": "43d9b2097a8f1bdac5a444ea7f7a5e9b70b7a965e48bfbc69dd870ef68d49041"
     },
     {
       "path": "0w_everything_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "324fab4d8b51caa8ba555916bca0d6c66cbea95f10f08c872917b030454f6147"
+      "dag_node_id": "65198358227da05afb1529bee4bf59292a756467be447beb4095758777fb04f5"
     },
     {
       "path": "0w_everything_vault.sh",
       "size_bytes": 3147,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c4bf553b667aed8b4a827c883c1e6c40aca91c994fd38323d8a4ac9efc2e74d2",
       "sha3_512": "fc60c95f855049f0c90cb8b46f98b5f30597a31c417c5c267b54355406509972accbaf893ea6855ff4590a5c0fde2073464b243fcee50fef8f3d9f8607552f15",
-      "dag_node_id": "620df8d9bf06789bc5fef9b308a2192b4289ce479901fb3f7a0ac339e8ce5bd6"
+      "dag_node_id": "b1c4dfebdff37a09b55e948605c16032c4c8e4aac6797e264848b78e9946e30b"
     },
     {
       "path": "0w_final_pieces.sh",
       "size_bytes": 4557,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "9d5ce70bab3c5634130d16fb55cfea4c4cc44dea79d91b2a318735b7fd3f0c6c",
       "sha3_512": "39c171523f03fc4d6acedc66c5bb7c48e220d1374d55f303fe9866ee7df9150f34cdf9cd4db8ddf2e98f7022110cf960902e19909b41a30c11d00b35e58de27c",
-      "dag_node_id": "98a0e8f12bac4690641decaa6a101da02ded3abdf4bd72811134ce4d8986380b"
+      "dag_node_id": "b5e805771bc509693e71eaef317f5fbad9afaf9b5e6353d9f2d4f3e46b87150d"
     },
     {
       "path": "0w_final_pieces_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "2fbdc18547b85d335199b0031dab97b6def98d562baa843776b6c3771b503fd3"
+      "dag_node_id": "3e5d743f1f39a30fa28dcf7f0c309b9cd3c65189808eb1346971b6efb962b051"
     },
     {
       "path": "0w_full_bundle.sh",
       "size_bytes": 2718,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "dccf3ad9d3467defc4be183b1725bdd41eece5a6655e06dd733a18d47803105c",
       "sha3_512": "c957287e4d2718158737c499d507a8e4fe1e2964515fb139db4a4c035c24e628615bac989b928ce6d4bb12c9b79fc2b7225056dd6c021def3a16de234060db71",
-      "dag_node_id": "0740bbc6c7cd08a2168b8864dd1934399b8aa965badec60c498cfa91de397d43"
+      "dag_node_id": "d9b3680c9ba443895d6fa655a5fc9fe8b8193a08d384d51ec058fc1700bc1635"
     },
     {
       "path": "0w_gap_catch.sh",
       "size_bytes": 4540,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c144da39b74b9da420564f3f43685723ccce1f462638ad5a6d5d015c804a293f",
       "sha3_512": "501d92976bc94f7e9ae01a9539fc9ff13f84e6e7b2d5758af7b0c99bb046e0fcac5d6d27dad57f27f2ef1833d790a2de6ffba29fcb002c25a894caa33d6cc54e",
-      "dag_node_id": "dd0f4066ac42e6888e6702183e30778d64912730589ef7312b53a669421c894d"
+      "dag_node_id": "047af2694cbd5e6c1586a64c948afc5d8457e9d4284453e9bb1f923e30ce1bf2"
     },
     {
       "path": "0w_gap_catch_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "bdb84016f87a7d27c20a6c9c84fc1109baeb876452046402bda4674d427f65a2"
+      "dag_node_id": "26b082fdaef8def396f500df3535d84e90805a8a61ce8eee5cbe50c4e0d58a7c"
     },
     {
       "path": "0w_git_solidarity_mint_1830.sh",
       "size_bytes": 4671,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "004a915011ba7949a87d4fd2b910a6e0c41c94068047119646796b9598da8092",
       "sha3_512": "59072229dcd2854f41e042003169365406fcefcdac8aad117e5078f06caca154d7ffa6f341c953c2f4a87c0de7598ff8315de85acc488d295e1d7f0c090d93a4",
-      "dag_node_id": "a3116c0eaccce146fef7ab4e73efb4c00e2df3ed44ec7ecf627626b88faed64c"
+      "dag_node_id": "8025d12a258882c8981bd68dd118ba5cf3038dc264163de79751c2588101751a"
     },
     {
       "path": "0w_good_check.sh",
       "size_bytes": 4523,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "45f0e14abc52027cf750d50651e497870cdb35a7821f857e3996e5564dac6c95",
       "sha3_512": "6d4cf660b840d8f5548ab18327fca7137d1b258058e896a1212eac14471fb0c3a98e4e646ffa7767dd5e7048d80581447a93c12e70350f43014defad976f7f1e",
-      "dag_node_id": "b605e5e681058b14cc57bfea29928901c081502a731264915d74209a940dcdd3"
+      "dag_node_id": "b3bcfdae83dfc1204178387109da5a6f08834e3697047080de50e544bcfe0cb3"
     },
     {
       "path": "0w_good_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "6b87a54477768f4e453263a4769c0b9cca082604b53d718404043718016c4bfb"
+      "dag_node_id": "1a2e987913b1773dc4338718da3eda8658a61e855e42b78e106ffb5b844d3b69"
     },
     {
       "path": "0w_infra_math_1757.sh",
       "size_bytes": 6258,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f6e166852bdc018cdd21990c3dd16bff9ed71167946f0dd201fef592338c4a72",
       "sha3_512": "c59c38881eb9e8f17cfd5d6017923719302b886a09c888e04732b0261090c3d47c5f66f1fa8b9711dda6f27270abf063feaa5609bdf4a2e35570b2b803bea7df",
-      "dag_node_id": "4c711b2fe14b8ea21b3975d2db48070167c9f89e0e56c83d5c345c1501e92318"
+      "dag_node_id": "32f9bad4f4f2dfa564a95ea5f4d7323d04c887b38ea4964d535dd5d4e2acda30"
     },
     {
       "path": "0w_infra_math_1757_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "225b47e7031cf4cb1dbee7a0a4b282df2757d5894e6dfee161ba790c1a784259"
+      "dag_node_id": "bd2253c169bb3e3777a0d64ef1da46dfdb4671e74c1177d0737da116151bab44"
     },
     {
       "path": "0w_keep_coning.sh",
       "size_bytes": 4513,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f5abeb772b1a8f6c56cdfd481d828a553149cf1cd5f3bd3166b7e1b90349dbd8",
       "sha3_512": "5efd87fa6cfac042018be10e2e928157cbf2e398ceb2a06ecc9d4e17cf0459df1710bfb9ce95ea9d444e80bea78b2edfb8b514da28be1dff41694ad8ff1af130",
-      "dag_node_id": "448d70d02edf6207dd1b0bd33db18cfc04e3495edd28abef119e69da535c1a8e"
+      "dag_node_id": "9625b0af58f862242b2d428eaba495329ca5318311a77f073034826069cd6c3d"
     },
     {
       "path": "0w_keep_coning_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "76a63d326bf30c0d5ae8f9b0639598465e0e592955b47726d14f8a0bf67c16ce"
+      "dag_node_id": "1ed437754863c0e9bd08dfc647419a8923c4ce9aefee7bddb3635a1330f0b119"
     },
     {
       "path": "0w_merkle_btree_1804.sh",
       "size_bytes": 2965,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2b9361dd4629321a19447fef27d5f39cd0a761a34e9b72b4033c1d16cd5cc207",
       "sha3_512": "bb8d4d178efe052474dc54a85677734f3249fd4fe6e012d7181e8beff8d02419f825347e2cb4d215e2e7f9c555d58ba7ff78df958fdcbae6ebdf3c10540a1224",
-      "dag_node_id": "e29c99abdd7bca91fe9352dae11c9fda66e7e98925337dd2fcc2eb0dc2f4de9c"
+      "dag_node_id": "cd1425f4227fd552c9e76b7b3475356185bce09d6fb3a3ea5d3f34ee799ab5a5"
     },
     {
       "path": "0w_merkle_btree_fix_1805.sh",
       "size_bytes": 3033,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "828673ab43b2378e9a32437f72e0471d11488479d5b4fcd36d989c519413e18c",
       "sha3_512": "1edbef4380d2adf8a9c1aa2d74f92e2b26f8234a1c126a7965a8f1201ce306cd71480d9427434cb55051d47af9ff62683313b3042c683a528f1f4a24b8ee478e",
-      "dag_node_id": "a9154e2fed40e8e01819fd413da8261501ab84192a13e1d506ef8b6b6817fb81"
+      "dag_node_id": "45450bba1d6e144af19d27b68438186b589e854233e8fe7578089089ade1dd12"
     },
     {
       "path": "0w_merkle_btree_fix_1805_out.json",
       "size_bytes": 1683,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d148ff19ef13d28254bfcd516a08a6057354b083288104b08bb6cdfa6783d440",
       "sha3_512": "4d87d1d3f6d6aa56616836d5ce309b5458b7ae676b3d05fe23bd492f6758cb407bc6aa9917499b7b61d7a052f38402a44abe4cd859686b27e1989858d5e88e30",
-      "dag_node_id": "b5729e000459ba81a8bde11eb427b64fae7a1c770daa0bf31dd0171cee51b719"
+      "dag_node_id": "bf515476c077f3aa2b0921a33f0329aaf9a67a6771f489e7f56f95c6df20c394"
     },
     {
       "path": "0w_money_push.json",
       "size_bytes": 772,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f3fe173aaab55d91999d502da21a3b02dbcb4c8f30a8962118375813d4cb9e5f",
       "sha3_512": "e8d1d240904f254c8e5f68c3e105cec4ce6056d650da1d329c3a5719f35e4ac5046bcc9b2988a5a9c6739be70124df6a8a559cdc46118aca3cb9a117f860f37b",
-      "dag_node_id": "64a6b347b955620d97f2891dc6c52b39cf284e7ec74d143f7aa5aa83b0cf6c7b"
+      "dag_node_id": "7e25ea8dac27535c51cdcc316fbcf04a8ccccd6e211bd8ca65ce71e04ef09d6d"
     },
     {
       "path": "0w_money_push.sh",
       "size_bytes": 4292,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "0847d9e414ac7567315ad01cca9eab12b24795eaa8461b0708fa13951a3d30d9",
       "sha3_512": "71d1b7b39d6466d1b7d04a5168e2c0f0db688c59d9ee1ef8ad5a79d76293b05a9dead8d3dd6d42cd62967b0a2c11ef83d78b61556583bec0f480dc429a962901",
-      "dag_node_id": "829b10ae522a4393bb894c6e05b0148cb2ef88712e74676da68e61247846d5cf"
+      "dag_node_id": "cee84931c77fa46ccffabdbdd47229b869a1e3f063eaa77a705688745551d1a0"
     },
     {
       "path": "0w_monolith_state.json",
       "size_bytes": 688,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "126c55a54906f529324c9752c9a04c7fb865725559a0d9dabb9167d9b7cfc380",
       "sha3_512": "6c421070ec103be9cd3d19af300d37e04959ecbe8eded6480dbe36aa083bda1469620ef87aeab988a9df22834d785affb65f965095a7f16644932c8f469dc9dc",
-      "dag_node_id": "56f90feb18b3490b15ac664c644237b4f222b1b7645ed1febfa5d6fde7593865"
+      "dag_node_id": "dec6228b33d6b5e3db05a307207266cd9fa6f4caac0cc5594d528e4d6a24c044"
     },
     {
       "path": "0w_oracle_audit.sh",
       "size_bytes": 2761,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "a54322f9a67168cdb43bcbc55234d59f61a374d80ebf379327c172a92e4f556c",
       "sha3_512": "9cbc9821cec6115bc3b22a3012d3dd9c654502faec5dd92c13ef465a2c4c2d6d0c22ac9ccf5d23c5f7fb2ec8192c232cee6f66ac79f1403d20d07c48c5eba939",
-      "dag_node_id": "c3746179043eb65ad185717f89a96766bef96bd6ed8e23cae2660a37e181e0c8"
+      "dag_node_id": "07288479ef296981e2c646edcb0a1236ce9352a1ded79c9968cd04ddc7833cdb"
     },
     {
       "path": "0w_oracle_everything.sh",
       "size_bytes": 3011,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "23c0ea8ab3ba7d370d91c13869097e4b63ff5e96479f7ddc71edb966b760313d",
       "sha3_512": "13f6a425b0d4e4d61faa8e051392faf52a191025116f2e62ce19381415e9e9e16c968dbddb879413cc0f3b3d134ae8e7804e7e57b72e71f034a6a79ee7c92c9f",
-      "dag_node_id": "8588f2e66f23eeb5f44497af2c2306be54a6bc9d2ddc9be99514dbb757af68ef"
+      "dag_node_id": "152957f070359c00d56e2b79410d54d7ecf2b6cf89ae85aeda2eabcffda6ed3c"
     },
     {
       "path": "0w_portal_matter.json",
       "size_bytes": 800,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "53b0492fc8ed21953f1a4fe4cce1a1257ddb7dddbb927b4a4152637551fcc768",
       "sha3_512": "0a01a865c094d5231f128c9aff3d470f44a387f062b16a72a22db1af70fb51221b64a0de0386fa6fe8dab97430e4a25f6a3f02ac6b028115738acfc715032c67",
-      "dag_node_id": "11b7f81a05b3808acae7af34ddd54c9b5a13e711a51430cabc65ee1edf64f95c"
+      "dag_node_id": "06948220d55146cc9011248b9d953e880d3c34d010bcdc8ad087b7bc2c989074"
     },
     {
       "path": "0w_portal_matter.sh",
       "size_bytes": 4365,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "1fdf49aa2362f9cfe7e371e29f10f12ace39e984f8b462a6958bf8bb9c1c8dec",
       "sha3_512": "9bb860b7e68c4d72841a3cec9685ac1f1ddc210eb32a607f38e8472c97ce9b5d295e7dd5ca8348a8cd3d7f44e3bbd0d0cee2d07ed3dce14a7f721856e4fad11e",
-      "dag_node_id": "a73e39e416d81cf4f73817573c1d34300dce00215262f265c0604b23313a2d74"
+      "dag_node_id": "1fdb494cb050bdc1b9cee2072cbd55b521e715ef502a2755e88bbe499c80c872"
     },
     {
       "path": "0w_run_it.sh",
       "size_bytes": 4495,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "acb64f1df8871b62526c24a1fdd21dbf0ab5711c836d82a784bfd3f882bcacbf",
       "sha3_512": "f35dc4e3ccce3bd193961e8455c32e79cbe9ec5b232651bb89d242e0f8bfce95ee444bc956c56f62683f77d41f06fdd8dfbd37729b0e243e6c1d095520bc1049",
-      "dag_node_id": "95e14087331c12f7174cef40a226b75c6626ab78b0eea8b08817ddcd54835997"
+      "dag_node_id": "08cda7d3aefb06bc4a0701cae6a1600bdd624d288634547df9871feed2b8e396"
     },
     {
       "path": "0w_run_it_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "ce4b81a2d35aa6647c11b48476b3b641d0138ef5ead82af6ca82afaf30fe18e9"
+      "dag_node_id": "ae571e080129812e39a47dce2c846b2016bc762f87e575cfe97f682c00a73c66"
     },
     {
       "path": "0w_save_everything.sh",
       "size_bytes": 4449,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e1929df0a2ba2d732d6f89d1228309c594dc23646fb0d3704e124f18672f6d10",
       "sha3_512": "a7d9eafad6b4717f7110680d989b5990f783f26b968660fc3485f6c5fe02f49be5b0f642affe0cff7614a3823323eec716c0f05d0a65170e9bb4543607aca7ec",
-      "dag_node_id": "1cd6cd27486f02688e68b2c03a4b38357e9598e73889a6ad3eac34531e02bf32"
+      "dag_node_id": "012ecda1aee06fd22659fd2cda2fb4ec673efbc985a563ee6377e09344ad33c5"
     },
     {
       "path": "0w_saved_state.json",
       "size_bytes": 1385,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "18cba0d12c470c6b2bff911ce3b2ba0bc7f6b0d1194969b51846b86e2e17e9d7",
       "sha3_512": "bd1556ddef6af54750d5b60b8e32328ef871fe992b8f54f7a6666584cf854c20e43bab1675e08a51765de8fd46e88275760c1d5dca2ff4368dcca56a4abb2fce",
-      "dag_node_id": "2081c348316cc531110f94f035c6e25064a843cb3c59af97c05fc61f1a26d21f"
+      "dag_node_id": "11b58763b9ef3b8f2ab8dea5fc51cbb7acd4d7640d27462647b3c67996e39f70"
     },
     {
       "path": "0w_seal_everything.sh",
       "size_bytes": 3132,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f19f0a0e2517d93e0c8cd9137d3e46a92789e26401872b594041c9415d7bdf8f",
       "sha3_512": "0ce56e0f8279a714deb1f81edc97307b2ca18b06c8e28b52fc4f5778ac4c2c010355e24d2b96ecc4b627cb6b6d106208754913a1030c90824cc51317e1d70d6d",
-      "dag_node_id": "cb4f705e0c6ce8bc688e28337dfcec25b25bc85474c2fb0c43fbe0044f7f30e1"
+      "dag_node_id": "6a8fcd4c89220087533039043cc69e18df87a44f6cbbff2e415895fca879cbc3"
     },
     {
       "path": "0w_show_u.sh",
       "size_bytes": 4539,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "a60113b81ce0a78f0cc392d4d09fe27c2c4a63cfc15eec962f9d3263cbeab55a",
       "sha3_512": "86f2f23042b0559113f8808181e573a5f848af275c9fb307ef30aca14cbafe0f4a9ef97b62d4488bfe3c256689717eef22a88b2fb0f4ceb81619281bd45ddc23",
-      "dag_node_id": "88fa026def61c1f3d9788110cebf80ae4704292034e38d3eaa6b16fac1c9dc64"
+      "dag_node_id": "9c9fd901105fc405a7ffc5853c13ce999c297d62da1a57e0567a43ac5d824498"
     },
     {
       "path": "0w_show_u_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "38a6781698bc5e94baf16b641213bb69f146d2f5d93cca76f2aafa0b54d49327"
+      "dag_node_id": "ff7d5da33015f9c64f52f08ce2c31ed5de821b1c90003faa016cdbb31c9959e0"
     },
     {
       "path": "0w_solidarity_witness_manifest.json",
       "size_bytes": 1272,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "1790be05aa72474db1d7fc93064e439d6186cee5491d011c801485706a444536",
       "sha3_512": "5073d77d6483b125d18051e7b364a5efc555d8c9d44e6b5f262624b854fbefd9c2e0a92a5c4bb8e4b1dfd9bf732fb2d511ed4e2bbf31b107aceffee69146e3ce",
-      "dag_node_id": "15264009cdc5c37f97439c5b8da889541dba774bcfc7afe566a24f389c228217"
+      "dag_node_id": "06173ec0e28f3c367eac8bb8edbe128ced47dfc87213c05669c25f58bb37e8c4"
     },
     {
       "path": "0w_solitary_foundry_monolith.sh",
       "size_bytes": 4286,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "cfc8c50141c3ab71a586cf89e0fbab5990d732100e313b5276caa354b48214d5",
       "sha3_512": "de6f56130eeec09a4f8ed2410937da24bf34f9f4929f68e1997571e8fe4e3cd065a69fe328dc649f96efbcd3770741247629e5ff3e8573dd1a681a4caa6c1eb0",
-      "dag_node_id": "e9ba581561604a2980f4f8fccb2d2d538f608ba8dbd630fb3b028904d55983c0"
+      "dag_node_id": "322b3ee4944fe2ee42ba3aea59fff23252f344f98f8370ca6180ab92b0797b9a"
     },
     {
       "path": "0w_termux_everything_1821.sh",
       "size_bytes": 7663,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b65e127da2eb0dfc4846ac349d6d5ea4733e32d23d4f39647ed7c734a20a9001",
       "sha3_512": "3652804b8baa394ca122580f45f3287049baa997a70a9e941c8ee9f8fe10dac8d0e8bab5f3a70e3dfc40bd43525be2aaabf317dfe3233feb4653d57a250da79e",
-      "dag_node_id": "9705b0440f15e3c28f8e08b3f27ffef55436509c3b1a85ecc850532a5b2b4053"
+      "dag_node_id": "11c2832f4976592719b3eaf4808fac992ce0178e410f0aae0dda83de6c15db29"
     },
     {
       "path": "0w_termux_everything_1821_state.json",
       "size_bytes": 1440,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "73184a56efe8d9f6db0c7a750030dd98c214bd109100fc96937fb4defc2bcdc3",
       "sha3_512": "7e1851704e35bbdc275d5b832ce261d521cdb7c7bdc9fd137c09ce96ca8535ffb30b746130f1b600b1da3d93f895a4663103f15406372171bfa13a1479cb8410",
-      "dag_node_id": "585546d14ed10bebfcaa503ac019f0612c79311cae9e501e3449e9482e953650"
+      "dag_node_id": "7d6986104882672201674e58b683ebc50cc56bdaf9313229caf27364189bdb46"
     },
     {
       "path": "0w_the_rest.sh",
       "size_bytes": 4501,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2129e2e0b5424a9220e5d0180cb2a6617287179843b488a49139f1c8d8111164",
       "sha3_512": "14fd8822cf6b8d933e3a558d4eb8591241a2023e49b0edb37c553c9ffac17be10c94c3376b7be91d68382c89591e2b331e527084d6b5121b97b520a2c2777c9b",
-      "dag_node_id": "5e088e11307532ff370cc129bc7acb58192ba31c55e8bee8ae2ed0af9a8c7b95"
+      "dag_node_id": "e0a23b476674b2d9753b886153a29736c59d509b8a7d6d130cc2c5c0b0e3299b"
     },
     {
       "path": "0w_the_rest_state.json",
       "size_bytes": 993,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "239fcc3aca9f2e87e40be47018811cf09105ec1f774f79b9b7d79ead3afc1637",
       "sha3_512": "76eef288ec487fb642b464c892fdd004c5b6f4dda9785a06f43df4ccfc99359fd8fec0e11c8b4a4e9d2379cc46bb035f5b4a3995eba3810a44c6949182730587",
-      "dag_node_id": "89148f5f513f5884ec0cd005a6e3e26fc560e560b5e5f77bbff989cc333b913a"
+      "dag_node_id": "d143676669201694aaf2e3059f1f11b9a43d976b576b1f6d38704c52e40351a1"
     },
     {
       "path": "0w_use_everything.sh",
       "size_bytes": 4288,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ab8857feec75aea01664c9a2b93b4ca5803d384c3f0a08b11873b984296447a0",
       "sha3_512": "857245e99ebd91315c3ff0231040fc90129371bcbae7a2a123c5c082ba5c8e40717dbdc7d7714d1faceb2e77df60ecb2160d1ed2a0d54c1bc19053f6627510e8",
-      "dag_node_id": "1b1328ce6792e1eed5c958acfac2635f2e29b8c746de907aa2354d3b4ded6634"
+      "dag_node_id": "8643916311655209caa5dcbc051fc7845b043df399975526dfba6587d4e383d2"
     },
     {
       "path": "0w_vault_everything.sh",
       "size_bytes": 3147,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2e54c93427320153b30db748c318e87eab2cda6033c6a076dc2d79c0369e785e",
       "sha3_512": "c1bd9b37361776aa9c9b8e1b00e175cfb2542ba8b858d2ead16b92d53a7f81b1ec1644ef9225b8d928ade47c6d0b0ee13df3e3d2e7389b45fbc5c02fd28f67bc",
-      "dag_node_id": "249a53773f88d2c4dabc73972d6d9935736865269d7f8272e6f9604db6a26055"
+      "dag_node_id": "0f1b5cac10b05d2936ed178a385260f9d5c08c04980d6806a101aa2c861a76ea"
     },
     {
       "path": "0w_what_the_rest.sh",
       "size_bytes": 4560,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ee7c9507d3323a0a308ebe74ba2fda742dc4591e461f3b02a209adee156a7aea",
       "sha3_512": "d3c7cdba5a2f23ca9b5f977ad3a8910b4f8073d6f4e28c91a9a7604dc62863c7d34acad407ce246f87894e82115248c259035582d52d38291a6e95834f125950",
-      "dag_node_id": "bbc87fe311a8ab7538a683f38c4ba9d68e3baf7fb337d43f6cfeff73315fe9f7"
+      "dag_node_id": "e3b343ac0e26e9b931927c89c4111657c3afe86ed44e8ea86a1848e64caffdeb"
     },
     {
       "path": "0w_what_the_rest_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "78750cec686326a543553735dbf0ee18b5440745a93dad77c8bf6c253d904759"
+      "dag_node_id": "616c017d190a94b4425ec100582312543cd96a63733a6d764ec20fecafd4fe6d"
     },
     {
       "path": "0w_yes_1755.sh",
       "size_bytes": 4544,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "eef18aa307029732bcb6173aba959ff7d9b937d36680d2e6ed670de422d4a520",
       "sha3_512": "fc3b50812f385720d383f150a6dac34b172bfb4e16352ab1b2686f7b0adb651d3278060c22cade0bd872d2ddf2481c2ef24f59e0b0996e5f618c9d760735e57d",
-      "dag_node_id": "cd2f6fbda6a19b5306cb3a5b3d3988c6c53683226e8d12bceb0d661887673cba"
+      "dag_node_id": "9ee5dffcbc57c087bfca7933801813a0638b987832eeb118f559a9ec4dec8ac8"
     },
     {
       "path": "0w_yes_1755_state.json",
       "size_bytes": 1035,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e0e558ccdb00a8549c075e4a06930f288c8da3cdae32b7c75baedc6cddfb545b",
       "sha3_512": "a97c8983912c2c33e71dca60384b80a8e373c0e828f789d8b37923bfae9f3398f83f5483261aefb23f020ed066bcbb11c0697159f3182034333a7edd747ff005",
-      "dag_node_id": "eba2a6cf301803c69ae8a6fb8e1b7e49f44d3a79b196920edfe1aa146220521a"
+      "dag_node_id": "246f3f10667a84084027f9f39ab2c0bba577c5c3a35caac1145c396c964e93ac"
     },
     {
       "path": "DIGEST1024SUMS.txt",
       "size_bytes": 2221,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "0b16f9a23f7faab0f156219ec04cb9d5325dac8b80bf55dce23c5729679629cf",
       "sha3_512": "acf8f4a9d08d7e61a509f7fbd3b01ead64e3ea51933578794fbb75f185967a579ae87daacc85a65dcc3122cfbf8a3594eabd8401ccf64923a073117541635fad",
-      "dag_node_id": "939838e8ea85bd1a496bc7b35ce83ddff460939bc255f03e55ee66508fab35b9"
+      "dag_node_id": "9bacf239c262b2c82b7c26eabd8badc669932f44b76aa79e31fdc9065a6b92bd"
     },
     {
       "path": "GREAT_SOUTHERN_BANK.ref",
       "size_bytes": 364,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "88fca072a1d163d7508b078f07f61ff6b825ca63893327f8c02356d3b216ef4d",
       "sha3_512": "84bf554edc30a1f74dbda20facff76692283636d8d6b31f05a614255a8e205df3ab3ccbc6d86e216fa0eff6f13a6d116d59ebe57ef2c7043885a5b087d6e47a9",
-      "dag_node_id": "e84b97b04289f8f5e56b21dc8065c426850f87b74bf6bf5787bc78efcf32671a"
+      "dag_node_id": "863ba08c50f8e8bcacd5551390ab97db962472bc157fb73e5a2c36dce0a2abe1"
     },
     {
       "path": "aiagency101.xyo.json",
       "size_bytes": 783,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b5a034a1170ae9491b38ab120ae872e2661480f890d2a5e29f04fe03bb20e8af",
       "sha3_512": "6c63b5a0575b51e2e89b777e65565c5658d78be6cebd5cdb6d2fb6c52610a97e0f021d27901df16093d348dd0236766722879eea7ec625413483d0ba9bc26fc4",
-      "dag_node_id": "ab3b86255a44e037bc0b0cfaf63e55b2c20e22fd1b3385ef79515c6ce14a12e0"
+      "dag_node_id": "c5cd4130d91e4fe032894ad96b8664afe1c8bddec04e4e789c996c4e505c067e"
     },
     {
       "path": "append_parcel_sku.sh",
       "size_bytes": 4102,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d00dd9f907a6beb37d95a1e947e2194d56e8ee847fb24a9234c88ea2e30faacc",
       "sha3_512": "c7f7e1993283c31e2acec2693230ed1c01fbc65934859239039b6090ea6b04f0ad75b66b6114d9c595ae62b9cb8484c42b26e386b1a1e6e43399132de81cb5f4",
-      "dag_node_id": "3cb65753fac675a50f625cb296c82d875b77e1d8e5d5687a0be69dcd3d111b0a"
+      "dag_node_id": "4338475404dd8166360e40d02d5dc174edae76b191be04fcfa4fd951494d3c02"
     },
     {
       "path": "append_witness.py",
       "size_bytes": 3311,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "dfa848ddf229926fbbc9e3bdac9d4793e55d77714ab24e3076a4e8b58dffc50f",
       "sha3_512": "2fa56eed006bb7c68be0b3020fed1dfb12c2e134040def2da7895c89f0b33f7563e1f9c22223c23e2ad07401a7eab0b9478406e4468f030dbf35ab0a83bf0ac1",
-      "dag_node_id": "1e9fa13ffc34cce01470a3def09c556d44ee1e18b6942e1bc60bef3dc4956891"
+      "dag_node_id": "da8064fd16afe947fec50cd391dfb54b7f21219bc4ba948a9fe31ccd9e9da30e"
     },
     {
       "path": "ato_audit_export.csv",
       "size_bytes": 386,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "070e0bb235278051152d9ffcba677c1c3804a55cbb7f97cb7e6cd3070cafbb43",
       "sha3_512": "4842033366f6969eab36aab303a5c4bf9503567cd2b53de1a15a651910e1ef7c685c9676c788792b8dfaa3639de088ec2e9ea9c6cade903395333869d2393be4",
-      "dag_node_id": "2cf8e82df59e8d39063e33c48186049cb7ed10a5d749da34ff3d93f6254cf407"
+      "dag_node_id": "87874d6bd8243fc95275395365ed15069933cff891508df72472106b0b73b9f8"
     },
     {
       "path": "auspost_tracker.py",
       "size_bytes": 3354,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8191d2d75ca506dbd2103800e8df017037e9354b22ec90b67acd05499eb95ab7",
       "sha3_512": "7df0c2028e365b85b73078feb296d65d9e9bd2eec7a45c09c341d7ee1487e68d6d9cdc283f5e0a84f69166697279eb111fbbafc4305eb96443ad5c74d69c8c73",
-      "dag_node_id": "5f93cdfa0930781997876ee55196cc70de85c28ff76927d7d6d782f99993964c"
+      "dag_node_id": "a47f345bcea0b92a2d78dd0551dcc64287206bc13aef2bc3ab739f9fcbf13ab7"
     },
     {
       "path": "bank_only_mode.py",
       "size_bytes": 3728,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c8e5658464226168db8f8743ccb39663cd28c10c7b7097e1dda82b2aa273c8d4",
       "sha3_512": "3616d5b4d84e82354ea24579b8d3b0f7fbe492e2c71bb97b25dde628eb3965633adac71b425b84a33fff277f8425ac64f12f0ee1deb632e734c48f7fce3c79f6",
-      "dag_node_id": "5735f6cf1ec69a1145bc87c59acff9dc1b470ec70d8838d21e70650e9a69f689"
+      "dag_node_id": "d6eb2017b8b6289c2ff462b8eeb7f639c9577b0ee1c3c64e760e9143be76c843"
     },
     {
       "path": "bft_witness_check.sh",
       "size_bytes": 1586,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b033f4168a83029c8c75f8a833c7cf819c79499e8509a61dea5a4c8fedab0531",
       "sha3_512": "7f62bda978b0794add37f5f0cdfeeceb0fbf09216daee4bdf0b0de962379a7c455079e691ee27c663c0ebe840e692b1892dd59a9c1e5a35eb75095ea31d9aac5",
-      "dag_node_id": "14f747e2b288c3569a210d20653202717865d9b5368fae327c5160e855903ada"
+      "dag_node_id": "7cdb0883776c885407105a1ebd218aa1bd179bc1423d7be019f154460c88df25"
     },
     {
       "path": "build_certificate.py",
       "size_bytes": 3967,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "532577abc67da08c693a48d6d5ba4177746fa94924e906bbd28a6a5b8e8da290",
       "sha3_512": "8e7112e6fd6ed04dba9f6c22ba22adedf9363b690a70484ff2ab8d40a9ca22d28dea95f441e79b6bfdff931ea13c5ccf05ab0badf26751987294bbdbbe18863f",
-      "dag_node_id": "f96133a029914b08c0faac77f7464f55b1a876440635493c7e5cf1b14189b342"
+      "dag_node_id": "4a3f1eb6e6e3c25525225b3489e1f8141a418c7045cb8e1066dfd5c432d33531"
     },
     {
       "path": "build_eth_payload.py",
       "size_bytes": 2690,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8a6067623232b69c5c31fc240dcb4bb617085ee9c499900a7b798110a110735a",
       "sha3_512": "62a4869a2f99cc582684b62af48c34650e6ee833afa57ccad0f31df7765c88a7af6ade537f44248ee39bd21f5054b863adf1639595565799a31756dc4b1ecba7",
-      "dag_node_id": "7c0c17412362d160978e990185804ce6784b89a06ecc0c3fea161ea8055e7013"
+      "dag_node_id": "a829fb54f23fb8af213e1237473e289aa87c97dc0fadbcaff33d1caa6b01e83a"
     },
     {
       "path": "channel_0w.py",
       "size_bytes": 3729,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c60a66724e79a6e4a20f212250f37173bc8e1e9d5d28059416a387736f01d49d",
       "sha3_512": "1e75aa216eb9407d73461249ac5ba3ae2b1680c4409c71e4138a025615eea194ea8befe20d2655c5b80a23095b736554bb6a57e759f1e806951be5107d22e9d7",
-      "dag_node_id": "f21555e816a3c1acc08b2fef86dcac35df91f06e4be850cae9c40dae0973f8ff"
+      "dag_node_id": "3cf582d9933bcf8fd21bee451a18e942a2f19e190c2ad048b380b4d03cfc8d45"
     },
     {
       "path": "conversion_index.jsonl",
       "size_bytes": 4469,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "9f6505347dd77823abfa16fc96b3e385f02a958dea8754573272e36b26bd9bc5",
       "sha3_512": "f85f76a75498c1c695854f0770df66526eeb1e7b1f01a71fc80508553eb9259f448ea3b17279b6f38a059129d0e113863ca28ce5db673aa6ebc15ea34215af9d",
-      "dag_node_id": "83f1de10ca797cbac3aff3239476c622345109468cf6c442a2b9e518fe6e5ac0"
+      "dag_node_id": "69069ada8b811546890abdd7fe4e17420f9d1553e6e9ea3fc16a41c38c8d5759"
     },
     {
       "path": "crawl_jigsaw_log.jsonl",
       "size_bytes": 547,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "752e4c7ff2c3722e1f8ef497df2f8c98e5b506559dd08011d56771aec653bc3c",
       "sha3_512": "37dc80c05bb63521c53166b570d16cbefd0cc4181b65890d0d68f7f3bcee6c7567c1b6db16552c1ae74b7745380275360428711d55e3b4ac8bc43bad465f8b4d",
-      "dag_node_id": "1c4c48a6a4ee32a974434b42b505dc22f3dd7f0631c02612c57c751e1eee56cd"
+      "dag_node_id": "88be7a2c19271c3ba50a35c1c4906d49fc30f6caa86a60197b444cd20f2267cd"
     },
     {
       "path": "crew_accountant_bft.py",
       "size_bytes": 9128,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "49dc730f650043e59bd1ee1a147dd95ae319eef1511e4cc13bcfb0551816872b",
       "sha3_512": "561e58cbd979a54989777ef805f05d1419ba5b76d9da3a75fc260525d8a1e05299adc69abb1f3e502615997b3b90bdfe87419615d72810accf9cc95c95acb997",
-      "dag_node_id": "8727a54780be38d3bf8d9ae82c9ea5a78897ed4cc6c9a4f1c6d2b81b9d63a165"
+      "dag_node_id": "81e51e610eeb46b018964c60ade161f89e3fca024282a6593510259745e255ee"
     },
     {
       "path": "dag_2026-12-02-0802.json",
       "size_bytes": 374,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "07daf11b0f7dfc1a0b6556545eb3c78d3627ae67648ebaac92521e3a58c834d7",
       "sha3_512": "c61ea4864907fa402ef8bb9f01276769800b098efce5223702d81e2b2e9a0ec40ad6a49b6831b22fe7cb69f3d692df5fc82dd85e018cc15529ad5298df103f7d",
-      "dag_node_id": "90ca8c4a7ec21cf36adc4a75d620cf52ec6e785a3c35b04323c3c52070b95e06"
+      "dag_node_id": "0090560d93f360fc2955c90869da59975606f2ba0f920346288c1290155430c4"
     },
     {
       "path": "dag_2026-12-02-0808.json",
       "size_bytes": 374,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d7a5b09a0df83fd725460bca1d7e8656f70dccc3d6ea6019c3cf34b13a610ae3",
       "sha3_512": "9ef18105f5b3086b8e4a88cbfa5317acfb9d0733da967489e5f42c444e15d28ff6c8a84cbf9aedadd89df6a39bd41d1a4e4b27317efabb986b9d38d9cf5ccb38",
-      "dag_node_id": "b7a8d0d47306c5b7fdc09b86d9afc1158b61d7a49fcbd50beff876ce0e97d87e"
+      "dag_node_id": "5c513a6a55b7c8b7df00e8263f8453af6338bc5c4aeb1c31d0c34de05b075c02"
     },
     {
       "path": "dag_2026-12-02-0809.json",
       "size_bytes": 374,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "610fd7eedac8d043506441dc5204d805b134a41dd6553dc2f8dc5abaa9d602c9",
       "sha3_512": "9358b814e0693139b32d9eaddab3fd70500e729a1b64806c901cc338298ef6cb5dd9df4f749999e86b117973e7434c055ad17c7b19891532c07d2c998fe0084d",
-      "dag_node_id": "53e5c1036c8e6a393ef3ace079e0d8988e48f350590ee758d1ad4996ca819b49"
+      "dag_node_id": "8e7a89de917e917dc28a580789726f1be0acf32e8ed2f8e46bca9e76af96a6b4"
     },
     {
       "path": "dag_2026-12-02-0810.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c4ffbb2970c899d6797b494ddee206fb425ebadc2b7a414164b49eb1298215f4",
       "sha3_512": "6c7d4f2d47b0471781e069c6e6ad2c53a3475ae872b1476ecf08896b209956beb0d16ab3b94516a96c8cb9cd3cdf532e9b534fc76b12b9fb7575eb7d6b859067",
-      "dag_node_id": "d048b9d16c46433b686ab5a4d6b5b5bc502709138a341475a732a4acb8035e6a"
+      "dag_node_id": "61020179d4229cfc0accb66be3b3439517ffce1da0632d2edbd2cbcb2efa724f"
     },
     {
       "path": "dag_2026-12-02-0813.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "05fd88344a0c14158a1436bfc2360eb8a524febdde34d650eff87d2fef5a5883",
       "sha3_512": "642d4f62022afb7ab1ccb54ec8a348e8d73b366567bb16ed4761eebf449cec3c0983fb6d9077bb6128a8e83c7055203aeb2dcec471c2cf88aea0d0c1372fe169",
-      "dag_node_id": "78b838c6fcecd04089e9d000b93c8dee9306e326df5e70b73f3263f025d68210"
+      "dag_node_id": "3930888350cecaf383bb4065bce301a382f64b18db08f277ff0a6d989058702b"
     },
     {
       "path": "dag_2026-12-02-0815.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "7deb9b53f5e55b711c1f01ea78f2b9bc28769a0e0915e795c98808a68d1346c7",
       "sha3_512": "26d5b359df28477e04d4b255bfdd12c5d61cf2a6367135441236034c67c0d94cb7dbb89d44de7c34f111e5cd6a6479ce046c6ff8987e0ece674e19005a84e149",
-      "dag_node_id": "adb9951e74b057ef7f430313daa1a764d828698e4d4310939e34c35777ded0a7"
+      "dag_node_id": "95b568c889814211536e188905d7ff7c6b9d476df913be3d258c51df31bce7f5"
     },
     {
       "path": "dag_2026-12-02-0828.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2d561f5d16fa9b695cc7b1c3643a4d994eca75cf919d4fc21b2b88f408aaa04f",
       "sha3_512": "56551b29808948d06d6c8c1e804046e8d87942bf7748e9059f24ee878dd99f49de9d2794b4e97d48114ecef805b2a237e81c58ed8861a77b36f77598f56df766",
-      "dag_node_id": "cd2f19cf249540643e10d4ba1fce1f43ed27bec751f169ab0a84012d1655a26a"
+      "dag_node_id": "be7a1b943e3184a1b868c97d7f9a6774da8614d18fa272e87d352265cf75373a"
     },
     {
       "path": "dag_2026-12-02-0851.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "edbd1c1ec0c7c531bde2718e7b655d22bfad9b9fed9fdaf9fc4a26d60922a3a0",
       "sha3_512": "8b3875936f8d8852899db15c8fd085ea82939b4f65bb4e43c748ad78eb534fbaf61b04554e89bcd2f42e99bf5abe0a75460aa41e1cc9647c79f9548346cf1664",
-      "dag_node_id": "fac1d0af325ca06e7b859d462b3d693173408d555b9d877b2d98893e70a7b82c"
+      "dag_node_id": "40a220f1f6f85722a3720364c8e75b5d5f3f40f75ab164e3407d3f4b792626a9"
     },
     {
       "path": "dag_2026-12-02-0855.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e1c7fe792eb63e37da7bdf7bb4d67206fb31e8398b85b7c9e65351ed5baf6de5",
       "sha3_512": "a18c704b5f3c0eaaeabf7f5241d7b350bcbf27026436719bcf20d9b49a875602fc6fb906e2337c033aedb0867b4917ce72dd862dee345085a73ac44f52b65271",
-      "dag_node_id": "f67e4063eb17cc8ddd5ee7fd354e1e36f7eb4bed8d8215d3aa6eb08dcae2105e"
+      "dag_node_id": "5d534370524ac5f24552c4051c227abcbf7e0e5c06867c3bf3e7166c2954c23d"
     },
     {
       "path": "dag_2026-12-02-1010.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "21901a8e4b05af21975365424287f01035ff7ee79479ef812923c56931ab69c9",
       "sha3_512": "e20d36c72f9b3041bb34a0cee4b749d6e45851d407330fec1357741304834e02dccc5538c928bb010061dce2562f3afaa0b84adad8712a0fc93ca79591580e09",
-      "dag_node_id": "3a35e7cffc98be1f8d735d0622924daf65767b5b8142e5699c7ebfa77086f645"
+      "dag_node_id": "6efa57ce13dd9359999ba8dff58512ee3ab748fa6ad159e1d5417dee71b75fd5"
     },
     {
       "path": "dag_2026-12-02-1011.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "04b6755caaf947c30cdd3665bd27b6f0f3143eb18db9da4e1821af6c7330d4c7",
       "sha3_512": "8bfdfab2eb70176f5b31eccb286f1827e2e769beafe230a2f8dccd5db08ac6e406e3effa5e638351efc38219a7c47688f2ca9c6455deadc904f87abdef594080",
-      "dag_node_id": "22c4cc8d6a4c78c865351cf74ea6bb9d996d401a54cb39d6880e3521d93fe070"
+      "dag_node_id": "dae02949314144e2d5cdc7029b9e1d2ebafd2d1c9956ac5894cf604bb3e6a63b"
     },
     {
       "path": "dag_2026-12-02-1013.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "51d665a7e632cc1780f84d6f1730705f83e6994724d8eb38d9fa30050cbf7139",
       "sha3_512": "ecba4a24e847a7e31822c48e209d3929a494e4af71a2e3e91beb7bee951030c9b10739b5f38c492bf1070e7830a40d902310e1bb79a1973623d1355a12c1f91f",
-      "dag_node_id": "b7b888c296def4527790e986efe870ade81403cfdcec2a3fa41116803317ef07"
+      "dag_node_id": "260d48df3491ec23a1059cead09c262a69b427d60c6465d1a39479c4bd951c64"
     },
     {
       "path": "dag_2026-12-02-1015.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "a819ea02a9ff7edcc12b6396a9090db6c63d047a6b75121ad0f70678b49a5790",
       "sha3_512": "ed12f43f087bee67549be445206972f779c7aaf24340cb4f838defddb8705b083dd1c2394dd8e57e3b7890c8571302fb94fc541a8262843b9bb72e43ea0ef988",
-      "dag_node_id": "fbd0331581225a68f02e26599aaea2c07c84dcacc5b4183dd0d7430b7df84191"
+      "dag_node_id": "a0685e11d9a2fce3f571ce44b7d6e2bcd0d8297565ddcbff801dd3294c155427"
     },
     {
       "path": "dag_2026-12-02-1018.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ebd145a7c2b26ed885e22dffb5dcc87eedd519d7b2b792cd9c6c4d23b641a114",
       "sha3_512": "2b4c28791598451244d77bed0edef45dea611b6956c27b80b1a3613d6072c710497f88a508817987b24eb5f4d6a32ce4d4cbec166d75a68dbf9f3c34b991b9ff",
-      "dag_node_id": "766db3ac1db2e5b17c97632edc86ea1fb6aeb88d058f91780440cc808bd98d16"
+      "dag_node_id": "d27f1b2953c640e9ab16b6662bc2e43b491bf20c7683f1e7ade1288dd736a69d"
     },
     {
       "path": "dag_2026-12-02-1025.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "cbbace348e735cde9fb808dff154badd41352118f8791604c12053dd4fb4836d",
       "sha3_512": "30fb9a12e2da5ad351aef8c103abc474ee7a6c5adb3607a3df7b653472728eca6da2575af1be32e3271442cfd15b4f1787d1cbeafdefeb3b68380fad430c5bc6",
-      "dag_node_id": "d64a8d8800052894b1636a23b0383f5d008e344c5672d9c11280e4ab4bd5caed"
+      "dag_node_id": "5b8e2ec7dd28f5324502bfbd6f4f477658e524218ab23147fa57c8c185b21477"
     },
     {
       "path": "dag_2026-12-02-1032.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8934b248d439ab505841de3880faf30532d2ee14ec5465a7be4479cf19d51bae",
       "sha3_512": "9f44db2b0ca02e5895f821932f1f38caab0ba25c6c9c964cd0131f9bd835ba4528441384165e6289e9bf7b62e876aafcca5ea104560708b0ae7e715a22fb976d",
-      "dag_node_id": "0a3de999f3eebfbd4938e29fe7235360306d59f3834b4b10c41075d3ab392631"
+      "dag_node_id": "5a837950107948bada7d730c3c37f04dd966a6833b9f55321dc27b555b11307f"
     },
     {
       "path": "dag_2026-12-02-1120.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "4e103a49f64d1ce21e47a332db7ea7e4b83d13f5133cb973f9498f6b45fc42af",
       "sha3_512": "c4e928547ad3f6f3969e4f74bfbd9ef4b7206295ecc6226dc2194244e9b2095760d93b4949dd3bf1f578a5928f2548fbce34f225321d3a8be7245b6df80b1cc9",
-      "dag_node_id": "af3e4852a09e8481882ef53c2f3e556559288e436f35ecbbdcfbd1447bec6c5f"
+      "dag_node_id": "85542272894e4ea00b6f7cec5ac401322ee78b20e15d6c635694fa1e5af60e97"
     },
     {
       "path": "dag_2026-12-02-1124.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "fe5daedd021527edb8bae43b296605518e6ae97ed187edda4e45e14af0f1b640",
       "sha3_512": "6abff4d2d1ba0559220d0c1a5bdce7b1e01f9f1750bbe97a5d66902f766aa289b0b1750ef7e1d34cedc66049b9b5e1c2a8eb33c3fa2befe47472ebe3c67f3507",
-      "dag_node_id": "4f0278baf4f078a8861e654f3c04104a3ecf3af95ecf55ce03cd3c49c7f5b834"
+      "dag_node_id": "1a2311e9e54163dc0de1d905dd6d781f642acef214f29326cdf1b64a99c62de6"
     },
     {
       "path": "dag_2026-12-02-1125.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "5c8164b19dea678c5ffa13168374cef95ad29b766443c5b0740e8a1fa1eafc7c",
       "sha3_512": "3589ab4bde658604f41c256499f4dc54236faac6915fa5d2b4a7e95f0d6d11c8f8824341343613fcb840f0a3f1040f30a989e12b6775b33eccd55ed91df1f882",
-      "dag_node_id": "1f0371e26cd31d687328391f767d94e77f0bd10409e4124bc3033404dadfa238"
+      "dag_node_id": "5338f90689b971ec2ebba39162156c2125d672bb974e1697749be545c70f65f9"
     },
     {
       "path": "dag_2026-12-02-1128.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8e7e836f1c2d7a9d35002119473c6ec50385b234593188c1bd38a8c8258b36af",
       "sha3_512": "0209306fc7adc2373a96fea2ce3cdb66eedb01f476b6b0d2882a68f6309cb8fb6d2da62aa209cd55c1a5d00f003f29c3fe5a5c6994f2717251b9cc743838c575",
-      "dag_node_id": "d16ddfda22b77a3607af00cf957e1eec3cde1cef5143cabee5d4144c5ad1cf03"
+      "dag_node_id": "007faa07c5ae1a337ce89ff0a579cc39dac84995649a16f9746204f799b43fdb"
     },
     {
       "path": "dag_2026-12-02-1227.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "bd7f477cc907f907dab9c65f063fb86be93453395661be5537335bc47705a014",
       "sha3_512": "bb70cf38f368eb6ad0824a4dd653dfb397222e57760be8322e5c21753acdf187c5157d026a95b3616bfc54327a7e80edbf1502ea93520a235d891b324c8990fb",
-      "dag_node_id": "c61cf19aba84c948e72bd5965676f8918730db4e862032a4eb8d54c9fe0254cd"
+      "dag_node_id": "a29f20569619305704687524318504d63dabfbf0338b460948cda361a224eee2"
     },
     {
       "path": "dag_2026-12-02-1232.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "6bc98571335a921cfb5a0d26004921b219109bf0fdb7f27640d6e98aa5d1790c",
       "sha3_512": "064d4688e7a0db6e71f1f8c7f2ad8c5f973ea21b9d6950a4ceb830ae66a6533f6973c220a38ff1750d4a1a98d481683bd8d492e3e03543ae3d6692860de0965e",
-      "dag_node_id": "377aa6ad3fb0abc850304404b53f068bd96a1c3a97dd31d9d21d414560e926c7"
+      "dag_node_id": "227e2761d487ccd3e7521190373f5ae492822d57f3fbe98e98de34be564fef02"
     },
     {
       "path": "dag_2026-12-02-1238.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "be07bf7404e43f42c3c99bc96aab5f02b537e1656bfe6c7463ccd2b0fc548515",
       "sha3_512": "0d780882dbbde8cdccaa4551bda4c1c2a9205f7785fb196e52277bdda468cdaa9b9750536992b16719cfa4d483a7ececb6972dcf26bdf90b35900dbae5f3ff25",
-      "dag_node_id": "4c2c13eccd6c06e7d717872cab64af7e59b9242745859c389a3bf813638cb250"
+      "dag_node_id": "b651e93adc68bded6a8cc5550c3a6a4d624e45a8c33b1be8341656ffc24577a4"
     },
     {
       "path": "dag_2026-12-02-1239.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f3be0cbb7855e45beaaaff40a458cf320aacb7bcebf23b6c6cc26591ebce5304",
       "sha3_512": "5d76e10e11502ae302f72a1f2007f27d5bfc7df88a688c2d3898cf987831fcd3b335f94889ee76bd535e8a024332b41120dd2ac529eeecef04c18a904f23868b",
-      "dag_node_id": "aad4cfbdcc9cc9931d55b530b6a89303433824f0a3d2a4d6b11d40eefaa257b4"
+      "dag_node_id": "77f19d69bd6c21b386581332a67fc469287f83cdb6397db6d5d6a641b0b55088"
     },
     {
       "path": "dag_2026-12-02-1242.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d5916c68c3719727e0fa53fc9b509ef66c466430393769537f466b08e0f9dfe5",
       "sha3_512": "63690ffee0e65cd5d2f632b88e599e68be30224212f6ed32678323d15faf005e10df65726b24daa1aaad1c2d0f7f2da1f1cbd48268fb6c95087b006e6f4709d2",
-      "dag_node_id": "39a478f3f2b98f7422086c150642f009abe848d4999ac71ec6405201c54b1d1b"
+      "dag_node_id": "90825b12aea881acf13288d9cad4dadfa0160a15b49f01b3d9ba67aed8df1db5"
     },
     {
       "path": "dag_2026-12-02-1252.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d7876ee483282702ba1c439300b312d81349435755bea391aaf21aedd8b89494",
       "sha3_512": "285c0475383e9fa99199ff58c5fcbc30370c1f409c560cb416343342837ce95d64e834df56c385de6127b58dd5ac383085b8f16580c163727fe56f5a944833cf",
-      "dag_node_id": "c5ecaa00dff9627601268c018437809747807636eeb7f554f931294afa354c4f"
+      "dag_node_id": "a62dec80cd9c0fe4fe7bf518139e20d7e1820575fad61aec7031679d548d28bc"
     },
     {
       "path": "dag_2026-12-02-1255.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "95c806a2570eadc98355586c74b91309b716fcddd87749fb46ab31fab8baa906",
       "sha3_512": "0dcaf42586f03e9060304455f6c80fab16b80ecb9d4c855997602289ddea29e47731ed73f0a063a19a29f9aa88eaab0dc31ae678f2d5e618fbc41252438ffb2d",
-      "dag_node_id": "c2c0ed57e97d6c57bbdff446af6069357d856ce1895f7ff07f3567b4b5eb92cc"
+      "dag_node_id": "03a533fbf722bb4ca3501d42c5db051c7a259f611cfa2113d7593adffcad5a96"
     },
     {
       "path": "dag_2026-12-02-1257.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "9f59844921e8b7c6b3d3e392025611a104b7751e984020a8e78df72b1847667f",
       "sha3_512": "d980bf7a42704f8e204216c516833390244072a7a91c4b65cef1ca060b15caf71b4b111bc5cde2e4184ea5844dbead883221d2cd2fd39cee07248f754bc0400a",
-      "dag_node_id": "eb1e09a2d4a31dd2f9f49bac7f3c7d12b2a95e631b9a99d66bb409fb4f2a4db0"
+      "dag_node_id": "e4ecdb642cb6eda87cb24aebe67c50e1adee13ce79f53d655b3ccbbc9df7b06d"
     },
     {
       "path": "dag_2026-12-02-1300.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "c08d2dd64b874077c688f4beb80342d45f565513881ed582e36e2fdbede5d61c",
       "sha3_512": "fb00b092469deebfd06f1710d5e17fc3fe586d6ef9af024e779af03452e2a33649138c94e662d63569975ce0731558c74b7a78218d53363e4b94ae2dd747a648",
-      "dag_node_id": "18d5187afa54c4463a978b50f72ec924364863247cbd2de8a664f9cd525018e3"
+      "dag_node_id": "40796393561448d537e97ba85c01f7bd1fa3d7578c7c41544abf366a87cf0aee"
     },
     {
       "path": "dag_2026-12-02-1306.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "171ccd879dcf5d642b0c13d655a6d8b90279784996b0d667f17579107aeea718",
       "sha3_512": "04075e693309b78310e002c32e3297f06be8ce4e76945abcf70b2724d14a14c2332d158d6afc0dd19286a88323ff51028f1d9c7b8979b12ced4fa59eecdb2a56",
-      "dag_node_id": "8e3c58025d8863196de3e716aa613662d6a1126f0fe28d625b1792477ac2745f"
+      "dag_node_id": "dd4b24fdcc363ff41983a7bdfa84f2a8f8cbf3b46e05553ef53f9d4f6b4b1c1f"
     },
     {
       "path": "dag_2026-12-02-1308.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "a62229769d0ce778e76adbedf5cc8d05eca6554e38adb87684aa78949a8805f1",
       "sha3_512": "af621a6077055aa33c8b181f9b59764f38a6384d384b42eaacd4fcaf242e7d9765872ae5ed2a5a7628d584a85530b162774bcc4f3ea3ab842a1dada6dff706f5",
-      "dag_node_id": "be0acddae24ce4f12c82c15b584a527f4c4474a1858ed3fcd3ece7eeacec092a"
+      "dag_node_id": "caa1e04c37af6f43e9403391ef8b617ecd8aec012ad345d35e3df080062d336b"
     },
     {
       "path": "dag_2026-12-02-1310.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "5b50c23d4ab032095d0d9eb171a5bfc1700888cecb92f6c694e9e95c1610dd8f",
       "sha3_512": "5099c6f4b7a9df2de8dd5a115c6aae00f9d0912e5d7a6571a859638b4f215512550ff8d5107da3c4fe8a743f217bafcd3358a87cfa422e07bceb028ae82f6e86",
-      "dag_node_id": "088b79d12b5da799ef2400235aaa30279daffb1f700263e5225a530ec6029ecf"
+      "dag_node_id": "15ec9935c3a56a6451a5031d9a164473ec4e0cd452c142e027071ad95c52f54d"
     },
     {
       "path": "dag_2026-12-02-1318.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "86706d986f51fb968b704dd9caeec1a9127dc45d0f38ac62dbb260bbc6f51fe2",
       "sha3_512": "69bed49a524780749aece09fd87f0271931eb776cf6b096dd7506c9f8928c39d30a637cb056f0ef9421bd6661e15454d9779260938993067803326adc9a120f9",
-      "dag_node_id": "19566278b7f39483b10e43b1cb98800d1c2ef2be469c49a5e4f8e4ab3173b3c4"
+      "dag_node_id": "53b9f88316ed38745280313490ba4d8f6de728c5fd24e7c756f91fabab8ec4f7"
     },
     {
       "path": "dag_2026-12-02-1323.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f4ccbbf237b5716699dca59e1b9346eac9d7709bde27e434311b5545d2b59029",
       "sha3_512": "0cdf5c68254788c335f12b0a497d83e32f2c5abbe7da4e0db093020af8eee1858806bcffde69979785a52d1a28d1e05c8cc1960c346dad8a7462ab0764e1ee98",
-      "dag_node_id": "5ec2f003e9b47abfcce0423b818434a37ac3aaf4f40a04707f4b5da9b2f5c6b0"
+      "dag_node_id": "0c05ed9ccff6965f2d7148b79fd03edc14b733dc7ebaddc4b0990a27a647abd8"
     },
     {
       "path": "dag_2026-12-02-1326.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "da9c1fb697ca3b2a6ab186caddb3685d6cd132b13bf50cab25d04d3289a37488",
       "sha3_512": "2edb3a2087107573f97235c5cf47660a85905459559a43e2d003efe20e70250f0fed7919181895225529e68f69e6a4c1a5eeabd0c9af60eabaa3ec9aa5ce1e99",
-      "dag_node_id": "ab4454f06d74a28cb3911dce9b8926fd45d2db949f79f15259aca6b3f95a0380"
+      "dag_node_id": "d867416b040871887530a1736296ae94af9af8f7cf617603e4d363d6925362bd"
     },
     {
       "path": "dag_2026-12-02-1330.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "dc80470f565a2e9858a6f85491dd795bae62f6ac979a84e26bd840cf6412579c",
       "sha3_512": "9cca83bfa45cfece8338dc80e0b6a66cd01b262038b6f01f5e4f5f359ce2648b75c5c0355df6cc98c3d8b622d7dbaac0a2d829f5e3d674174a5e23fdd3b738dc",
-      "dag_node_id": "8499a4b51f1b92b7dd66acb5a875524e56d34880c7fc5dd686a626d7cd31fee3"
+      "dag_node_id": "735c398f7c5532b5656d10a134817d94c70378ef64f89cdbd658dfb583f67d4d"
     },
     {
       "path": "dag_2026-12-02-1335.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ad62adce5e4f80d29357801a2c3bf77f74727b2e4f02ef2352d048c5812c58e9",
       "sha3_512": "7ba3b0b7c888899a3f798dd2b7641b37eb221fa4602b52014f6f6f2d2dbd33f02fe15b33bc91c3ad6884b0da282fe040e83a7ede637f5515497fea4d58c9570a",
-      "dag_node_id": "23e84736f7991b656cd56caf884eec2dda09bc1e567590a3116042ed6332de2c"
+      "dag_node_id": "96992cba2074a7639e60e4b59b58a10b5f5124fc0e8fa8b7bac5c535fd3efd7a"
     },
     {
       "path": "dag_2026-12-02-1337.json",
       "size_bytes": 375,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b5cf21a94740be5eb2fd993ccc71ac6efb7b57a871e26226e632509b3e832626",
       "sha3_512": "50b0e209e93f2e29b91fcede0c6419b7997fb03d567f35de5382c704184427d26d1cc3739d375936f73ecfc0fb313c4297535f7c6bb6dc26a4a13cda684f0ec4",
-      "dag_node_id": "78b6422c518ab2decfdbd9f9aa60894aff436f2a7431eec487eaff987b4a76cf"
+      "dag_node_id": "04be3cdcdd45c9f106c810b4ee24544383716b2a1e7377b06ae84254e8b598dd"
     },
     {
       "path": "drilling_tracker.py",
       "size_bytes": 3314,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d74f115897a63257f2010da7b500d798dcca9179acad0bb8672054e489ba94f1",
       "sha3_512": "4a071c08ca979aa37e9f715327d630ad1c9e2c4a2a7c41b188a10e071c37f0e7e4e9e93f3206a84b5819a9652325825aed7c7e7c95f6ef41ba1858c395ebe908",
-      "dag_node_id": "efc49e7e292a5c0f517f7e262f1e7f8360f401f66457e47af732804faf124e35"
+      "dag_node_id": "47315d8e68db2a494268779bce9640c0ffc52edd13afbf9d72fb0ef02bc4f61b"
     },
     {
       "path": "dual_2000_bft_engine.sh",
       "size_bytes": 7224,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "69308517d53395d8dcf48c3bce75ff7334c894c1d989b3d3086ca702aea407b5",
       "sha3_512": "d34d2088724100701c071ae38bdded39df671db0f508e7cfbeb92f71cb8af2e2ac4cb7f86923ec96c3bc9ed3354b05d24007f7a40543c0b336daf2cb7d495f06",
-      "dag_node_id": "6d2cb1d0329f7c135c0161f682d3a304a945e0906717f985cd23b0d3257b27f6"
+      "dag_node_id": "568672abfe8228d8b38a846784b4905dd75a6edd56679188fc08ce3c66a8ade0"
     },
     {
       "path": "encode_eth_calldata.py",
       "size_bytes": 2957,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "593d3335b642b26261a5c82640383e0cd6afb70672251d6e74e0891184171d74",
       "sha3_512": "cfeec192a11b124e4911f220afbf8f4bbd8f7bac65725b199a0b9d5c22833661409848b8074d3f12873429f67d4fda1c910633f6068a8e822a010bec60a55ee4",
-      "dag_node_id": "44eab52746b96b92a65d0b108a8fb0d0027de45a780e4441e6698a8de803a64c"
+      "dag_node_id": "e12583da8d060afeaca8697441b9cc6111055564bf6960f62a1f8439ba91009d"
     },
     {
       "path": "equity_liquidity_conv.py",
       "size_bytes": 3521,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2f241e1327f36962997351261b5f583de2de9a652b4d722b8b8fda49ae4c60f8",
       "sha3_512": "ed9c80e0f3178fcb8782af644bb8b3e0ca0b96821e25f493620f6aeeb2a13744cb754243577155b7fdbd5ff4bcfc84e28b539d5c66132da3294e848fa361d200",
-      "dag_node_id": "b937a48b279cfdf1554e4171891cac1ed4a4225682459aaa53edf9ed1e682085"
+      "dag_node_id": "2492e1279040b47a120dca037b6bcf105c702a51a05e3dfbd07d274dea7ee9ae"
     },
     {
       "path": "erc1155_editions.json",
       "size_bytes": 1868,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "6bd732c57ccb7c29deb8341b906437b2aaca2c23f35fb548278d16ac9ccb9d5e",
       "sha3_512": "25475a378283b015bc12e706b6715edbef0d14c645eef0991d11978fa8431e04d31dd1b372d2719803846f14378e48f53bb07590d661ddbdd2d4f0ab361ada5a",
-      "dag_node_id": "d8e69c55fa47754c40d7876a07357d12d888812ec36055f4144379eb0a876484"
+      "dag_node_id": "2bd11fafcc82a5676d84e8721ea23942f1c4a3e7201683cfb1885f8224b38b9f"
     },
     {
       "path": "evm_signer.py",
       "size_bytes": 3541,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "fe1e95da783663ae85df4b5f4ebc762cfa92dc39d1583dc3d8e9379d975b96e5",
       "sha3_512": "dbd22496dc3010d5d5591bc62819fedfd4fabc143cbf783408bb7112bf4fa673f17db9138dc586108344aa56bdcca0760ea27fd636c109b1ce26d43c40dbd79b",
-      "dag_node_id": "caafb74ab969307b2360429cbde5365be77f0e398b7ae277e2d6974a53da340c"
+      "dag_node_id": "e694b97935d0fc7859fccef336f6fb314c489087dfd5d5069d33edc52ddab615"
     },
     {
       "path": "export_lantern.py",
       "size_bytes": 2803,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8cef7314ef824d20278fcf208107b006a5fbf3c0ff64e1212ef2cfa27b988649",
       "sha3_512": "8d7c6e5262c4038f3ee0a7226391d7a59a7d0738862cf1b9e6f7dcd664338cba56197138376354d129dbf63dca957c7113b72861ee58ec8657e1f78b3793cfac",
-      "dag_node_id": "c25ad63bda1ad892ab43ceab3908c5227a87f71f2012921eba673093f199aa04"
+      "dag_node_id": "146a959d449541a2f7f68003f4cd8073e13639a7100d7638d8bfe7bcde6eea58"
     },
     {
       "path": "git_witness.py",
       "size_bytes": 4458,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2d9e12ec985354f32b57bd219284fe1849103cedf1aea670887ab6864e151f6d",
       "sha3_512": "9bcd402137d33ed0230e5bc294731e5671263dbc774344a557f4afb05fb5410e709dfc009eb86090d1f76ef95ab530dc3673e473cd7e873b772cdcc1385a3ebf",
-      "dag_node_id": "6145019d2bf9ad2c2704e98256ea576420fbcb7e49f31822d4058ee686052fd4"
+      "dag_node_id": "371d660ca90a146bad658d3d31b965b1419ed98afe353c023d81aad9ea634692"
     },
     {
       "path": "git_witness_ledger.jsonl",
       "size_bytes": 1328,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2510157bbdb152097df53f29b5e493963cc8123e0ba49fbd5ac413d8709aa603",
       "sha3_512": "05ca0224cfa6bbb10170ac8c8d376fc995bc27fbeec35affa5811b09d7dc4c16e846298d50dc56148779f7c8f80f5f1191da0a0ed303cc8bc04c7a915332545c",
-      "dag_node_id": "bbe1a414a22573e1b63a7a2429649927c2a90b9b5ebc4cd03445bb384be50189"
+      "dag_node_id": "30c2ac3dcea51c4e5c446ea61be1c83d5a8463e72def087f89fee9cfd46e044b"
     },
     {
       "path": "god_eye_witness_parcels.sh",
       "size_bytes": 4874,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f7cc46fff37bd5c3e6f45a29a81560348918350e0cf35d92e0918ee8c1e8ae8f",
       "sha3_512": "518f0335b91a89e7133a34a803b795b325c90f4078f212f1542310676a7e23a4b14406a683e7c8f503124265c240622b0a8583fcdcc1f5436b5d18ddc8fe2601",
-      "dag_node_id": "2980057594ec8a11b6f5e8dbc6744e39ed9c5194a9e28c0d1fa4c0d90a3e9153"
+      "dag_node_id": "7db735bd0e2660cf959dda75a82d57d843eb42d79df9cbfe14269de64f4f3b09"
     },
     {
       "path": "kdp_aud_plan.sh",
       "size_bytes": 2076,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e714bd088e2d4d6e62fd5e7247c2d00035ae2984355fb89bb527b20c6020f632",
       "sha3_512": "a1a1f93b812959757fe8d6cc567331032ede870f0a98cd15b2bf224574cd7134402e539e75a59bc66ce66de7dfe71dcda633c62a801d98f95209e34c7e710249",
-      "dag_node_id": "a446e796a187fe05faeb6ac4a538937f1da7d881af24e97d02753d05ae95bc59"
+      "dag_node_id": "3f1a4e797f77dd2f402ff45e6ca0c2dc92feb6d7243188f2ffc08a5eca155db0"
     },
     {
       "path": "kdp_aud_plan_log.jsonl",
       "size_bytes": 70257,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "cc9e99b928715c2162704a99fafb3e44984c1bf48fa78b8ea77dc41e7dac83a5",
       "sha3_512": "d37d380e39f1022b6be080ba77ce97acef1a27d6644715d10bad6aac10553b3e7dfeeb1bb31cf5525bef23dd1e060dd1906be601df6a94edc0ff22fcba3d0984",
-      "dag_node_id": "0baa121baf2293c88ec48feb7199db6d44c60c6d804f2e1ae8e1754180f51202"
+      "dag_node_id": "8a16b2f2c74ba2081ff5a9e37e38fbd8591030daaf2fe8838c5667e19d8bff2e"
     },
     {
       "path": "keccak_domain.py",
       "size_bytes": 2493,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8b382b52c9ba8a6d087c4af74b92ab3f73bf8d2e3ed2e96dceea30b038e9ba9a",
       "sha3_512": "5de8abbb3ebbe855826f212f9a8df13a727caf54acd68f34fd82d2d2d3047535c79188ff5570bef3ab83183edcb5c5dc1911d11129fe472c9a08baa579366b16",
-      "dag_node_id": "dc0c4040c6c3375c07bbfb0acdeb8159eb4452db6744fb94f4498545f19397c9"
+      "dag_node_id": "b7bc15892dbad4bdf2e32e429c3f8635c162a95e0a1185ab2a83e424115ce46d"
     },
     {
       "path": "keccak_util.py",
       "size_bytes": 565,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "872503ff06fcb6461b7b787e06f8fdf1c24b71a383079beded2eff922f84c17c",
       "sha3_512": "b1846ea203e484090e3dfb196391ecbae2e3ce54bd378a92cae68d5458b56905dcfbfe22ea9463cbed21260fa0263c825b62791f7b503b774cb60f901d16a646",
-      "dag_node_id": "31e7023ef296786999ec3a68b71d9e4b9999137208f45db4bb7880db9d0c8cf2"
+      "dag_node_id": "cf1f9d2335f68334bfe3c9369e2c9aab626776f804078a3e5957976519917352"
     },
     {
       "path": "lantern_snapshot.sh",
       "size_bytes": 584,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "20e45e269e6e7a42d2d77c384c6a05a692c9026eda67ccc3849ba2f073b28565",
       "sha3_512": "1d21d8f31703e56cb26223be054068b9df66def327242fcd7a8116a49607bce4f71f3505c7dfdb9c43707c581400e52060011463a15860e44bf9cbbd375db8b3",
-      "dag_node_id": "ed95d961f1aebf1fe0e438d5000daa24186e65b48c7887c3ead087ecd5b2a67f"
+      "dag_node_id": "267683eb352e6825be3353b755b938698d3bf8da7e5026c328f0bf924df2e102"
     },
     {
       "path": "lantern_status.sh",
       "size_bytes": 665,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "1dc5b9a240feba4290abfb7561523a1f0f7c914b2ee5269acd81f7a732d72b82",
       "sha3_512": "c6c20844984d88957dda90138c5dafc0c706d01473f483ec2991f42e0e02c7a5f4c10c8489636fec7cffa35d6983acff1e9eb9378ac3a53de4b2edfcf331c3ae",
-      "dag_node_id": "0ce654e53bac90cc972f3cbdd0cf6ee67e1f93e3660a890629567054604d203c"
+      "dag_node_id": "fba41f44f11625ac4de84c1dc199a9280f3c42fe4a6681f8df03c006303cbdab"
     },
     {
       "path": "lighters_pool.py",
       "size_bytes": 3222,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "52b87160c48fd24203d5ec333fadf153721a70ca71b9d5904f715e5cff9a9c95",
       "sha3_512": "d0afa2d860113c02ef83f2bad9f0e29702ae6742ef53b72d5eb34892a5b2ed08d53c50f57edd368b488b5bc53eb707886cab4b5a671e214135df11c6d7294008",
-      "dag_node_id": "910ca6e6cc04db897972323d8a8023e6f14e289a4ba254a1fa2a5d215c52edf3"
+      "dag_node_id": "fa8dc2a00ad437979ef7ad9166f81d0309c8f7dcb64961872bbee11dd03fbd2d"
     },
     {
       "path": "lock_compound_tattoo_plan.sh",
       "size_bytes": 5231,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "224177576adab4a1a35dbb3c62aa8293952c26d7a8af13063974eea2558edc70",
       "sha3_512": "d26db3eca75bd655294bbdb6130ba7de407d7c1e75ef8c331fc7284ae50cd30b0644e78402989ccb04f328022f9c6d627615054437e57c0837f4451953da972a",
-      "dag_node_id": "ea893ef3c967201bdb477fc831f115b972c36d82ade9e5be9b7a5eb4f5bde775"
+      "dag_node_id": "f93e49f9295fa3d25b747afbff85e58c201f78e602dcd3bca129421232812ab5"
     },
     {
       "path": "lock_tattoo_dag_btree.sh",
       "size_bytes": 6079,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8886400247c9b5f94a5f9664d5bf28f219568886af9c0767f8983f0c5d7b2425",
       "sha3_512": "2c40b7ce01a57a42ad93d68958b17b47c77bae3d129455ede3dcf36c6ef3332caffa8db291d144ba9480e6c734993512c54a651774d49c942b1490f544db12e5",
-      "dag_node_id": "7041284605b0b36c5b5ed00d846799bf47a5c33f82b97d11772658bc7381995b"
+      "dag_node_id": "f32c96b92ac0622e82f4e4f2941868251f768f481104a04772bf622476f3944b"
     },
     {
       "path": "low_freq.wav",
       "size_bytes": 441044,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f1070da96f03b1708bc6e68aa1673380a4df31785189ea3adc4236c5dd9be7bb",
       "sha3_512": "5de456fe1a2674a149ccd146c8283c5633f8fd3e5d15dfd3ae84c5fb09461b7f4bc39beb2d41c708ab4021892ab84f16d779198b8926f58be0c441263f9f70e6",
-      "dag_node_id": "ce8844b2f7f57b772f5fe2eff61c3c1f29e5ead36c50afd641b13580743510db"
+      "dag_node_id": "51227d48d2479e8b4d5fcdda83f6e6e4ed3be95c4038f000368c59b1609b6fef"
     },
     {
       "path": "merkle_dag.py",
       "size_bytes": 855,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "904da3cb0da7b7ded064bcfd703fcb6617d25acebd1f4bdeb542b31677585f41",
       "sha3_512": "82491d6dbba46b335bafa47628c6e1aa27b289ed134aefb55d2ec5154904d7e999aeb7cb70cd95559583e898485cb6d580dd199db0932c552052d7c0e17e3e33",
-      "dag_node_id": "5b16f37a7813dba84f39f78be78dc787f5c00c512771a4b75de4b0b9e3c5f4cc"
+      "dag_node_id": "5daa66966cf3b5c9b01caa62dcb465d5b7d277a22c394fa68fc4dbce244f9fc2"
     },
     {
       "path": "merkle_proof.py",
       "size_bytes": 3710,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "71827385947dd6be4a722a656e10a884d02b954b9377905368b0e40a3ad4411d",
       "sha3_512": "377caa1908bf93c9280f43fd476a715551d70d476fa699c97699b042689597b254e58099fd28d0c38a3a749c02cb3c9ce441126cc663704cf65b0ea69e6dfa5a",
-      "dag_node_id": "c9f3a52bbf4db6a833b272d76d875c9de857c1c6a59903b42332a7ddb3e2ca25"
+      "dag_node_id": "1cedab9da414ecba4d05c62d89904eb70a852fc12b4e4745980a44644bcba7f4"
     },
     {
       "path": "oracle_snapshot.py",
       "size_bytes": 1707,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "fc481aeda680857b9d23f8e104717cd783c4488e94533fcd5477e858e001e3ff",
       "sha3_512": "8776718335af99f3c7e78e688fa2155d903479f995b44f01e705d640bd8ed3ec4704c192b8f4fdabcba710ca090cd18f496f2c68fc1577e07786e20f8a8e7b7f",
-      "dag_node_id": "601ab7d50be5528edcc09cff0f453b9fca2d5a8d75a4a10c1d079df96b237d3c"
+      "dag_node_id": "6fec646de25823053dd7a3efd7ea5edf168331efe6cdaa2ef57531911fa0e810"
     },
     {
       "path": "parcel_track.py",
       "size_bytes": 3302,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "a4a86e2f93cd247514a503f5d5a4988124d7b849a549f1f0f502d076dc40cd38",
       "sha3_512": "3b6f7dcaf335994675fa5cca623a783b025816e14a84ec1eb87e05509bab949e473728e0e7f99b7789933d55f797cfb6e7a52e8b6f70510ff0f935baff3fa78e",
-      "dag_node_id": "f8b30edf427e7782dbcfc1a39681f1b2115730f7e7f71ddcfdf1186729046703"
+      "dag_node_id": "f2f01d8a1ccffaee6d39434baa71160fb6b9c77c91e3f29f938a47180d353fbe"
     },
     {
       "path": "parcels_ledger.jsonl",
       "size_bytes": 62077,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "9762e3f8a0bea61080eefa0efc645e25da8b9a77e7a0479040bdc07dec1d9546",
       "sha3_512": "ae7ceb7396e124767870d51e8efecb6cf136293b2b3c92702716143e5d691913e54b45413cbe6a85fce37d31bbae1a0d5bad99ea8230b5939000387f3b7fbd1c",
-      "dag_node_id": "c5c23670dbb3bc98f60787b9cf76e7994cc7e216dcf16fdfccdb94ca4045e6c7"
+      "dag_node_id": "44ed0a0f72fe194e160361c6861171e7377f9ef567f4dc49c8e883dbd1b1a581"
     },
     {
       "path": "real_compounding_infra.py",
       "size_bytes": 4028,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "4a5631a358c8837b5a33cce57ccb51d193133f035a32d2a4b27986cb9534842d",
       "sha3_512": "22d7ec372e271bce7dc2d4c6542f37112c4e8110e812febcf084bc4e0656dacc7fdf378e0a9322a00a950a5cb002ec83f680de953c32df96e7cc2644730b04c5",
-      "dag_node_id": "1af8bc1f6f422f6a5fe5ca2abac9978fbedeb8aec6b14849a82926e8e019f18e"
+      "dag_node_id": "bda2b47ac14177e35974218027bde9f8237e80cd16168c1d9cb8e30a2ec7061a"
     },
     {
       "path": "real_profit_check.py",
       "size_bytes": 992,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b51b65f6e15b0856f0ab1f99eb7c388165c4c38c3ff9322a1858d7fc1ccfa826",
       "sha3_512": "f6dbccb08064fb846627f6d5183ab5e4dd4fbd1f277f94db7c89a0f904a87ebf6e24b62230accd3a84041f772e129cc0b8348d7e19fe9a283cfa476f7139ad80",
-      "dag_node_id": "751b24a61eea425211cf790622184acaac882ae61c801fb6a568b4229fc35675"
+      "dag_node_id": "843de47fa7b9e2a6c9bf73ded817bfa43b8ebdfd464102c50cf34099ed5dfc0b"
     },
     {
       "path": "reinvest_markov_log.jsonl",
       "size_bytes": 11019,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "888814e4dd4f14eba2098b38023a15be894d02e27def3d8785cdd64c1edf71d1",
       "sha3_512": "a1f53ed9904f8a38a394520a6ac978386ba22436e3a3dc389a3bb15850e056e80f6dbbeda2c95818ea832e66cab5e7763b37e6fb22740823cf3b986cc51548a7",
-      "dag_node_id": "51cb24c469d8faf4f20dab650da791bf252d7532adb1fa6d407f514d729642d4"
+      "dag_node_id": "99446b82824e7910cbc4e686b14e2b7f1ffdcd2853eb8bb6361fa5ad9ff40b12"
     },
     {
       "path": "roothash_timepiece.json",
       "size_bytes": 959,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "4c2840800794f2034e2c6dfc7381bc8efa0d8e2bdfeee30d4dadb31a65e4cba0",
       "sha3_512": "feba758d70d06b22eb88d34247a9138adbaf089a3184244b8829a3c59c123eb76826194288be1ae6b8ec660e66d58d8a0b2891005bfe07f16a94b597efe160b0",
-      "dag_node_id": "1c4834d159570b0e680e72c4318c46cb719295e0ad7e24073030eee1d5c13249"
+      "dag_node_id": "2719d815770f2fd683ecafcff0a977ceadc1a98a9b1e1c8b9adf09360685f71e"
     },
     {
       "path": "run_all_witness.sh",
       "size_bytes": 6485,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "ad0d22c00891701b020e8cfacbec98beb78390e3294d5ef91240eed063ba52b1",
       "sha3_512": "0ec4e01bdd0934f64dc826df0b6fbe0286df10e42e1ffc5715a7a95323bb344fd16eb2401272602c638418ff7a40f585cece2292654634570331143c8667879a",
-      "dag_node_id": "5831090ffd982ee982989fde017dffef2ffec6cf2320e62cb641bec77a97087b"
+      "dag_node_id": "daf2c9bcd5f30efc71ad21dfe26f819eeb04ca6171bd5a68a2c20501eaeb25a1"
     },
     {
       "path": "run_real_money_bft.sh",
       "size_bytes": 3770,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "eb5107bb64ee2cb8c4cad588c41ed5473d2915bed37fe26ec529133298e20be2",
       "sha3_512": "8b9def729e4653b97c1148481ca20da379a777ca7bf5290e57adb09cc7a4baf46adb10971a79a93c274bc6bd5be32a0af6f1e7f966b176d0094eb16f5b3486bc",
-      "dag_node_id": "207616f3001dbf41137c7c8732ca577b8bf6b3e16caba07c730d307d81c9a4b1"
+      "dag_node_id": "373e91c7fbadb05db834a6088645695091e8456cb561503f466fae6aac12edf3"
     },
     {
       "path": "seal_trinity.py",
       "size_bytes": 6671,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "475f7c2864fc158e45439e1a90c3f1b4905461bed4fc1a4b7aee8ae3abdcb285",
       "sha3_512": "05d8a83e1b0f80496ad1d222583b0d9cc40e6e0b4d63f0a2ab603fc0b1c1fa8937db2bdac4f5fde833f56f81ffa1f6f3827fdd8258e0aa96edc7d9360b0bdff2",
-      "dag_node_id": "fc3de7f4ba7484db4a7e87d80f23858858c0dfc300a62f36c456d803ed9846b5"
+      "dag_node_id": "79de478f827f6d98eca650f4c3582a5da67c576cc6f286398d44b5508a1d8ed2"
     },
     {
       "path": "self_sufficient_wealth_crew.py",
       "size_bytes": 9230,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "b86d1fda5a4fbef48c8f0eb2676df05627ecd4410fa37de508b4983bdabbaca8",
       "sha3_512": "a51d9899c258f92925035b28a75fc083b7f670fc2c98631213869772cf9d0bb249bc1b225a3ff378d43fa4f34347020d0d0e26e7b2bb6fd86fa3f77144c080f1",
-      "dag_node_id": "f7673bc8b0625d8794c3cb56583c04d127806ba158fa07c00d0f5a24cc145cb5"
+      "dag_node_id": "936cd6cff2996c1d82b57ccc8e481450519674fad2f4c7f490d588be27fdced9"
     },
     {
       "path": "setup_firewall_env.sh",
       "size_bytes": 1758,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "2bc4b4f27fdaefa00ea243b0181d61da09f80aefcbaeca3e688be2a07da59001",
       "sha3_512": "9bd1788d7eaaa76564595c737585d0d369dc24e87e2387449c57c898e4e5af14a0bb29753177e12397c54a778a5c3872f304ced5089b75e41ed47a45e64d3147",
-      "dag_node_id": "0477d8ca824e0534c7494da9ac9b599941dc1e35c462cd8eecc0e36b0370f66d"
+      "dag_node_id": "5bc7f7f4c4ae36cd8fef3ab9a5bbeca6c58f783097f1080d4a63a92c85cce1cb"
     },
     {
       "path": "sign_witness.py",
       "size_bytes": 3350,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "926bb63cd2a154630e512591cd2349d17861addd25cf10144b16a67b16359a10",
       "sha3_512": "e67ac1432da36d99eb10455c7340607ff521facd4d429e75f8bfe5209906a0d4cd33d0e760dc975b1e0920b0abff44efba70c7a6aecc5cc6e3d817d24b2b0133",
-      "dag_node_id": "94dfeabc50ff5c6083b1c2dd48f7a48cd76bceeaf35d93f916088e3772c2d246"
+      "dag_node_id": "391c5d07b7409a23cbae03b183466fd92ca331bbaa1a6268118f642d2a6e7553"
     },
     {
       "path": "sneeble_agent.py",
       "size_bytes": 1914,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "9e81eefb1988c808bc3c12bafbb9d0770e83b4497b37305bdf64560620abefc0",
       "sha3_512": "7452534e4f263830d59a6fee270b8dfdba71cbf3fc89a8aee6eaa88f043da2131e746dad930b2b5f69b30bfe7abe53ee8a2478f248601023720efdd497bba9dd",
-      "dag_node_id": "e89ab3e537b0f57417c0072a6f7a4b22c3179770b8697ad25ab6adf88a46ad41"
+      "dag_node_id": "a18b28ec517d8f6e45f7810340c9b00f700b6a49320effd7ba9b1f9ec0a57f42"
     },
     {
       "path": "start_tattoo_run.sh",
       "size_bytes": 4210,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "722d9ffb5e055847559c98ee86ab56d755762af9e8526257ac55108ddafe640a",
       "sha3_512": "75cb785eb9be122e9061f7d8cc126b4e9ff0419c3bd557f43c26c819f7cd6760b31aa48770ff441835b78c018d111418f610012c0086db33e3d2979d1537286d",
-      "dag_node_id": "e5873cc0b92f3ef6770766092071b84ae733c4e3cc49d3e53e4a8e1aa8e331dc"
+      "dag_node_id": "570d5785e382aa18ae2bbda4062bdf53b6d424da4c5bee8d64296eee34bc2d6f"
     },
     {
       "path": "subrepo_heads.json",
       "size_bytes": 526,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "d53c573f34f4ffbee357b973d79677d13ce311acf319648b38ae8e81dc7a4304",
       "sha3_512": "bd0e80f9394b9020dd69e57588808b46b708bf3c2ce6ac37704d55342976d6074637aa01978d853904a6eb8d9e8be03601ee9f62706353c7e73d6ddc928f100c",
-      "dag_node_id": "f237a82cfe9b875c881edd1857e32642be353b1d15e52cc6f57878ea2610423d"
+      "dag_node_id": "ee9949d94175efd2c99f4324c460cbac7ce61dbf3fa19afcd1c6ad30941b7426"
     },
     {
       "path": "timepiece_merkle_dag_btree.py",
       "size_bytes": 4958,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "fbeec3d8131175c53fa55a4cf32c6edfa3c29c529fc2af197872c93e4716f225",
       "sha3_512": "2178639d374ba4370eb5c0e7d2d13e0b3b5835309a7080c49fbfdb36698e7c7261eb24d409255984dc974bfe3f0ebc2f92f173d726789c545dd68f0891b986b0",
-      "dag_node_id": "5c499bb20ab9ffac348702468f5462980a1877ef89065e0047087557a557251c"
+      "dag_node_id": "cd1fdab73dc0d3205995ebb44feb2ba6c0a003b07ff60af614447a7233e3a327"
     },
     {
       "path": "tone_2000hz.wav",
       "size_bytes": 1920080,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8dbb3e4b293fac3abe1eea1f9cc606a417d3f6b3ea8a6504709a38d703cff93e",
       "sha3_512": "cafc278ff57e9262cc79c29514758d3efe9093c7724522cd450194e1e9c819709f12052daad60078265690498f9d51098de0e91ebc9a005e2aa61b004c9e43c5",
-      "dag_node_id": "98e23ed46ac8abb2c10e5aaa642839d69432bcede569af4055cee244157660ca"
+      "dag_node_id": "643c2efb0c7b33e144248c310e36b323b3ca4cdbdb0afabc2c77f8770cbfb5d6"
     },
     {
       "path": "trinity_chain.jsonl",
       "size_bytes": 1636,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "93204ed4ebbdff88bf2aa7825fb31277761b8a239eab38a5cb05a4434ad6f33d",
       "sha3_512": "0147c004ff2710c6f60f6a7415def468706a66e87b4d1df15ac190f92e77f911f88af8d8bd0d1b07508e00ad155830c4125b25bfe2f87ffacb48141cbd387804",
-      "dag_node_id": "8423a4a761fe03ef2c223d13df69f946f4734169ea58e7f9533e80ac438893fb"
+      "dag_node_id": "57543c99ab7da8bba91082bb2e855307139f8e2c98bddcaff20b75946e95e010"
     },
     {
       "path": "trinity_receipt.json",
       "size_bytes": 80453,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "f80fad6e28f2495884f635186e21508b48db0a99bbccaf176e23c150f06497ed",
       "sha3_512": "f7a125819cd761fb1dde7c10ddebb8566998b47493f0dfa1320578143e3466792671701402568c5096a0b2f726bc0cf9325183b085b3151d1f0b81c5388c45d0",
-      "dag_node_id": "37a68b3cb70158907485fefa328f755ec44a8194beb6b4671715a2d588fa0d40"
+      "dag_node_id": "baae3edf878e7156a1eba82f8a704e50492da2ececd7b526044957fd68c85540"
     },
     {
       "path": "verify_trinity.py",
       "size_bytes": 7876,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "dcfc37c3ed01fd8ee5c642e0675fb5ad60c29a146bbce748f6abb67480be53f3",
       "sha3_512": "f0c794e0e3c051c7dd8164f9b3cb839554147734f13e56d074ab101be5356057e7851c0ecec73a1fe259df74c21604d4d480457acc0dbb0b93ca949326a1aaf0",
-      "dag_node_id": "04e7b01bbdf4183b1752de9a211640a49bd3e20ee4e2c49bd6fd937adbf54200"
+      "dag_node_id": "e80b4bb1693b3de5ddf03411d0ba757faaba3c9616dd449bb4e31a0bf5ccb960"
     },
     {
       "path": "wealth_oracle.py",
       "size_bytes": 7817,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "05d79c68a924709cc2dccf41fc27882b01f25c9f8678ffb57b8817bb94887256",
       "sha3_512": "92977afd2dacc42f2e107c392fb4aa35f62425779c56ae9cde294f1d9d6e631dae0ca79b8f46299795a274726d08cc63b7935a7aa19634e0e5232df47c5431df",
-      "dag_node_id": "6f35526bf9565389dc346cbac1b956c638ca25146856eea0eef4021006434d42"
+      "dag_node_id": "1c5713885aff4ee99834a24f224c368f842939bbf2045c1c0fd3fcaf11af18a2"
     },
     {
       "path": "witness_signatures.json",
       "size_bytes": 650,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "e51f09df2339b8c1b5dbe1870a736f7ccba2ac5c9704097614a85d2c007a101c",
       "sha3_512": "beb7702d6618ea72a3503d8b33aed98f467d55bfcd74fc718e9c844bb1b79ce28b46cd62f83e944c273eb47d6669244d85c75008b2ae347c83697bdf610b5846",
-      "dag_node_id": "f8d5bb7d9a597862cbc6d2e960d97099c79404958cc9f7fbf703f05e24094d85"
+      "dag_node_id": "dc7985e59500d2682a72e37cce90ea004e4e763b03ec94db3cbf0646a6d881c1"
     },
     {
       "path": "woven_chain.log",
       "size_bytes": 11823,
-      "parents": [],
+      "parents": [
+        "ecd7ab8e36a27cf679fb2272a7f5bf192a9cb571197927cdf07807d7ceddb053"
+      ],
+      "git_head_at_seal": "d2c5b21c68b7159318cf7bac393ff0b9f95283dd",
       "sha256": "8020517e78c7bba00845fef51e0c85b0b85269707d0fa21ea6f9270b1dccda64",
       "sha3_512": "752b06a1a1196aec3ad2cef4d48b26c170e3bf8b75df12d41321bf68f70914dedb804f9c81a5d4c780e242c8ddeb74381412ffaf131c7e5b9f4f00a646136284",
-      "dag_node_id": "2d33f8a0b17a0fc43e16b6ac76bf9a01cbf63074670075a5dae6f482c422bf37"
+      "dag_node_id": "0e4344b4a8210289ead83b3756c468bcd211a0983cac7c11edd20e1aa2b8719d"
     }
   ]
 }
