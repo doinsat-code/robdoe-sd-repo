@@ -1,0 +1,7 @@
+{
+  "timestamp_utc": "2026-12-02T02:23:27Z",
+  "target": "/data/data/com.termux/files/home/liquidation-course",
+  "file_count": 12,
+  "merkle_root_sha256": "75dbd25e005d9b5d355764d16359ac915a8185358ff0da037307b970a425d7e9",
+  "seal_sha3_512": "b58095c71fe1f8ba877f2750966ad013427a3d335e0dcd50659442dad597b460cab2200754f8ea1412c8738923fb671d2dc995690742401c96ace2db4136c2bb"
+}
