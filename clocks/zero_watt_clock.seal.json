@@ -3,13 +3,13 @@
   "status": "COMPLETE",
   "watts": "0.00W",
   "zeroWattMode": true,
-  "ticksCompleted": 10,
-  "ticksTarget": 10,
+  "ticksCompleted": 5,
+  "ticksTarget": 5,
   "crystalHz": 32768,
   "divider": 32768,
-  "elapsedMs": 10084.08,
+  "elapsedMs": 5090.58,
   "logFile": "/data/data/com.termux/files/home/zero_watt_clock.jsonl",
-  "logSha256": "ce8245002a79178d56f19147772b047deab65522717ff8bd74aa7d1ae4d9aef5",
-  "finalRootSha3_256": "0x66efa28f5453a7110a9f7ec4c482189af140afb9d9f9163c50db6b78cd9a0c74",
-  "sealedAt": "2026-12-03T13:56:04.733Z"
+  "logSha256": "878867febc83516b7020e627ce5255457207de89f19c341323f58b7225e415f3",
+  "finalRootSha3_256": "0xddc814441e9e28f74b872de8eb9aac0d8d6f5dc99895474680a4c77a33f6b617",
+  "sealedAt": "2026-12-03T14:02:11.859Z"
 }
