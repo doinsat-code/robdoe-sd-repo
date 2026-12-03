@@ -1,0 +1,10 @@
+{"tick":1,"crystalHz":32768,"divider":32768,"phaseDeg":0,"driftMs":-995.11,"rootSha3_256":"0x4741919868924f806a4dccd6f35eb45e4652626447d5424e4bb8c1aa23f68e99","ts":"2026-12-03T13:55:43.934Z"}
+{"tick":2,"crystalHz":32768,"divider":32768,"phaseDeg":6,"driftMs":-927.35,"rootSha3_256":"0xdbccc435de19455e22ebab502f7340546c10eeeb33eb2f1837d1b0e1ee1fde80","ts":"2026-12-03T13:55:45.001Z"}
+{"tick":3,"crystalHz":32768,"divider":32768,"phaseDeg":12,"driftMs":-925.42,"rootSha3_256":"0x229140aa600774a231a847c2f4b2345f9fc026c2f33677f4e7c24d1510a9ca46","ts":"2026-12-03T13:55:46.003Z"}
+{"tick":4,"crystalHz":32768,"divider":32768,"phaseDeg":18,"driftMs":-917.29,"rootSha3_256":"0x63bfbde6ec85dd5f12f64e04411f2d2e088e8ae7f4f5d1ce955cb20a1b2689d6","ts":"2026-12-03T13:55:47.011Z"}
+{"tick":5,"crystalHz":32768,"divider":32768,"phaseDeg":24,"driftMs":-913.3,"rootSha3_256":"0x723cce751ce25245b1c6e05467f7eb19607a5e750c66cd002e0760e09316091a","ts":"2026-12-03T13:55:48.016Z"}
+{"tick":6,"crystalHz":32768,"divider":32768,"phaseDeg":30,"driftMs":-909.75,"rootSha3_256":"0x5b0df0a8e7c046e29fec0f25e3e6543354b9da75e7aaa557d7e23af148d36d34","ts":"2026-12-03T13:55:49.019Z"}
+{"tick":7,"crystalHz":32768,"divider":32768,"phaseDeg":36,"driftMs":-906.64,"rootSha3_256":"0x4cc237f1339c0bf911cb0238625f59cceb4a424837b46ad2cf52537ad5cca1d8","ts":"2026-12-03T13:55:50.022Z"}
+{"tick":8,"crystalHz":32768,"divider":32768,"phaseDeg":42,"driftMs":-903.56,"rootSha3_256":"0x4cd6336d5cf1a82382f4050478d233e610f8e71b9b2ecbe8829b68b26dee4fa1","ts":"2026-12-03T13:55:51.025Z"}
+{"tick":9,"crystalHz":32768,"divider":32768,"phaseDeg":48,"driftMs":-901.17,"rootSha3_256":"0x2e2936c0ed4e16a3c698bb4fde201cfe47b15ee27c0dff73360a9c4b981292b9","ts":"2026-12-03T13:55:52.028Z"}
+{"tick":10,"crystalHz":32768,"divider":32768,"phaseDeg":54,"driftMs":-895.79,"rootSha3_256":"0xf93f40d00469c9931322d6f981018dc8e613dd14bf93d6632e43ff9325cf9b1a","ts":"2026-12-03T13:55:53.033Z"}

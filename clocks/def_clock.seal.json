@@ -1,0 +1,14 @@
+{
+  "script": "def_clock.js",
+  "status": "COMPLETE",
+  "ticksCompleted": 10,
+  "ticksTarget": 10,
+  "crystalHz": 32768,
+  "divider": 32768,
+  "elapsedMs": 10111.3,
+  "logFile": "/data/data/com.termux/files/home/def_clock.jsonl",
+  "logBytes": 1928,
+  "logSha256": "dd78f0381ac70e9acd8c67e51e856abebdce197d0141e9021ab420f003d4eee6",
+  "finalRootSha3_256": "0xf93f40d00469c9931322d6f981018dc8e613dd14bf93d6632e43ff9325cf9b1a",
+  "sealedAt": "2026-12-03T13:55:54.053Z"
+}
