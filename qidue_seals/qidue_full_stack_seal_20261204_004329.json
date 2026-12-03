@@ -7,18 +7,24 @@
     "artifact": "ETHERSCAN_SIGNED_PROOF.md",
     "signature_invariant_M": "349029258",
     "evm_bft": {
-      "f": 1,
-      "N": 4,
-      "quorum_Q": 3,
+      "f": 2,
+      "N": 5,
+      "quorum_Q": 4,
       "quorum_met": true,
-      "votes": 4
+      "votes": 5
     },
     "chon_weights": "0.96/0.04",
     "kinetic_watts": "0.00W",
     "equalizer": "EN",
-    "golden_ratio_phi": 1.618033988749895,
-    "spiral_tan_psi": 3.264263,
+    "golden_ratio_phi": 1.618134,
+    "spiral_tan_psi": 3.264363,
     "prior_seal_path": "/data/data/com.termux/files/home/qidue_seals/qidue_seal_20261204_004048.json",
     "prior_seal_sha256": "7fbb436b404def60bd661066bcddea66c9f3519724abaafbb1ea7ecee6fbf8d1"
-  }
+  },
+  "quartz_clock": {
+    "oscillator_hz": 32768,
+    "tick_step": 1,
+    "rotated_at": "2026-12-04T00:47:19.267918"
+  },
+  "rotated_root_sha3_256": "0x9437308a0a9bd0e2f5f1ea1f6027975297a79ebab9031cef093cbfbc1341e558"
 }

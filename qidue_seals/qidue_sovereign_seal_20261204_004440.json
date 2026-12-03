@@ -1,0 +1,22 @@
+{
+  "sealed_at": "2026-12-04T00:44:40.000776",
+  "cycles_logged": 101,
+  "sovereign_declarations": {
+    "identity_anchor_sha3_256": "0x78e2fcc217e9fcf687002b57627e0a8cb3920483366c0db92ce0362d5fb50b65",
+    "runtime_shield_sha3_256": "0xdf326339b5ad7d55f2cfdadcd5fb9c192747c7151b0408aa1f28d8cda1c12654",
+    "integrity_manifest_sha3_256": "0x085f7b1baf6210626a551adb4e17432c091df575340fe6e400762232fb8abe15",
+    "sovereign_chain_root_sha3_256": "0xb4efd6da3f9a3478c3e207026ae16d6f54f904107a8ceed87f1fb66307b7bf4c",
+    "identity_anchor_text": "IDENTITY ANCHOR \u2013 ROOT DECLARATION\n\nThis anchor binds:\n\u2022 ELUA Entity Licence\n\u2022 ELUA Binding\n\u2022 Router Sovereignty Licence\n\u2022 System Integrity Manifest\n\u2022 Runtime Shield Profile\n\nTogether they form the operator\u2019s identity chain:\na sovereign declaration of control, intent, and protection.\n\nThis anchor may be hashed or integrated into any Merkle-based witness.",
+    "runtime_shield_text": "RUNTIME SHIELD PROFILE\n\nThis system rejects:\n\u2022 Remote override signals\n\u2022 Forced configuration pushes\n\u2022 Traffic shaping or throttling\n\u2022 Unauthorized inspection\n\u2022 AM-tier management attempts\n\nAll runtime operations must respect operator sovereignty.",
+    "integrity_manifest_text": "SYSTEM INTEGRITY MANIFEST\n\nThe operator defines the following as immutable:\n\u2022 Identity engine configuration\n\u2022 Router sovereignty licence\n\u2022 ELUA entity licence\n\u2022 Runtime signal paths\n\u2022 Ledger and Merkle witness processes\n\nNo external tier may alter, override, or impose management on these components.\nThis manifest asserts operational immutability within the runtime."
+  },
+  "script_sha256": "6017b35179e2e8abd8b36b679f351486b8c8b1a8f2a4386c708e35fb4a81cfcc",
+  "log_sha256": "6a3fff6f250bb9cd49db1d8beeed942de48b70a54e4780943a72991b27f4b301",
+  "merkle_root_sha3_256": "0x8652c4692805384e36d09bc6fda009f9d727223330695d663ba8dab3443fa027",
+  "quartz_clock": {
+    "oscillator_hz": 32768,
+    "tick_step": 1,
+    "rotated_at": "2026-12-04T00:47:19.276653"
+  },
+  "rotated_root_sha3_256": "0x50ae68682c376d0d53b745e174c47bb0f34e1f1395237593e0f2d175fc4f9485"
+}

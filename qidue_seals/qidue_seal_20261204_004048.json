@@ -1,0 +1,13 @@
+{
+  "sealed_at": "2026-12-04T00:40:48.930977",
+  "cycles_logged": 101,
+  "script_sha256": "1a494ca4452c6854d3198f192ca5391db9bb6f71bd218107bf60e98b304f4f1f",
+  "log_sha256": "e149d85fe6a93eab674009a67b236e95cc630ea59bd4da31d4c0d64995b3ed33",
+  "merkle_root_sha3_256": "0x40577081b8d950f274e28a763dc3329b987c2a768eb34cf8d0111e752d52b0bb",
+  "quartz_clock": {
+    "oscillator_hz": 32768,
+    "tick_step": 1,
+    "rotated_at": "2026-12-04T00:47:19.273771"
+  },
+  "rotated_root_sha3_256": "0x9ecb91152ccb55fbce617c4cdefd94fc1bb9d58807f001594d7cc0646cadcea1"
+}
